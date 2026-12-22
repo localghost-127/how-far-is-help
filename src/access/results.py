@@ -141,6 +141,8 @@ def compute(solve=True):
         saved = pd.read_csv(DATA / f'siting_{s}.csv').set_index('k')
         order = greedy(covers, people, 10)
         out[f'siting.{s}.far_people'] = far
+        alone = np.array([people[c].sum() for c in covers])
+        out[f'siting.{s}.rank_1574'] = float(1 + (alone > alone[site == 1574][0] + 0.5).sum())
         out[f'siting.{s}.reachable_people'] = float(people.sum())
         ratios = []
         for k in range(1, 11):

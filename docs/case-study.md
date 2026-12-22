@@ -17,8 +17,8 @@
 
 I mapped how long it takes to reach a hospital from every inhabited 100 m cell in Sindh. With a vehicle, nearly everyone is
 within an hour. The people who aren't are mostly in the Thar desert and the Indus delta. The free hospital map
-turned out to be missing whole districts, and that changes the answer to "where should the next hospital go?". One area
-came out on top however I filled the gaps: eastern Tharparkar. In the 2022 flood, between a quarter and a third of people in the area I could check would have
+turned out to be missing whole districts, and that changes the answer to "where should the next hospital go?". Both ways I
+filled the gaps, one area came out on top: eastern Tharparkar. In the 2022 flood, between a quarter and a third of people in the area I could check would have
 lost access within an hour if every flooded road was cut.
 
 ## The question

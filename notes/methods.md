@@ -37,7 +37,7 @@ waiting time, no traffic and no fare. A diagonal step can slip between two impas
 physiotherapists and similar).
 
 **Why add official hospitals.** The *Health Profile of Sindh* for 2020 counts 107<!--hospitals.official_named--> named hospitals
-(teaching, civil, major, specialised, taluka, district headquarters and autonomous) plus 2,622<!--hospitals.official_other--> "other"
+(by "named" I mean the types it counts separately: teaching, civil, major, specialised, taluka, district headquarters and autonomous) plus 2,622<!--hospitals.official_other--> "other"
 units. OSM has 1,231<!--hospitals.osm--> objects tagged hospital, 72%<!--hospitals.karachi_share--> of them in Karachi, and none in Dadu or
 Kashmore.
 
@@ -113,6 +113,9 @@ solved the problem again with a hospital in every town:
 - Greedy's worst ratio on this list is 97.4%<!--siting.every_town.worst_ratio-->.
 
 With speeds varied as in section 6, site 1574 alone would reach 92,000<!--main_site.people_lo--> to 137,000<!--main_site.people_hi--> people (OSM + official).
+
+With OSM alone it ranks 6<!--siting.osm.rank_1574-->th as a single site, behind five neighbouring sites around Sukkur and Khairpur. Those five gain nobody once the
+towns there have hospitals.
 
 So eastern Tharparkar is the strongest candidate, and the first place to check on the ground. No test here covers the
 428<!--Tharparkar.official_other--> "other" health units the province counts in Tharparkar, because their locations aren't published.

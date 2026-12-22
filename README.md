@@ -46,9 +46,10 @@ statistics give a number per district, not addresses. The rule is in [`notes/met
    strictest hospital list I tried to 0.67 M<!--every_town.beyond_60_people--> with a hospital in every town. The 30-minute share moves by nine
    points, and in Dadu from 32%<!--Dadu.osm_within_30--> to 87%<!--Dadu.osm_official_within_30-->.
 3. **Five new hospitals would reach 365,000<!--siting.osm_official.exact_5--> of the 915,000<!--osm_official.beyond_60_people--> people who are
-   far away**, and each extra one helps fewer. **The strongest single area is eastern Tharparkar, near 25.0°N 70.5°E**, which
-   alone would reach 130,000<!--every_town.site_1574_alone--> (92,000<!--main_site.people_lo--> to 137,000<!--main_site.people_hi--> as speeds vary). It is the best or second-best
-   single site on all three hospital lists I solved, and a site within 20 km of it is in the best five in
+   far away**, and each extra one helps fewer. **Once the gaps in OSM are filled, the strongest single area is eastern Tharparkar, near 25.0°N 70.5°E**, which
+   alone would reach 130,000<!--every_town.site_1574_alone--> (92,000<!--main_site.people_lo--> to 137,000<!--main_site.people_hi--> as speeds vary). As a single site it ranks
+   1<!--siting.osm_official.rank_1574-->st with the official hospitals added, 1<!--siting.every_town.rank_1574-->st with a hospital in every town, and 6<!--siting.osm.rank_1574-->th with OSM alone, where a cluster around
+   Sukkur and Khairpur comes first. A site within 20 km of it is in the best five in
    96%<!--mc_siting.osm.near_1574--> to 98%<!--mc_siting.osm_official.near_1574--> of speed runs. The others depend more on the hospital list. All of
    them are places to check first, not to build.
 4. **Greedy is nearly as good as exact here.** On these two lists its worst result for 1 to 10 sites is
@@ -71,7 +72,7 @@ on the total, less well on who is far away.** They put 97.6%<!--map.map.within_6
 97.6%<!--map.osm_any_care.within_60-->, but of the 1.13 M<!--map.osm_any_care.far_people--> people I place further out, only 59%<!--map.osm_any_care.far_overlap--> are
 further out on their map too. The two maps also share assumptions and some data, so agreement doesn't make either right.
 
-Their map supports the eastern Tharparkar site: all of the 130,000<!--site_map.osm_official.1574.reached--> people it
+Their map supports the eastern Tharparkar site, though not independently: all of the 130,000<!--site_map.osm_official.1574.reached--> people it
 would reach are more than an hour away on theirs too. For the second Tharparkar site it is only 11,000<!--site_map.osm_official.1774.also_far--> of
 89,000<!--site_map.osm_official.1774.reached-->.
 
