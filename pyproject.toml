@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Travel time to hospitals in Sindh, where new ones would help most, and what the 2022 floods did to access"
 readme = "README.md"
 license = {text = "MIT"}
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = ["numpy>=1.24", "numba>=0.59", "pandas>=2.0", "pulp[cbc]>=4.0", "pyyaml>=6"]
 
 [project.optional-dependencies]
