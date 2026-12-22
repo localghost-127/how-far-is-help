@@ -6,12 +6,12 @@
 
 | | |
 |---|---|
-| **97%<!--osm.within_60--> to 98%<!--osm_official.within_60-->** | people in Sindh within 60 minutes of a hospital, if they have a vehicle (OSM hospitals only, then with official hospitals added) |
+| **97%<!--osm.within_60--> to 98%<!--osm_official.within_60-->** | people in Sindh within 60 minutes of a hospital, if they have a vehicle (OSM hospitals only, then with official hospitals added; the gap is between two hospital lists, not an uncertainty range) |
 | **66%**<!--Tharparkar.osm_official_within_60--> | the same share in Tharparkar, the district furthest from help (61%<!--mc.osm_official.Tharparkar.within_60_lo--> to 71%<!--mc.osm_official.Tharparkar.within_60_hi--> when speeds vary by up to ±30%) |
-| **0 of 4<!--Dadu.official_named-->** | named government hospitals in Dadu district that OpenStreetMap shows |
-| **365,000**<!--siting.osm_official.exact_5--> | people the best five new hospitals would bring within an hour, of 915,000<!--osm_official.beyond_60_people--> who are further away |
-| **99.3%**<!--siting.osm.worst_ratio--> | the worst the simple greedy method did against the exact optimum, for 1 to 10 sites |
-| **623,000<!--flood.osm_official.both.cut.lost--> to 743,000<!--flood.osm.both.cut.lost-->** | people around Dadu who lost 60-minute access in the 2022 flood if flooded roads were impassable |
+| **0 vs 4<!--Dadu.official_named-->** | hospitals in Dadu district: on OpenStreetMap, and taluka or district hospitals in the official count |
+| **365,000**<!--siting.osm_official.exact_5--> | people the best five new hospitals would bring within an hour (273,000<!--mc_siting.osm_official.exact_people_lo--> to 397,000<!--mc_siting.osm_official.exact_people_hi--> as speeds vary), of 915,000<!--osm_official.beyond_60_people--> who are further away |
+| **99.3%**<!--siting.osm.worst_ratio--> | the worst the simple greedy method did against the exact optimum, for 1 to 10 sites on the two main hospital lists (96%<!--mc_siting.osm.greedy_ratio_min--> across all speed runs) |
+| **623,000<!--flood.osm_official.both.cut.lost--> to 743,000<!--flood.osm.both.cut.lost-->** | people around Dadu who would have lost 60-minute access in the 2022 flood if flooded roads were impassable (other assumptions: 250,000<!--flood.osm_official.both.slow.lost--> to 1,708,000<!--flood.osm.unet.cut.lost-->) |
 
 ## In short
 
@@ -52,8 +52,8 @@ more, where should they go? And how much worse did it get when the 2022 floods c
 
 ![Share of people far from a hospital, by district](figures/districts.png)
 
-3. **The hospital map is the weak point.** OpenStreetMap shows 1,231<!--hospitals.osm--> hospitals in Sindh, but
-   72%<!--hospitals.karachi_share--> are in Karachi and Dadu and Kashmore have none. This barely moves the 60-minute figure, but the share
+3. **The hospital list is the weak point.** OpenStreetMap shows 1,231<!--hospitals.osm--> hospitals in Sindh, but
+   72%<!--hospitals.karachi_share--> are in Karachi and Dadu and Kashmore have none. This barely moves the 60-minute share, but the share
    within 30 minutes in Dadu goes from 32%<!--Dadu.osm_within_30--> to 87%<!--Dadu.osm_official_within_30--> once the official hospitals are
    added.
 
@@ -61,18 +61,20 @@ more, where should they go? And how much worse did it get when the 2022 floods c
 
 4. **Trusting the map would send a hospital to the wrong place.** With OpenStreetMap alone, one of the best five sites is in Dadu, which
    already has hospitals the map doesn't show. With them added, that site drops out. To push further I assumed that every town in
-   Sindh already has a hospital. Only one site stayed the best single choice: eastern Tharparkar, near 25.0°N 70.5°E, which would bring
+   Sindh already has a hospital. The best single site stayed the same: eastern Tharparkar, near 25.0°N 70.5°E, which would bring
    130,000<!--every_town.site_1574_alone--> people within an hour. When I varied the speeds, a site within 20 km of it was chosen in
-   98%<!--mc_siting.osm_official.near_1574--> of runs. The other four are areas to check, not places to build: the same exact five came
+   98%<!--mc_siting.osm_official.near_1574--> of runs. The Malaria Atlas Project's map also puts everyone it would reach more than
+   an hour away today. It is still a place to check first, not a decision. The other four are areas to check, not places to build: the same exact five came
    back in only 7%<!--mc_siting.osm_official.same_five--> of runs.
 5. **Greedy was enough.** Adding the best site one at a time matched the exact answer up to eight sites, and for ten or fewer never fell
    below 99.3%<!--siting.osm.worst_ratio--> of it on these two lists. The proof only promises 63%.
 
 ![Access before and after the flood](figures/flood_access.png)
 
-6. **The flood cut people off as well as flooding them.** In the mapped area, 296,000<!--flood.osm_official.both.cut.home_flooded--> people lived
+6. **The flood would have cut people off as well as flooding them.** In the mapped area, 296,000<!--flood.osm_official.both.cut.home_flooded--> people lived
    in flooded cells. At least as many again, 330,000<!--flood.osm_official.both.cut.dry_home_lost--> to
-   462,000<!--flood.osm.both.cut.dry_home_lost-->, were on dry ground but lost their route to a hospital within an hour. If people could
+   462,000<!--flood.osm.both.cut.dry_home_lost-->, were on dry ground but would have lost their route to a hospital within an hour if
+   flooded roads were closed. If people could
    still wade or take a boat, the total loss falls to 250,000<!--flood.osm_official.both.slow.lost--> (official hospitals added); with my
    more generous flood map and OpenStreetMap's hospitals it rises to 1,708,000<!--flood.osm.unet.cut.lost-->. I can't narrow that range
    without knowing which roads stayed open.
@@ -86,8 +88,9 @@ more, where should they go? And how much worse did it get when the 2022 floods c
 - Speeds are defaults from routing software, not measurements from Sindh. The ranges I give cover errors in speed only.
 - The grid is 100 m, the population is modelled for 2020, and district borders are approximate.
 - The flood comparison is one area of about 4,800 km² and one date window. Roads outside it are treated as dry.
-- My map agrees well with the Malaria Atlas Project's (correlation 0.86<!--map.osm_any_care.pearson-->), but the two share assumptions, so
-  that isn't proof.
+- My map and the Malaria Atlas Project's agree on how many people are far from care, less well on which ones: only
+  59%<!--map.osm_any_care.far_overlap--> of the people I place beyond an hour are beyond it on theirs (correlation 0.73<!--map.osm_any_care.pearson_people-->
+  where people live).
 
 ## What's next
 

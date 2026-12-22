@@ -20,7 +20,8 @@ Dijkstra's algorithm from all hospitals at once, eight neighbours, step cost = d
 two cells. That is the rule `skimage.graph.MCP_Geometric` uses, and a test checks that the two agree. I wrote my own because
 cell width changes with latitude, and because siting needs about 1,900 searches that stop at 60 minutes.
 
-The model is one-way in spirit: walk to the nearest road, then drive. It has no waiting time, no traffic and no fares.
+The route is simply the quickest: it can leave and rejoin roads any number of times, with a vehicle waiting each time. There is no
+waiting time, no traffic and no fare. A diagonal step can slip between two impassable cells that touch at a corner.
 
 ## 3. Hospital lists
 
@@ -93,22 +94,28 @@ People newly within 60 minutes:
 
 <p align="center"><img src="../docs/figures/greedy_vs_exact.png" width="720" alt="People covered against number of sites, greedy and exact"></p>
 
-The two lists disagree about where to build. With OSM alone the best single site is in Sukkur district; with the official
-hospitals added it is in Tharparkar. Two Tharparkar sites are in the best five either way.
+The two lists mostly agree on the areas. Both have the same two sites in Tharparkar and one in Thatta, and the Sukkur site on one list
+is about 14 km from the Khairpur site on the other. They differ on the fifth: Dadu with OSM alone, Qambar Shahdadkot with the
+official hospitals. The best single site moves from Sukkur to Tharparkar, but on a small margin.
 
 **Stress test: what if every town already has a hospital?** My rule adds a fixed number of hospitals per district and can miss a
-town that has one. In Tharparkar it leaves out Nagarparkar, Diplo and Dahli, which OSM also shows without a hospital. So I
+town that has one. In Tharparkar it leaves out Nagarparkar, Diplo, Dabhri and Dahli, which OSM also shows without a hospital. So I
 solved the problem again with a hospital in every town:
 
 - The best single site doesn't change: site 1574, eastern Tharparkar (25.02°N 70.53°E), still reaches
-  130,000<!--every_town.site_1574_alone--> people. It is also in the best five.
+  130,000<!--every_town.site_1574_alone--> people. It is also in the best five, though not in the best nine or ten, where two or more nearby
+  sites share its people.
 - The second Tharparkar site (1774), about 20 km from Nagarparkar, falls to 20,000<!--every_town.site_1774_alone--> on its own and drops out.
   The Malaria Atlas Project map also shows shorter times there than mine, which would fit a hospital that neither of my lists has.
 - Together the five sites chosen with the official list would reach 195,000<!--every_town.official_five--> people,
   87%<!--every_town.official_five_share--> of the best possible five (225,000<!--siting.every_town.exact_5-->).
+- The Khairpur site (1007) gains nobody at all.
 - Greedy's worst ratio on this list is 97.4%<!--siting.every_town.worst_ratio-->.
 
-So the site in eastern Tharparkar is the one result I would act on. The others need a check on the ground first.
+With speeds varied as in section 6, site 1574 alone would reach 92,000<!--main_site.people_lo--> to 137,000<!--main_site.people_hi--> people (OSM + official).
+
+So eastern Tharparkar is the strongest candidate, and the first place to check on the ground. No test here covers the
+428<!--Tharparkar.official_other--> "other" health units the province counts in Tharparkar, because their locations aren't published.
 
 ## 5. Floods
 
@@ -129,7 +136,8 @@ People who lost 60-minute access:
 | U-Net | impassable | 1,708,000<!--flood.osm.unet.cut.lost--> | 1,016,000<!--flood.osm_official.unet.cut.lost--> |
 | U-Net | 2.5 km/h | 1,410,000<!--flood.osm.unet.slow.lost--> | 616,000<!--flood.osm_official.unet.slow.lost--> |
 
-In the main case 296,000<!--flood.osm.both.cut.home_flooded--> people live in flooded cells, so they lose access by definition. Another
+In the main case 296,000<!--flood.osm.both.cut.home_flooded--> people live in flooded cells, so they lose any access they had by definition. (281,000<!--flood.osm.both.home_flooded_had_access--> of them, OSM, or
+293,000<!--flood.osm_official.both.home_flooded_had_access-->, OSM + official, were within 60 minutes before, so that is what they add to the table.) Another
 330,000<!--flood.osm_official.both.cut.dry_home_lost--> (OSM + official) to 462,000<!--flood.osm.both.cut.dry_home_lost--> (OSM) were on dry ground
 but cut off or pushed past 60 minutes. A hospital in a flooded cell can't be reached in the main case.
 
@@ -201,10 +209,32 @@ Against the Malaria Atlas Project's motorised travel time to healthcare (2019), 
 
 | | Hospitals only | Hospitals and clinics |
 |---|---|---|
-| Correlation (Pearson) | 0.87<!--map.osm.pearson--> | 0.86<!--map.osm_any_care.pearson--> |
-| Rank correlation (Spearman) | 0.82<!--map.osm.spearman--> | 0.83<!--map.osm_any_care.spearman--> |
+| Correlation (Pearson), cells with people | 0.73<!--map.osm.pearson_people--> | 0.73<!--map.osm_any_care.pearson_people--> |
+| People more than 60 min away on my map | 1.31 M<!--map.osm.far_people--> | 1.13 M<!--map.osm_any_care.far_people--> |
+| … of whom also on theirs | 52%<!--map.osm.far_overlap--> | 59%<!--map.osm_any_care.far_overlap--> |
+| Correlation (Pearson), all cells | 0.87<!--map.osm.pearson--> | 0.86<!--map.osm_any_care.pearson--> |
+| Rank correlation (Spearman), all cells | 0.82<!--map.osm.spearman--> | 0.83<!--map.osm_any_care.spearman--> |
 | Median difference, all cells (mine − theirs) | 7.6<!--map.osm.median_difference--> min | 5.4<!--map.osm_any_care.median_difference--> min |
 | Median difference, weighted by people | 1.0<!--map.osm.median_difference_people--> min | 0.7<!--map.osm_any_care.median_difference_people--> min |
+
+People live in only 25,324<!--map.pixels_people--> of the cells, so the "all cells" rows mostly describe empty desert. Theirs puts
+1.11 M<!--map.map.far_people--> people more than 60 minutes away, close to my total, but a large part of them are different people. That group is what the
+siting step works on, so this is the weakest point of agreement.
+
+How the chosen sites look on their map (people each would newly reach, and how many of them are also more than 60 minutes away there):
+
+| List | Site | Newly reached | Also far on their map |
+|---|---|---|---|
+| OSM | 989, Sukkur | 140,000<!--site_map.osm.989.reached--> | 70,000<!--site_map.osm.989.also_far--> |
+| OSM | 1018, Dadu | 51,000<!--site_map.osm.1018.reached--> | 0<!--site_map.osm.1018.also_far--> |
+| OSM | 1574, Tharparkar | 130,000<!--site_map.osm.1574.reached--> | 130,000<!--site_map.osm.1574.also_far--> |
+| OSM | 1774, Tharparkar | 89,000<!--site_map.osm.1774.reached--> | 11,000<!--site_map.osm.1774.also_far--> |
+| OSM | 1783, Thatta | 81,000<!--site_map.osm.1783.reached--> | 45,000<!--site_map.osm.1783.also_far--> |
+| OSM + official | 884, Qambar Shahdadkot | 29,000<!--site_map.osm_official.884.reached--> | 12,000<!--site_map.osm_official.884.also_far--> |
+| OSM + official | 1007, Khairpur | 64,000<!--site_map.osm_official.1007.reached--> | 28,000<!--site_map.osm_official.1007.also_far--> |
+| OSM + official | 1574, Tharparkar | 130,000<!--site_map.osm_official.1574.reached--> | 130,000<!--site_map.osm_official.1574.also_far--> |
+| OSM + official | 1774, Tharparkar | 89,000<!--site_map.osm_official.1774.reached--> | 11,000<!--site_map.osm_official.1774.also_far--> |
+| OSM + official | 1855, Thatta | 53,000<!--site_map.osm_official.1855.reached--> | 49,000<!--site_map.osm_official.1855.also_far--> |
 
 Neighbouring cells are alike, so the number of cells says nothing about how certain the correlation is, and I give no interval.
 

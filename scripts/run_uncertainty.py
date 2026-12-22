@@ -3,17 +3,19 @@
     python scripts/run_uncertainty.py    # after run_access.py; takes hours, saves as it goes and picks up where it stopped
 """
 import csv
+import hashlib
 import sys
 
 import numpy as np
 import pandas as pd
 
 from access.siting import covered, exact, greedy, group_demand
-from common import (DATA, LIMIT, SPEEDS, WORK, classes, histogram, minutes_from, names, parallel, people, pop, scratch_grid,
+from common import (DATA, LIMIT, SPEEDS, classes, district, histogram, minutes_from, names, parallel, people, pop, scratch_grid,
                     site_covers, sources)
 
 RUNS, SPREAD, DROPS, SEED = 200, 0.3, 50, 20221222
 K = 5
+MAIN_SITE = 1574  # the site the write-up recommends; its own gain is tracked in every run
 POOL = 150
 
 
@@ -46,6 +48,20 @@ def far_covers(name, cells, speeds, threads=False):
     return covers, pop.ravel()[far].astype(float)
 
 
+def check_inputs():
+    """Refuse to add runs to files made from other inputs (a new OSM extract, other speeds, other candidate sites)."""
+    cells = pd.read_csv(DATA / 'candidate_sites.csv').cell.to_numpy()
+    digest = hashlib.sha256()
+    for a in (classes, pop, district, sources('osm'), sources('osm_official'), cells, SPEEDS):
+        digest.update(np.ascontiguousarray(a).tobytes())
+    path = DATA / 'mc_inputs.sha256'
+    if path.exists() and path.read_text().strip() != digest.hexdigest():
+        sys.exit('The grid, hospitals, sites or speeds changed since data/mc_*.csv were made. Delete data/mc_* and run again.')
+    if not path.exists() and list(DATA.glob('mc_*.csv')):
+        sys.exit('data/mc_*.csv exist but mc_inputs.sha256 is missing, so I cannot tell what they were made from. Delete data/mc_*.')
+    path.write_text(digest.hexdigest() + '\n')
+
+
 def append(path, header, rows):
     new = not path.exists()
     with open(path, 'a', newline='') as f:
@@ -56,6 +72,7 @@ def append(path, header, rows):
 
 
 def main():
+    check_inputs()
     rng = np.random.default_rng(SEED)
     factors = rng.uniform(1 - SPREAD, 1 + SPREAD, (RUNS, len(SPEEDS)))
     pd.DataFrame(factors).to_csv(DATA / 'mc_speed_factors.csv', index_label='run')
@@ -108,6 +125,18 @@ def main():
             append(path, ['set', 'run', 'far_people', 'exact_people', 'greedy_people', 'base_sites_people', 'exact_sites'],
                    parallel(site, jobs[i:i + 8]))
             print('siting', name, i + 8, 'of', len(jobs), flush=True)
+
+
+    path = DATA / 'mc_main_site.csv'
+    cell = all_sites.cell.to_numpy()[[MAIN_SITE]]
+
+    def main_site(job):
+        name, run = job
+        covers, weights = far_covers(name, cell, SPEEDS * factors[run])
+        return (name, run, weights.sum().round(), weights[covers[0]].sum())
+    jobs = [('osm_official', r) for r in range(RUNS) if ('osm_official', r) not in done(path)]
+    for i in range(0, len(jobs), 8):
+        append(path, ['set', 'run', 'far_people', 'people'], parallel(main_site, jobs[i:i + 8]))
 
 
 if __name__ == '__main__':

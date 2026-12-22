@@ -75,7 +75,7 @@ def main():
     # 1. travel time
     fig, axes = plt.subplots(1, 2, figsize=(12.8, 8.2))
     fig.subplots_adjust(0.01, 0.1, 0.99, 0.88, wspace=0.02)
-    title(fig, 'Most of Sindh is within an hour of a hospital, if you have a vehicle. The desert and the delta are not.',
+    title(fig, 'Most people more than an hour from a hospital live in Tharparkar and Thatta',
           'Minutes to the nearest hospital: walking off-road at 5 km/h, driving on roads. Blank = water or no route.')
     for ax, s in zip(axes, ('osm', 'osm_official')):
         t = np.where(inside & np.isfinite(m := np.load(WORK / f'minutes_{s}.npy')) & (grid['classes'] > 0), m, np.nan)
@@ -177,7 +177,7 @@ def main():
         sindh.boundary.plot(ax=ax, color=BG, lw=0.9)
         bare(ax, fe)
         within = n['flood.osm_official.both.cut.before'] if kind == 'before' else n[f'flood.osm_official.both.{kind}.after']
-        ax.set_title(f'{label}: {within:.0%} within 60 min', loc='left', fontsize=11, color=TXT)
+        ax.set_title(f'{label}: {within:.1%} within 60 min', loc='left', fontsize=11, color=TXT)
     cb = fig.colorbar(im, cax=fig.add_axes([0.2, 0.065, 0.35, 0.016]), orientation='horizontal', ticks=STEPS[:-1])
     cb.ax.set_xticklabels(['0', '15', '30', '60', '120', '240 min']), cb.outline.set_visible(False)
     fig.legend(handles=[Patch(color=AMBER, label='no route (flooded or cut off)')], loc=(0.6, 0.05), fontsize=9.5)

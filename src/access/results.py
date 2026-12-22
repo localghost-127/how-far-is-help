@@ -130,6 +130,8 @@ def compute(solve=True):
     for s in ('osm', 'osm_official'):
         for extent in ('both', 'unet'):
             # people whose own home stayed dry but who lost 60-minute access because the way there flooded
+            had = fz[f'{s}|before'][:, :61].sum() - fz[f'{s}|{extent}|before|dry_home'][:, :61].sum()
+            out[f'flood.{s}.{extent}.home_flooded_had_access'] = float(had)
             for mode in ('cut', 'slow'):
                 out[f'flood.{s}.{extent}.{mode}.dry_home_lost'] = float(
                     fz[f'{s}|{extent}|before|dry_home'][:, :61].sum() - fz[f'{s}|{extent}|{mode}|dry_home'][:, :61].sum())
@@ -197,6 +199,16 @@ def compute(solve=True):
             for c in ('exact_people', 'far_people'):
                 out[f'mc_siting.{s}.{c}_lo'], out[f'mc_siting.{s}.{c}_hi'] = map(float, interval(g[c]))
 
+    path = DATA / 'mc_main_site.csv'
+    if path.exists():
+        g = pd.read_csv(path).people
+        out['main_site.people_lo'], out['main_site.people_hi'] = map(float, interval(g))
+    path = DATA / 'sites_vs_map.csv'
+    if path.exists():
+        for r in pd.read_csv(path).itertuples():
+            out[f'site_map.{r.set}.{r.site}.reached'] = float(r.newly_reached)
+            out[f'site_map.{r.set}.{r.site}.also_far'] = float(r.also_far_on_map)
+
     path = DATA / 'validation_1km.npz'
     if path.exists():
         v = np.load(path)
@@ -208,7 +220,14 @@ def compute(solve=True):
             out[f'map.{s}.spearman'] = float(np.corrcoef(pd.Series(a).rank(), pd.Series(b).rank())[0, 1])
             out[f'map.{s}.median_difference'] = float(np.median(a - b))
             out[f'map.{s}.median_difference_people'] = weighted_quantile(a - b, w, 0.5)
+            lived_in = w > 0
+            out[f'map.{s}.pearson_people'] = float(np.corrcoef(a[lived_in], b[lived_in])[0, 1])
+            out[f'map.{s}.far_people'] = float(w[a > 60].sum())
+            out[f'map.{s}.far_on_both'] = float(w[(a > 60) & (b > 60)].sum())
+            out[f'map.{s}.far_overlap'] = out[f'map.{s}.far_on_both'] / out[f'map.{s}.far_people']
             out[f'map.{s}.within_60'] = float(w[a <= 60].sum() / w.sum())
+        out['map.pixels_people'] = float((w > 0).sum())
+        out['map.map.far_people'] = float(w[v['map'] > 60].sum())
         out['map.map.within_60'] = float(w[v['map'] <= 60].sum() / w.sum())
     return out
 

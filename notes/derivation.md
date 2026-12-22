@@ -74,12 +74,14 @@ This is the result of Nemhauser, Wolsey and Fisher (1978). The middle expression
 
 - The bound applies to **people newly covered**, which is what `data/siting_*.csv` holds. Applied to the total share
   within 60 minutes it would look far better than it is, because most people are covered before anything is built.
-- It is a worst case. `python -m access.results` checks greedy against the integer program on the real data for every k
-  from 1 to 10; the README gives the ratios.
+- It is a worst case. `python -m access.results` checks greedy against the saved integer-program answers for every k from 1 to
+  10, and solves the program again for k = 1, 3, 5 and 10; `notes/methods.md` gives the ratios.
 - It compares greedy with the best answer **to this model**. It says nothing about whether the roads, speeds, hospital
   list or candidate sites are right. Those are a much larger source of error: see the uncertainty section of `notes/methods.md`.
-- The proof needs coverage to be yes or no and each site's cover Sⱼ to be fixed in advance. Both hold here, because
-  building a hospital doesn't change travel speeds. It would fail with, for example, limited beds shared between sites.
+- The proof needs only that f is monotone and submodular. Here that follows because each site's cover Sⱼ is fixed in advance: building
+  one hospital doesn't change what another can reach. It would fail if one site's value depended on another being built, such
+  as a referral pair, or a hospital that only helps once a second site brings a road. Limited beds alone don't break it, as long as
+  people are assigned to hospitals in the best possible way.
 
 ## References
 
