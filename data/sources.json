@@ -1,0 +1,44 @@
+{
+  "pakistan-latest.osm.pbf": {
+    "url": "https://download.geofabrik.de/asia/pakistan-latest.osm.pbf",
+    "fetched": "2026-12-22",
+    "last_modified": "Tue, 22 Dec 2026 00:11:12 GMT",
+    "bytes": 159067686,
+    "sha256": "2cebdf8a93e78ed6d9f9a3938a9350b1ab5dbeea327aed157899ff31d1e3c828"
+  },
+  "pak_ppp_2020_UNadj_constrained.tif": {
+    "url": "https://data.worldpop.org/GIS/Population/Global_2000_2020_Constrained/2020/BSGM/PAK/pak_ppp_2020_UNadj_constrained.tif",
+    "fetched": "2026-12-22",
+    "last_modified": "Sun, 20 Sep 2020 00:30:23 GMT",
+    "bytes": 19136621,
+    "sha256": "d54818e7d03427f6d9547ce4202aea3032b62feefe236f82eb15e52f5c6f5139"
+  },
+  "PAK_ADM0.geojson": {
+    "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM0/geoBoundaries-PAK-ADM0.geojson",
+    "fetched": "2026-12-22",
+    "last_modified": null,
+    "bytes": 2676158,
+    "sha256": "3cbc807878e2a429deb3439055da4174de91cb6cad6afbbafcdf9cf21bd735a8"
+  },
+  "PAK_ADM1.geojson": {
+    "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM1/geoBoundaries-PAK-ADM1.geojson",
+    "fetched": "2026-12-22",
+    "last_modified": null,
+    "bytes": 186235,
+    "sha256": "5cc2d67a2ed6457265bbca15b285182b339c98ee94e9b3ecac1d67f40113d8ef"
+  },
+  "PAK_ADM2.geojson": {
+    "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAK/ADM2/geoBoundaries-PAK-ADM2.geojson",
+    "fetched": "2026-12-22",
+    "last_modified": null,
+    "bytes": 1083242,
+    "sha256": "fb910d85daf6eef60cc67fb32a1a568174067dcf6cc5654629c8a06b7328bbb0"
+  },
+  "map_travel_time_healthcare_2019.tif": {
+    "url": "https://data.malariaatlas.org/geoserver/ows?service=WCS&version=2.0.1&request=GetCoverage&coverageId=Accessibility__202001_Global_Motorized_Travel_Time_to_Healthcare&format=image/geotiff&subset=Long(66.0,71.8)&subset=Lat(23.0,29.2)",
+    "fetched": "2026-12-22",
+    "last_modified": null,
+    "bytes": 4194740,
+    "sha256": "2ebd6ce1883766e9e84819f65700b4f28f4909edbe40b8b32afa6e2e30709cfa"
+  }
+}

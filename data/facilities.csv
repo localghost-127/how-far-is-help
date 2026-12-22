@@ -1,0 +1,2199 @@
+osm_id,name,kind,looks_like_hospital,lon,lat,row,col,district
+node/479737407,Alvi Dental Hospital,hospital,False,67.05441,24.8564,4817,939,Karachi
+node/732019120,Tania Clinic,clinic,False,67.05702,24.89477,4771,942,Karachi
+node/955183623,HIRA hospital,hospital,True,68.85544,27.69121,1416,3101,Sukkur
+node/1088992109,DOCTORS PLAZA,hospital,True,68.35675,25.3712,4200,2502,Hyderabad
+node/1093392155,Memon Hospital,hospital,True,68.37656,25.39546,4170,2526,Hyderabad
+node/1096136959,Red Crescent Institute of Cardiology,hospital,True,68.34795,25.37257,4198,2492,Hyderabad
+node/1099449484,,hospital,True,68.35541,25.37409,4196,2500,Hyderabad
+node/1101278044,,hospital,True,68.36294,25.39226,4174,2510,Hyderabad
+node/1102236416,Red Crescent General Hospital Hilal E Ahmer,hospital,True,68.3524,25.36827,4203,2497,Hyderabad
+node/1107332782,,hospital,True,68.36277,25.33434,4244,2509,Hyderabad
+node/1119754101,Homeo Pathic Hospital,hospital,False,68.37595,25.3882,4179,2525,Hyderabad
+node/1410491679,RAB Medical Centre,hospital,True,67.08859,24.92232,4738,980,Karachi
+node/1410491682,Samdani Hospital,hospital,True,67.08829,24.92158,4739,980,Karachi
+node/1428217425,Family Wing,hospital,True,66.94521,24.88101,4788,808,Karachi
+node/1428217500,PAF Hospital,hospital,True,66.94713,24.88198,4787,811,Karachi
+node/1428217511,M I Room,hospital,True,66.9486,24.88012,4789,812,Karachi
+node/1428265981,Medical Institute,hospital,True,66.95299,24.88818,4779,818,Karachi
+node/1674843648,O.P.D.,hospital,True,68.27088,25.43405,4124,2399,Jamshoro
+node/2552024424,Al Hadeed Medical Centre,hospital,True,67.35545,24.87004,4801,1301,Karachi
+node/2671312033,Agha Khan Hospital for Women,hospital,True,67.06468,24.92658,4733,952,Karachi
+node/2671409823,Ziauddin Hospital North Nazimabad,hospital,True,67.04471,24.92393,4736,928,Karachi
+node/2987679194,,clinic,False,68.84389,27.70294,1401,3087,Sukkur
+node/3347095148,Sheikh Zayid Hospital,hospital,True,70.31367,28.41758,544,4850,
+node/3700123152,Agha Khan Medical Laboratory,clinic,False,68.12237,26.84393,2432,2221,Naushehro Feroze
+node/3823314814,Wapda Hospital Guddu,hospital,True,69.6765,28.4335,525,4086,
+node/3945273627,Dr Essa Clinical Laboratory,hospital,False,67.14878,24.93816,4719,1053,Karachi
+node/3947043735,Al Rehman Hospital,hospital,True,67.14932,24.93889,4718,1053,Karachi
+node/4319407286,Zia uddin Hospital (OPD),hospital,True,67.04691,24.92435,4736,930,Karachi
+node/4328229490,Bhatti hospital,hospital,True,68.85842,27.69327,1413,3104,Sukkur
+node/4344000389,CMH Malir,hospital,True,67.21432,24.94948,4706,1131,Karachi
+node/4367461191,Taj Medical Center,hospital,True,67.09149,24.92526,4735,984,Karachi
+node/4430621589,Shaukat Khanum Memorial Cancer Hospital-Phase 7,hospital,True,67.07716,24.82538,4855,967,Karachi
+node/4496336860,Akhtar Eye Hospital,hospital,True,67.09222,24.92252,4738,985,Karachi
+node/4520352289,PAF Hospital Faisal,clinic,False,67.11597,24.89016,4777,1013,Karachi
+node/4547647597,Dr. Asad,clinic,False,67.03314,24.82419,4856,914,Karachi
+node/4571041992,,clinic,False,68.77358,27.57844,1551,3002,Khairpur
+node/4610363491,"Civil hospital, Karachi",hospital,True,67.01168,24.85945,4814,888,Karachi
+node/4611200091,NIBD Hospital,hospital,True,67.07839,24.89762,4768,968,Karachi
+node/4666595589,,clinic,False,67.49521,26.57178,2759,1468,Dadu
+node/4666595590,,clinic,False,67.49524,26.57177,2759,1468,Dadu
+node/4723979440,BMI Physio,clinic,False,67.02327,24.81795,4863,902,Karachi
+node/4724110185,Parklane Hospital,hospital,True,67.03142,24.8167,4865,912,Karachi
+node/4734023561,Usmania Hospital,hospital,True,67.0533,24.8868,4781,938,Karachi
+node/4734023579,Wazeer Patti Wala,clinic,False,67.03099,24.89272,4774,911,Karachi
+node/4734023590,Karachi X-ray,clinic,False,67.03102,24.91958,4742,911,Karachi
+node/4734023597,Safi Hospital,hospital,True,67.0383,24.93145,4727,920,Karachi
+node/4734370142,Zubaida Medical Hospital,hospital,True,67.08223,24.88333,4785,973,Karachi
+node/4734370156,Medicare Cardiac & General Hospital,hospital,True,67.06357,24.88096,4788,950,Karachi
+node/4737625706,Ali Medical Complex,hospital,True,67.1547,24.88638,4781,1060,Karachi
+node/4737664783,FOMG Hospital,hospital,True,67.1751,24.88514,4783,1084,Karachi
+node/4737680866,Doctors Plaza,hospital,True,67.17924,24.88365,4785,1089,Karachi
+node/4737685499,Dr Mehdi A Manji Laboratory,clinic,False,67.18019,24.8833,4785,1090,Karachi
+node/4737685500,Aga Khan University Hospital Medical Centre Malir,hospital,True,67.18059,24.88312,4785,1091,Karachi
+node/4737685501,Dr Atiq Orthopedic & Medical Centre,hospital,True,67.18091,24.88303,4785,1091,Karachi
+node/4737689208,Al Mumtaz Hospital,hospital,True,67.18204,24.88264,4786,1092,Karachi
+node/4737689209,Nehal Hospital,hospital,True,67.18217,24.88251,4786,1093,Karachi
+node/4737716791,Dr Khan Laboratory & Diagnostic Centre,hospital,False,67.18569,24.88065,4788,1097,Karachi
+node/4737716792,Hassan General Hospital,hospital,True,67.18582,24.88053,4788,1097,Karachi
+node/4737814936,Aurangzeb Hospital,hospital,True,67.20799,24.85917,4814,1124,Karachi
+node/4737820029,Hamid Hospital,hospital,True,67.21083,24.85444,4820,1127,Karachi
+node/4738010732,Midway Hospital,hospital,True,67.03106,24.92042,4740,911,Karachi
+node/4738010733,Abbasi Shaheed Trauma Centre,hospital,True,67.02961,24.92115,4740,910,Karachi
+node/4738085528,Hanif Hospital Diagnostic Centre,hospital,True,67.03321,24.92499,4735,914,Karachi
+node/4738085531,Asghar Hospital,hospital,True,67.03424,24.92519,4735,915,Karachi
+node/4738135538,Lab Test Clinical Laboratory,clinic,False,67.03424,24.9284,4731,915,Karachi
+node/4738135542,Life Line Hospital,hospital,True,67.03613,24.92915,4730,917,Karachi
+node/4739321179,Madina Medical Center,hospital,True,67.29329,24.83783,4840,1226,Karachi
+node/4739587131,Dr Essa Laboratory & Diagnostic Centre,clinic,False,67.04942,24.94107,4716,933,Karachi
+node/4739587133,MediComplex Hospital,hospital,True,67.04923,24.94168,4715,933,Karachi
+node/4739600300,Remedial Center - Hospital & Nursing Home,hospital,True,67.04969,24.9458,4710,934,Karachi
+node/4739617892,Alvi's Skin and Laser Complex (Dr Khurshid H Alvi),hospital,True,67.05316,24.94642,4709,938,Karachi
+node/4739775279,Munawar Hospital,hospital,True,67.05173,24.9318,4727,936,Karachi
+node/4739782288,Saima Clinic,clinic,False,67.3542,24.86982,4801,1299,Karachi
+node/4739782289,City Medical Centre,clinic,False,67.35397,24.86826,4803,1299,Karachi
+node/4739830940,Alkhidmat Fareeda Yaqoob,clinic,False,67.37256,24.87083,4800,1321,Karachi
+node/4739833630,Ahmed AttariMedical Store,clinic,False,67.09456,24.93263,4726,987,Karachi
+node/4739833631,Sailani Medical & Super Store,clinic,False,67.09426,24.93244,4726,987,Karachi
+node/4739833640,Hopes Medical Store At Cardio,hospital,False,67.08017,24.93398,4724,970,Karachi
+node/4739833641,Kkf  Medical Store,hospital,False,67.08021,24.93391,4724,970,Karachi
+node/4739903920,Agha Khan Diagnostic Center,hospital,True,67.03376,24.9385,4719,915,Karachi
+node/4740020139,North Karachi Hhospital,hospital,True,67.06307,24.97276,4678,950,Karachi
+node/4740020149,A To Z Clinic,clinic,False,67.06306,24.96583,4686,950,Karachi
+node/4740020151,Shed Homes Complex & Hospital,hospital,True,67.05851,24.96573,4686,944,Karachi
+node/4740020152,Aiwan e Tijarat O Sanat Hospital,hospital,True,67.05685,24.96588,4686,942,Karachi
+node/4740117260,Mumtaz Hospital,hospital,True,67.05298,24.94952,4706,938,Karachi
+node/4741344822,Florence Medical Centre,clinic,False,67.04813,24.94198,4715,932,Karachi
+node/4741397133,Government Children Hospital,hospital,True,67.06111,24.96316,4689,947,Karachi
+node/4741525043,Rafah e Aam Medical Centre,hospital,True,67.06627,24.93819,4719,954,Karachi
+node/4741607554,Maymar Dental Care Center,clinic,False,67.12998,25.02626,4613,1030,Karachi
+node/4741616553,Aga Hospital,hospital,True,67.12878,25.02248,4618,1029,Karachi
+node/4741865099,Asfar Memorial Hospital,hospital,True,67.13013,25.01632,4625,1030,Karachi
+node/4741865106,Maymar Medical Center,hospital,True,67.12759,25.0145,4628,1027,Karachi
+node/4742815625,Ali Clinic,clinic,False,67.01766,24.81163,4871,895,Karachi
+node/4757902881,Sindh Social Scurity Hospital,hospital,True,67.01525,24.92601,4734,892,Karachi
+node/4757978642,Kulsum Bai Valika Hospital,hospital,True,67.01557,24.92722,4732,893,Karachi
+node/4758017032,Kashif Iqbal Thalassemia Care Center,hospital,True,67.10598,24.90067,4764,1001,Karachi
+node/4758078463,Ali Clinic,clinic,False,67.10676,24.90945,4754,1002,Karachi
+node/4758078472,Mahtab Clinic,clinic,False,67.10774,24.90882,4754,1003,Karachi
+node/4758078473,Madina Medical Store,clinic,False,67.10728,24.90853,4755,1003,Karachi
+node/4758115388,Naveed Hijama Clinic,clinic,False,67.10815,24.90841,4755,1004,Karachi
+node/4761891272,Clifton Kidney & General Hospital,hospital,True,67.02229,24.81622,4866,901,Karachi
+node/4761891273,Al-Hayat Clinic,clinic,False,67.02159,24.81565,4866,900,Karachi
+node/4762117190,Liaquat National Hospital & Medical College,hospital,True,67.06763,24.89048,4776,955,Karachi
+node/4762522260,Bilal Hijama Clinic,clinic,False,67.08977,24.90845,4755,982,Karachi
+node/4762593168,Rameez Clinic,clinic,False,67.08051,24.90432,4760,971,Karachi
+node/4762613097,Usman Memorial Hospital,hospital,True,67.05714,24.91427,4748,943,Karachi
+node/4764497924,Umeed-e-Seher Old Age Home,hospital,True,67.18575,24.90104,4764,1097,Karachi
+node/4764575641,"DHO Malir, Model Town Health Office",hospital,True,67.18886,24.90248,4762,1101,Karachi
+node/4764575642,Model Colony Town Hospital,hospital,True,67.18872,24.90278,4762,1100,Karachi
+node/4764575650,Shiraz Medical Center,hospital,True,67.1916,24.90186,4763,1104,Karachi
+node/4764777139,Imam Clinic,clinic,False,67.19771,24.89638,4769,1111,Karachi
+node/4764777143,Ain-Dental Clinic,clinic,False,67.19579,24.89394,4772,1109,Karachi
+node/4767455641,Pakistan Health Care Trust Hospital,hospital,True,67.19763,24.90246,4762,1111,Karachi
+node/4767455654,Sindh Heart Hospital,hospital,True,67.20105,24.90136,4763,1115,Karachi
+node/4767455692,Government Saudabad Hospital,hospital,True,67.21126,24.90303,4761,1128,Karachi
+node/4767455693,Khokrapar No.2 Govt Hospital,hospital,True,67.21136,24.90344,4761,1128,Karachi
+node/4767455701,Alleviate Addiction Suffering Trust,hospital,True,67.21446,24.89802,4767,1131,Karachi
+node/4767542676,Shahid Clinic,clinic,False,67.19749,24.89117,4776,1111,Karachi
+node/4767596793,Rashid Clinic,clinic,False,67.19327,24.88177,4787,1106,Karachi
+node/4767647536,Al-Ibrahim Eye Hospital,hospital,True,67.22477,24.88487,4783,1144,Karachi
+node/4767920568,Al-Mansoor Clininc,clinic,False,67.14565,24.8817,4787,1049,Karachi
+node/4767920570,Cardiac Emergency Centre,hospital,True,67.1453,24.88118,4788,1048,Karachi
+node/4769325040,Hashmanis Hospital,hospital,True,67.03466,24.86972,4801,916,Karachi
+node/4769518748,East Side Hospital - Korangi,hospital,True,67.11883,24.838,4839,1017,Karachi
+node/4769800425,Bilqees Memorial Hospital,hospital,True,67.10714,24.81911,4862,1003,Karachi
+node/4769800426,Bilquees Hospital,hospital,True,67.10781,24.81971,4861,1003,Karachi
+node/4769800460,New Urgent Care Hospital,hospital,True,67.11621,24.81893,4862,1013,Karachi
+node/4769800475,Sheikh Muhammad Saeed Memorial Hospital,hospital,True,67.12016,24.81468,4867,1018,Karachi
+node/4769824154,Orionomni Car Clinic,clinic,False,67.13427,24.83801,4839,1035,Karachi
+node/4769937767,Shahid Medical Center Korangi 1,hospital,True,67.13326,24.82223,4858,1034,Karachi
+node/4769977947,Hussaini Hospital,hospital,True,67.06926,24.88117,4788,957,Karachi
+node/4769985101,Star Charitable Clinic,clinic,False,67.13209,24.85978,4813,1033,Karachi
+node/4769985102,Star Charitable Clinic,clinic,False,67.13724,24.85757,4816,1039,Karachi
+node/4770056035,Agha Khan Laboratory,clinic,False,67.06127,24.80668,4877,948,Karachi
+node/4770282107,Chughtai Laboratory,clinic,False,67.07013,24.81376,4868,958,Karachi
+node/4770980719,Najum Clinic,clinic,False,67.06843,24.87346,4797,956,Karachi
+node/4772708950,Rida Medical Centre,hospital,True,67.12053,24.90955,4754,1019,Karachi
+node/4772802712,Cure Clinic,clinic,False,67.13139,24.91793,4743,1032,Karachi
+node/4773096210,The Modern Hospital,hospital,True,67.10732,24.92601,4734,1003,Karachi
+node/4773096342,Zain Hospital,hospital,True,67.1393,24.93634,4721,1041,Karachi
+node/4773122772,Batool General Hospital,hospital,True,67.13962,24.93363,4725,1042,Karachi
+node/4773268349,Fatima Dental Hospital,hospital,False,67.06199,24.88048,4788,948,Karachi
+node/4773326177,Vision Trust,hospital,True,67.06535,24.88358,4785,952,Karachi
+node/4773373082,Health Vision Hospital,hospital,True,67.07269,24.88402,4784,961,Karachi
+node/4773397451,Hill Park General Hospital,hospital,True,67.07404,24.87409,4796,963,Karachi
+node/4773397455,Bait-ul-sukoon Cancer hospital,hospital,True,67.07349,24.8728,4798,962,Karachi
+node/4773397457,Samad Clinic Shaheed-e-Millat Rd karachi,hospital,True,67.07394,24.87219,4798,963,Karachi
+node/4774504572,Agha Khan Collection Services,clinic,False,67.06136,24.84065,4836,948,Karachi
+node/4774619852,Boulevard Hospital,hospital,True,67.06988,24.8371,4840,958,Karachi
+node/4774671212,Neuro Care,clinic,False,67.06404,24.88063,4788,951,Karachi
+node/4774671213,Al-Khaleej Towers,hospital,True,67.06394,24.88068,4788,951,Karachi
+node/4774769860,Medical Health Care Services- Zamzama,clinic,False,67.03997,24.81796,4863,922,Karachi
+node/4775013572,Role Model Hijama Centre,hospital,True,67.0645,24.87749,4792,951,Karachi
+node/4775013574,Sindhlab,clinic,False,67.06376,24.87786,4792,951,Karachi
+node/4775014532,Fawad Eye Hospital,hospital,True,67.05355,24.88514,4783,938,Karachi
+node/4779033036,The Dow Clinical & Research Laboratory,clinic,False,67.06312,24.88856,4779,950,Karachi
+node/4779033041,Kara Medical Clinic,clinic,False,67.06419,24.88994,4777,951,Karachi
+node/4781359939,Babar Hospital,hospital,True,67.06931,24.89805,4767,957,Karachi
+node/4783144512,Razia Medical Centre,hospital,True,67.26337,24.83636,4841,1190,Karachi
+node/4783144514,Saleh Shifa Hospital,hospital,True,67.26093,24.83623,4842,1187,Karachi
+node/4784947864,National Aids Centre,clinic,False,67.00485,24.81364,4869,880,Karachi
+node/4785947196,Clifton Hospital,hospital,True,67.03141,24.82112,4860,912,Karachi
+node/4785947197,Jinnah Post Graduate Medical Centre,hospital,True,67.04713,24.85174,4823,931,Karachi
+node/4786004047,Prime Health Care,hospital,True,67.06549,24.7795,4910,953,
+node/4786004080,One Step Diagnostics OSD,hospital,True,67.06533,24.7914,4895,952,
+node/4786100669,Arif Defence Medical Centre,hospital,True,67.05489,24.78415,4904,940,
+node/4786285990,DHA Medical Centre,hospital,True,67.06329,24.80438,4880,950,Karachi
+node/4786500628,Bluedot Healthcare,hospital,True,67.05096,24.79659,4889,935,
+node/4786500667,Mahnoor Medical Center,hospital,True,67.08318,24.82381,4856,974,Karachi
+node/4786500668,Khan Cardiac Clinic,hospital,True,67.08199,24.82326,4857,972,Karachi
+node/4786500681,Sir Syed Hospital,hospital,True,67.07912,24.82936,4850,969,Karachi
+node/4786563402,Sir Syed Hospital,hospital,True,67.08077,24.82574,4854,971,Karachi
+node/4786568421,Medwin Hospital,hospital,True,67.07189,24.82059,4860,960,Karachi
+node/4790030988,Tahir Medical Centre,clinic,False,67.08195,24.88234,4786,972,Karachi
+node/4790094024,Jamal Noor Hospital,hospital,True,67.07631,24.88628,4781,966,Karachi
+node/4790118546,Foot Comfort Service,clinic,False,67.08468,24.87503,4795,976,Karachi
+node/4790118547,Dr.Saeed Diabetes Clinic & Foot care Center,clinic,False,67.08461,24.87489,4795,976,Karachi
+node/4790118548,Ahmed General Hospital,hospital,True,67.0843,24.87461,4795,975,Karachi
+node/4790118561,"Recovery House, Caravan Of Life Trust",hospital,True,67.08302,24.87354,4797,974,Karachi
+node/4790153225,PIA Medical Center,hospital,True,67.09326,24.87889,4790,986,Karachi
+node/4790153238,Dr. Pirzada Vet Clinic (Animal Centre),clinic,False,67.08966,24.8826,4786,982,Karachi
+node/4790169084,Neuropsychology Center Pakistan,hospital,True,67.04906,24.81402,4868,933,Karachi
+node/4790222404,Dar-ul-Hijama,hospital,True,67.05501,24.82737,4852,940,Karachi
+node/4790228471,Qamarul Islam Hospital,hospital,True,67.04898,24.8296,4849,933,Karachi
+node/4790228480,Dr Taj Medical & Diagnostic Centre,clinic,False,67.05068,24.82874,4851,935,Karachi
+node/4791722991,Life Care Consultant Clinics,clinic,False,67.07098,24.83613,4842,959,Karachi
+node/4791846660,Al Zaeem Medical Center,hospital,True,67.07295,24.8318,4847,962,Karachi
+node/4791846692,Agha Khan University Hospital,hospital,True,67.06553,24.82931,4850,953,Karachi
+node/4791846699,Sunset Poly Clinic,clinic,False,67.06788,24.83094,4848,955,Karachi
+node/4791866145,Mariam Hospital,hospital,True,67.08817,24.85045,4824,980,Karachi
+node/4791991077,Hamdard Matab,hospital,True,67.01106,24.85666,4817,887,Karachi
+node/4792035056,"Tanveer's Ultrasound Clinic, Sadar",hospital,True,67.02452,24.86463,4807,903,Karachi
+node/4792035066,OSP Karachi,clinic,False,67.02534,24.86608,4806,904,Karachi
+node/4792035067,Pakistan Medical Association,hospital,True,67.02498,24.86623,4806,904,Karachi
+node/4792035078,Taj Medical Complex,hospital,True,67.0307,24.86831,4803,911,Karachi
+node/4792035082,Advanced Radiology Clinic,clinic,False,67.03205,24.8681,4803,912,Karachi
+node/4793639799,Zainab Panjwani Memorial Hospital,hospital,True,67.03576,24.87432,4796,917,Karachi
+node/4793640255,HIJAMA CLINIC,clinic,False,67.05502,24.88418,4784,940,Karachi
+node/4793640281,Bantva Anis Hospital,hospital,True,67.07064,24.87741,4792,959,Karachi
+node/4793731858,Dr Azhra Hospital,hospital,True,67.10185,24.92291,4738,996,Karachi
+node/4798720020,Hashmanis Hospital,hospital,True,67.04073,24.82951,4850,923,Karachi
+node/4798720931,Clifton City Hospital,hospital,True,67.04134,24.83048,4848,924,Karachi
+node/4801763889,Medi Life Clinics,clinic,False,67.04002,24.80786,4876,922,Karachi
+node/4801763891,Healing Hands,clinic,False,67.03951,24.80839,4875,921,Karachi
+node/4801771626,Niazi Hospital- Tauheed Commercial,hospital,True,67.03878,24.80764,4876,921,Karachi
+node/4801771632,Oqaf Hospital,hospital,True,67.03565,24.80914,4874,917,Karachi
+node/4801879009,KKT Orthopedic Spine Center Karachi,hospital,True,67.02943,24.80833,4875,909,Karachi
+node/4804189021,The Psychiatric Clinic- Zamzama,clinic,False,67.04067,24.81797,4863,923,Karachi
+node/4805954557,The Skin Tronic Clinic- Zamzama,clinic,False,67.04281,24.81608,4866,925,Karachi
+node/4809862083,Rabia Moon Institute of Neurology Trust,hospital,True,67.04862,24.87395,4796,932,Karachi
+node/4809964495,T.O Clinic,hospital,True,67.09233,24.92475,4735,985,Karachi
+node/4809964833,Haji Rang Elahi Eye & General Hospital,hospital,True,67.09979,24.93197,4727,994,Karachi
+node/4809964839,Ayesha Medical Centre,hospital,True,67.10234,24.93224,4726,997,Karachi
+node/4810006256,Al-Raazia Clinic & Maternity Home,hospital,True,67.10433,24.93405,4724,999,Karachi
+node/4810006262,New Horizon Care Center (NHCC),hospital,True,67.08314,24.91848,4743,974,Karachi
+node/4810006275,Omair Sana Foundation,hospital,True,67.0908,24.92356,4737,983,Karachi
+node/4810084312,Agha Khan Laboratory,hospital,False,67.09569,24.91896,4742,989,Karachi
+node/4823245556,Awami Clinic And Maternity Home,clinic,False,68.31518,25.3645,4208,2452,Jamshoro
+node/4832801945,Gurnani Hospital Maternity Home,hospital,True,68.32423,25.37554,4194,2463,Jamshoro
+node/4836879515,Ghani Hospital,hospital,True,68.33771,25.38584,4182,2479,Hyderabad
+node/4838588845,Al Quresh Hospital,hospital,True,68.37117,25.40633,4157,2519,Hyderabad
+node/4841964525,Shafay Hospital,hospital,True,68.33466,25.39658,4169,2476,Hyderabad
+node/4845944816,Jijal Maa Hospital,hospital,True,68.34043,25.39946,4166,2483,Hyderabad
+node/4850042226,Bone care trauma center,hospital,True,68.36724,25.40438,4160,2515,Hyderabad
+node/4883101837,Al Barkat Welfare Medical Center,hospital,True,68.72151,25.46746,4084,2940,Tando Allahyar
+node/4883101840,Anum Maternity Center,hospital,True,68.70534,25.46118,4092,2920,Tando Allahyar
+node/4883192338,Jamali Medical Centre,hospital,True,68.70231,25.46131,4091,2917,Tando Allahyar
+node/4883192339,National Medical Centre Tando Allahyar,hospital,True,68.70786,25.46158,4091,2923,Tando Allahyar
+node/4883192340,Civil Hospital,hospital,True,68.71071,25.46174,4091,2927,Tando Allahyar
+node/4883192341,Aga Khan University Hospital Laboratory,hospital,False,68.71599,25.46254,4090,2933,Tando Allahyar
+node/4883192342,Abdul Rafay Clinic,clinic,False,68.7189,25.46468,4087,2937,Tando Allahyar
+node/4883211917,YK Memorial Hospital,hospital,True,68.71934,25.45399,4100,2937,Tando Allahyar
+node/4883211918,Dr Rano Mal Clinic,clinic,False,68.7215,25.45496,4099,2940,Tando Allahyar
+node/4883211919,Muhammad Maternity & Child Hospital,hospital,True,68.71947,25.45669,4097,2937,Tando Allahyar
+node/4883211920,Hafeez Medical Center,clinic,False,68.71967,25.45702,4097,2938,Tando Allahyar
+node/4883212221,Dr Bhura Lal Memorial Hospital,hospital,True,68.71921,25.46033,4093,2937,Tando Allahyar
+node/4883212222,Sawera Clinic,clinic,False,68.71935,25.46032,4093,2937,Tando Allahyar
+node/4883212223,Al Khidmat Hospital,hospital,True,68.72316,25.46107,4092,2942,Tando Allahyar
+node/4883212224,Haris Clinic,clinic,False,68.72286,25.46207,4091,2941,Tando Allahyar
+node/4883212225,Khanzada Welfare Hospital,hospital,True,68.72087,25.46434,4088,2939,Tando Allahyar
+node/4883331101,Murk General Hospital,hospital,True,68.65759,25.76297,3729,2863,Sanghar
+node/4883331102,Suleman Roshan Hospital,hospital,True,68.63507,25.74734,3748,2836,Sanghar
+node/4883331103,Shahzad Hospital,hospital,True,68.65172,25.75844,3735,2856,Sanghar
+node/4883331104,Taluka Hospital Tandoadam,hospital,True,68.64975,25.76018,3733,2854,Sanghar
+node/4883331105,Hira Hospital,hospital,True,68.65608,25.7611,3732,2861,Sanghar
+node/4883331106,Uzair Clinic,hospital,True,68.65739,25.762,3731,2863,Sanghar
+node/4883331107,Kashif Medical Tando Adam,hospital,True,68.6591,25.76226,3730,2865,Sanghar
+node/4883331108,Chtia Baby Care Clinic,hospital,True,68.66011,25.76296,3729,2866,Sanghar
+node/4883370486,Dr Riaz Ahmed Hospital,hospital,True,68.66364,25.76416,3728,2870,Sanghar
+node/4883370487,Shahjahan Maternity Home,hospital,True,68.66279,25.76727,3724,2869,Sanghar
+node/4883370488,Nadeem General Hospiatal,hospital,True,68.66146,25.76693,3725,2868,Sanghar
+node/4883370490,Shahmeer Khan Memorial Hospital,hospital,True,68.65892,25.76842,3723,2865,Sanghar
+node/4883509154,Memon Hospital,hospital,True,68.53225,25.12403,4496,2713,Hyderabad
+node/4883541260,Cardio Hospital,hospital,True,68.53371,25.13689,4481,2714,Hyderabad
+node/4883541262,Ravi Child And Maternity Home,hospital,True,68.5337,25.12299,4497,2714,Hyderabad
+node/4883541264,Sindh Clinic And Maternity Home,hospital,True,68.53599,25.12356,4497,2717,Hyderabad
+node/4883541266,Habib Clinic & Maternity Home,clinic,False,68.53815,25.12221,4498,2720,Hyderabad
+node/4883541267,Shafia Clinic And Maternity Home,clinic,False,68.54163,25.12358,4497,2724,Hyderabad
+node/4883541269,Bismillah Clinic & Maternity Home,clinic,False,68.53587,25.11729,4504,2717,Hyderabad
+node/4883541270,Najeeb Clinic And Maternity Home,clinic,False,68.53889,25.12583,4494,2721,Hyderabad
+node/4883541271,Aga Khan University Hospital Laboratory,hospital,False,68.53864,25.12627,4493,2720,Hyderabad
+node/4883541272,Fahad Jabbar Ultrasound and Clinic,clinic,False,68.53747,25.12659,4493,2719,Hyderabad
+node/4883541275,Faraz Hospital,hospital,True,68.53858,25.12949,4490,2720,Hyderabad
+node/4883541276,Sadat Clinic And Maternity Home,clinic,False,68.54147,25.12877,4490,2724,Hyderabad
+node/4926641602,Dua Ultrasound,hospital,True,68.22132,27.56092,1572,2340,Qambar Shahdadkot
+node/4930511007,Farooq Medical & Dental Centre Larkana,hospital,False,68.21153,27.55532,1579,2328,Qambar Shahdadkot
+node/4946572431,Civil hospital main entrance,hospital,True,69.01349,25.52535,4015,3290,Mirpurkhas
+node/4959284323,Ali clinic Dr. Zafar Shaikh,clinic,False,69.01734,25.50948,4034,3295,Mirpurkhas
+node/4959284325,Khan clinic,clinic,False,69.01719,25.51224,4030,3295,Mirpurkhas
+node/4959291323,Dr. Shoaib Anwar,clinic,False,69.01368,25.51882,4022,3290,Mirpurkhas
+node/4959292921,Dr. Bahadur,clinic,False,69.01225,25.51923,4022,3289,Mirpurkhas
+node/4959486414,Gambat Hospital,hospital,True,68.52227,27.34497,1831,2701,Khairpur
+node/4986056621,M.M Medical Center Dr. Rana C. Rathore,clinic,False,69.0178,25.51534,4027,3295,Mirpurkhas
+node/5023622716,Basic Health Unit,clinic,False,67.05671,24.84758,4828,942,Karachi
+node/5051184069,Hassan Railway Hospital,hospital,True,67.04261,24.84256,4834,925,Karachi
+node/5063378221,baji house,clinic,False,67.18756,24.86888,4802,1099,Karachi
+node/5063491281,Pakistan Relief Foundation Hospital,hospital,True,67.13945,24.91225,4750,1041,Karachi
+node/5065686738,Agha Khan Laboratory Collection Point,clinic,False,67.06519,24.98683,4661,952,Karachi
+node/5066143325,Ziauddin Memorial Hospital,hospital,True,67.02645,24.91495,4747,906,Karachi
+node/5066999281,Shaukat Khanum Hospital,hospital,True,67.11312,24.96475,4687,1010,Karachi
+node/5067052807,Khan Medical Complex,hospital,True,67.13386,24.94873,4707,1035,Karachi
+node/5068951561,Ayesha General Hospital,hospital,True,67.35788,24.86663,4805,1303,Karachi
+node/5069109835,Faiz-e-Aam Medical Centre,hospital,True,67.12743,25.01602,4626,1027,Karachi
+node/5069109836,Faiz E Aam General Hospital And Maternity,hospital,True,67.12764,25.01624,4626,1027,Karachi
+node/5069109837,AKU Laboratory,clinic,False,67.12801,25.01666,4625,1028,Karachi
+node/5071297221,Aqeela Latif Memorial Hospital,hospital,True,67.06398,25.0012,4644,951,Karachi
+node/5078966617,Zeb Medical Center,hospital,True,67.0254,24.90923,4754,904,Karachi
+node/5078977952,MS Hospital,hospital,True,67.03049,24.90414,4760,911,Karachi
+node/5079173649,Baqai Oncology,hospital,True,67.0351,24.90786,4756,916,Karachi
+node/5079173650,Al Murtaza Hospital,hospital,True,67.03579,24.90787,4756,917,Karachi
+node/5079337544,Family Clinics,hospital,True,67.10189,25.03983,4597,996,Karachi
+node/5079542898,AO Medical Centre,hospital,True,67.03083,24.91416,4748,911,Karachi
+node/5079542899,Liaquat National Hospital,hospital,True,67.03084,24.91391,4748,911,Karachi
+node/5079542900,Doctors Plaza,hospital,True,67.03078,24.91253,4750,911,Karachi
+node/5079542915,Malik Hospital,hospital,True,67.02219,24.91337,4749,901,Karachi
+node/5081844141,Chiniot Mother and Child Hospital,hospital,True,67.03451,24.91828,4743,915,Karachi
+node/5084119281,Sahar Clinic,hospital,True,67.06282,24.96215,4690,949,Karachi
+node/5084174888,Qureshi Health Center,clinic,False,67.06308,24.96099,4692,950,Karachi
+node/5084263561,Al-Khidmat Medical Centre,hospital,True,67.06536,24.98473,4663,952,Karachi
+node/5084385865,Fatima Bai Tai Memorial Hospital,hospital,True,67.06141,24.91869,4743,948,Karachi
+node/5084385867,Memon Medical Complex,hospital,True,67.06212,24.91816,4743,949,Karachi
+node/5084590423,EYELAND Eye clinic,clinic,False,67.06456,24.87956,4790,951,Karachi
+node/5085898853,Dr. Khalid Bhatti Eye and Consulting Clinic,clinic,False,67.12038,24.91749,4744,1018,Karachi
+node/5086170865,Uzma Medical Center,hospital,True,67.06829,24.95659,4697,956,Karachi
+node/5088577346,Nashad Medical Centre,clinic,False,67.02964,24.94528,4711,910,Karachi
+node/5088577353,Askari hospital,hospital,True,67.02603,24.94694,4709,905,Karachi
+node/5088577359,Saud Hospital,hospital,True,67.0216,24.94657,4709,900,Karachi
+node/5088577369,Zubaida Medical Complex,hospital,True,67.01686,24.93929,4718,894,Karachi
+node/5088577372,Faraz Homeopathic Store,clinic,False,67.01631,24.94001,4717,894,Karachi
+node/5088685986,Marie Stopes Society Clinic,clinic,False,67.0113,24.94113,4716,888,Karachi
+node/5088685994,Banaras National Hospital,hospital,True,67.0085,24.94302,4713,884,Karachi
+node/5088733607,Social Security Hospital,hospital,True,67.006,24.94791,4708,881,Karachi
+node/5088969202,Ansari Medical Center,clinic,False,67.00267,24.94194,4715,877,Karachi
+node/5089149959,Hilal e Ahmer Pakistan,hospital,True,67.0021,24.93975,4717,877,Karachi
+node/5089149962,Life Care Medical Centre,hospital,True,67.00524,24.93888,4718,880,Karachi
+node/5089149965,Al Khidmat Hospital Orangi 5,hospital,True,67.00507,24.93814,4719,880,Karachi
+node/5091556132,Bilal Welfare Hospital,hospital,True,66.93673,24.86675,4805,798,Karachi
+node/5092989972,Salman Surgical Hospital,hospital,True,66.99418,24.90519,4759,867,Karachi
+node/5097989030,Sindh Government Hospital,hospital,True,67.00092,24.94962,4705,875,Karachi
+node/5097989043,Tawakel Medical Cenyer,clinic,False,67.00227,24.95264,4702,877,Karachi
+node/5100536829,Inayat Medical Center,clinic,False,66.98812,24.97355,4677,860,Karachi
+node/5100872905,Hajama Center,clinic,False,66.98411,24.9487,4707,855,Karachi
+node/5101083936,Mental Hospital,hospital,True,67.08214,24.89156,4775,973,Karachi
+node/5103425089,The New Revival Kainat Clinic Maternity Home,clinic,False,67.20633,24.83798,4839,1122,Karachi
+node/5103425098,Nawab Medical Complex,clinic,False,67.21707,24.83774,4840,1134,Karachi
+node/5103518890,Bilqees Sultan Medical Centre,clinic,False,67.2371,24.83597,4842,1159,Karachi
+node/5105344543,Nagori Hospital,hospital,True,67.26134,24.8346,4843,1188,Karachi
+node/5105590644,Hamdard University Hospital,hospital,True,67.03024,24.86801,4803,910,Karachi
+node/5105614320,Doctor's Plaza,hospital,True,67.03046,24.86755,4804,911,Karachi
+node/5109119036,Benazir Trauma Center,hospital,True,67.01079,24.86058,4812,887,Karachi
+node/5109119037,Eye OPD Civil Hospital,hospital,True,67.01192,24.8596,4813,888,Karachi
+node/5109489798,Tabba Heart Hospital,hospital,True,67.07611,24.93893,4718,965,Karachi
+node/5109530473,Mamji Hospital,hospital,True,67.0825,24.93632,4721,973,Karachi
+node/5109580863,Al-Murtaza Homeopathic,clinic,False,67.0799,24.94076,4716,970,Karachi
+node/5112691243,Balqis Cancer Hospital,hospital,True,67.06364,24.92837,4731,950,Karachi
+node/5112691244,Hakim Saeed Dawa Khana,clinic,False,67.06406,24.92795,4731,951,Karachi
+node/5115427051,Amjad Hospital,hospital,True,67.1053,24.91112,4752,1000,Karachi
+node/5115427068,Mufeed e Aam Dawakhana,clinic,False,67.10188,24.91436,4748,996,Karachi
+node/5115540200,Shan Hospital,hospital,True,67.09551,24.91913,4742,989,Karachi
+node/5117205313,Baqai University Hospital,hospital,True,67.03085,24.9161,4746,911,Karachi
+node/5117307661,Hamdard Foundation Pakistan,clinic,False,67.02859,24.91274,4750,908,Karachi
+node/5119465032,Sina Hospital,hospital,True,66.93601,24.92054,4740,797,Karachi
+node/5119821451,Bagh E Halar General Hospital,hospital,True,67.01793,24.87277,4798,896,Karachi
+node/5119821477,Gazdarabad hospital,hospital,True,67.01552,24.86981,4801,893,Karachi
+node/5123962267,Liyari Clinic,hospital,True,66.99971,24.86728,4804,874,Karachi
+node/5124205174,,hospital,True,67.02641,24.86203,4811,906,Karachi
+node/5124275220,Sindh Rangers Hospital,hospital,True,67.03204,24.92922,4730,912,Karachi
+node/5124425326,Dr Anthony Clinic,clinic,False,67.02865,24.86148,4811,908,Karachi
+node/5126962161,Ankle Seria Hospital,hospital,True,67.02364,24.86701,4805,902,Karachi
+node/5127759864,Urban Health Center Babar Market Landhi,hospital,True,67.19286,24.8445,4832,1105,Karachi
+node/5127759865,Landhi Cardiac Emergency Center,hospital,True,67.19304,24.84467,4831,1106,Karachi
+node/5127785877,SESSI Hospital - Mehran Highway,hospital,True,67.22571,24.83387,4844,1145,Karachi
+node/5127796859,Ibn-e-Sina Hospital,hospital,True,67.102,24.92202,4739,996,Karachi
+node/5127823733,Mamji Hospital,hospital,True,67.0777,24.93865,4719,967,Karachi
+node/5127858328,MI Hospital,hospital,True,67.08133,24.94157,4715,972,Karachi
+node/5127899072,Ahmed Medical Centre,hospital,True,67.07282,24.93474,4723,961,Karachi
+node/5127899082,Dow Lab,clinic,False,67.06509,24.92859,4731,952,Karachi
+node/5127934393,Shamim Clinic Maternity Home,clinic,False,67.05901,24.92371,4737,945,Karachi
+node/5127934396,Sambros Hospital,hospital,True,67.05181,24.92034,4741,936,Karachi
+node/5127942425,City Hospital,hospital,True,67.17231,24.9657,4686,1081,Karachi
+node/5127967766,Al-Khidmat Hospital and Maternity Home,hospital,True,67.03166,24.90518,4759,912,Karachi
+node/5127967767,Al-Khidmat Hospital,hospital,True,67.03167,24.90502,4759,912,Karachi
+node/5128018441,ISM Hospital,hospital,True,67.02392,24.86662,4805,903,Karachi
+node/5128042359,Korangi Landhi Medical Center,hospital,True,67.161,24.82831,4851,1067,Karachi
+node/5128052896,Plastic Surgery General Hospital PSG Hospital,hospital,True,67.07458,24.87387,4796,963,Karachi
+node/5128052897,Karachi Psychiatric Hospital,hospital,True,67.03094,24.91703,4745,911,Karachi
+node/5128085123,LRBT Eye Hospital - Korangi,hospital,True,67.14668,24.82185,4859,1050,Karachi
+node/5128085154,Chinot General Hospital - Korangi,hospital,True,67.14333,24.82367,4857,1046,Karachi
+node/5128109100,Royal Institute Of Medicine & Surgery,hospital,True,67.06399,24.88079,4788,951,Karachi
+node/5128167857,Dr. Ehsanullah Lab,clinic,False,67.031,24.91997,4741,911,Karachi
+node/5128170670,Shahroon Homes Clinic,clinic,False,67.02132,24.90866,4755,900,Karachi
+node/5128203734,Galaxy Pharma,clinic,False,67.02235,24.81511,4867,901,Karachi
+node/5128267597,Subhan Medical Clinic,clinic,False,67.02913,24.90833,4755,909,Karachi
+node/5128322376,Ameen Medical & Dental Center,clinic,False,67.06005,24.95191,4703,946,Karachi
+node/5128335472,Ashfaq Memorial Hospital,hospital,True,67.08408,24.90882,4754,975,Karachi
+node/5128368405,Burhani Hospital,hospital,True,67.00999,24.85292,4821,886,Karachi
+node/5128368408,Darul Sehat Hospital (Dar Ul Sehat),hospital,True,67.12749,24.91424,4748,1027,Karachi
+node/5128396156,Dr.Saeed Diabetes Clinic & Foot Care Center,clinic,False,67.09704,24.8982,4767,990,Karachi
+node/5128396158,Fatimiyah Hospital,hospital,True,67.0341,24.87802,4791,915,Karachi
+node/5128396160,Hammad Dental Care,clinic,False,67.06523,24.94853,4707,952,Karachi
+node/5128441355,Hilal-e-Ahmer Hospital (Red Crescent),hospital,True,67.03323,24.83405,4844,914,Karachi
+node/5128441356,Agha Khan Laboratory,clinic,False,67.03321,24.83433,4844,914,Karachi
+node/5128441357,"Jps (CT Scan, MRI & MRA) Diagnostic Centre",hospital,True,67.03288,24.83383,4844,913,Karachi
+node/5128445357,St. John Ambulance Association of Pakistan,hospital,True,67.02928,24.86384,4808,909,Karachi
+node/5128445374,Aziz Medicare,clinic,False,67.03098,24.88428,4784,911,Karachi
+node/5128445381,Indus Hospital,hospital,True,67.01006,24.86138,4811,886,Karachi
+node/5128455357,Infinity Eye Care Centre,clinic,False,67.02327,24.81406,4868,902,Karachi
+node/5128455358,Husaini Blood Bank,clinic,False,67.02241,24.81433,4868,901,Karachi
+node/5128455359,South City Hospital,hospital,True,67.02251,24.8143,4868,901,Karachi
+node/5128493819,ENT Specialist Dr Bilal Akram,clinic,False,67.11608,24.88989,4777,1013,Karachi
+node/5128493820,EYE SPECIALIST DR ARSALAN FAROOQ,clinic,False,67.11646,24.89008,4777,1014,Karachi
+node/5128507228,3,hospital,True,67.04928,24.83992,4837,933,Karachi
+node/5128507229,Emergency Center,hospital,True,67.04937,24.83825,4839,933,Karachi
+node/5128515423,Burhani Blood Bank,clinic,False,67.03834,24.93114,4728,920,Karachi
+node/5128547828,Shahzad Eye Hospital,clinic,False,67.07923,24.90447,4760,969,Karachi
+node/5128555077,Feroz Dental Surgery,clinic,False,67.07881,24.90453,4760,969,Karachi
+node/5128555082,Ahmed Eye Clinic,clinic,False,67.07857,24.9039,4760,968,Karachi
+node/5128555084,Deewan Farooque Medical Complex (SIUT),hospital,True,67.01222,24.86097,4812,889,Karachi
+node/5128555085,"SMBB Trauma Centre, Dr Ruth KM Pfau Civil Hospital",hospital,True,67.01112,24.86027,4813,887,Karachi
+node/5128563370,ZAKAI DENTAL HOSPITAL,hospital,False,67.12844,24.92937,4730,1028,Karachi
+node/5128618759,Khans Dental Clinic,clinic,False,67.05047,24.8285,4851,935,Karachi
+node/5128618760,Abbas Clinic,clinic,False,67.03254,24.87589,4794,913,Karachi
+node/5128618761,Poly Clinic /  Abdali Poly Clinic;Poly Clinic,clinic,False,67.14873,24.94343,4713,1052,Karachi
+node/5128618762,Adamjee Eye Hospital,hospital,True,67.08308,24.88527,4783,974,Karachi
+node/5128618763,Adeel Welfare Clinic,clinic,False,67.06326,24.92538,4735,950,Karachi
+node/5128625128,Masroor Hospital,hospital,True,67.02304,24.9122,4750,902,Karachi
+node/5128635956,Fidai Emergency Medical Centre,hospital,True,67.06506,24.92625,4734,952,Karachi
+node/5128635957,Dr. Essa Laboratory,clinic,False,67.06537,24.92603,4734,952,Karachi
+node/5128635958,AORC - Advance Orthopedic & Reconstructive Clinic,clinic,False,67.06843,24.83498,4843,956,Karachi
+node/5128640415,"Aesthetic Life Clinics (Dental, Dermal & Cosmetic)",clinic,False,67.06556,24.79511,4891,953,Karachi
+node/5128640416,Afroz Medical Centre,clinic,False,67.0907,24.92497,4735,983,Karachi
+node/5128649343,Husaini Blood Bank,clinic,False,67.13002,25.01644,4625,1030,Karachi
+node/5128649344,Agha Herbal Clinic,clinic,False,67.0842,24.90368,4761,975,Karachi
+node/5128654396,Ahmed Dental Clinic,clinic,False,67.03353,24.91562,4746,914,Karachi
+node/5128867094,Behtar Zindagi Center Nazimabad,hospital,True,67.02692,24.9208,4740,906,Karachi
+node/5130080829,Ahmed Ibrahim Welfare Eye Hospital,hospital,True,66.97206,24.91354,4749,840,Karachi
+node/5130080835,Al Noor Homeo Clinic And Store,clinic,False,66.97287,24.91387,4748,841,Karachi
+node/5130080842,Ahsan Clinic,clinic,False,67.0006,24.91308,4749,875,Karachi
+node/5130198869,Dr. Aqeel Bin Abdul Qadir Welfare Eye Hospital,hospital,True,67.09929,24.93319,4725,993,Karachi
+node/5130198873,Al Basit Optical,clinic,False,67.00971,24.85569,4818,886,Karachi
+node/5130198876,Al Fatima Clinic & Maternity Home,clinic,False,67.08474,24.88327,4785,976,Karachi
+node/5130198879,Al Khaleej Clinics,clinic,False,67.06398,24.88073,4788,951,Karachi
+node/5130198884,DOW Lab Test.,clinic,False,67.08242,24.90769,4756,973,Karachi
+node/5130198885,Noor Hospital,hospital,True,67.07772,24.94703,4709,967,Karachi
+node/5130198890,Ansari Homeopathic Clinic,clinic,False,67.07633,24.94551,4710,966,Karachi
+node/5130198893,Imran Homeopathic Store,clinic,False,67.07694,24.94534,4711,966,Karachi
+node/5130272517,Al Huda Trust hospital,hospital,True,67.10114,25.04103,4596,995,Karachi
+node/5130272518,Azra Clinic,clinic,False,67.09252,24.91688,4745,985,Karachi
+node/5130272519,Ali Clinic,clinic,False,67.0933,24.92613,4734,986,Karachi
+node/5130272520,Ali Clinic,clinic,False,66.9769,24.92746,4732,846,Karachi
+node/5130272621,Ali Clinic,clinic,False,67.01595,24.94263,4714,893,Karachi
+node/5130272622,Piyar Ali Momin Clinic,clinic,False,67.02686,24.88251,4786,906,Karachi
+node/5130272623,"Ali Clinic, Dr. Ahmed",clinic,False,67.01916,24.87698,4793,897,Karachi
+node/5130272625,Dr. Shaukat Ali Clinic,clinic,False,67.03327,24.83415,4844,914,Karachi
+node/5130272626,Jivani Clinic,clinic,False,67.03096,24.82671,4853,911,Karachi
+node/5130272627,Ali Clinic,clinic,False,67.04541,24.82852,4851,928,Karachi
+node/5130353810,Alkhairy's Hospital,clinic,False,67.07439,24.8319,4847,963,Karachi
+node/5130353811,Al-Khidmat Hospital,hospital,True,67.20527,24.9035,4761,1120,Karachi
+node/5130353812,"Al-Khidmat Hospital, Shahfaisal",hospital,True,67.14192,24.88014,4789,1044,Karachi
+node/5130353814,Al-Khidmat Hospital,hospital,True,67.15185,24.8259,4854,1056,Karachi
+node/5130353816,Al Khidmat Hospital,hospital,True,67.00897,24.81281,4870,885,Karachi
+node/5130353820,Umeed Maternity Home,clinic,False,67.10459,24.81841,4863,1000,Karachi
+node/5130354321,Al Masiha Hospital,hospital,True,67.18621,24.83993,4837,1097,Karachi
+node/5130354327,Awadh Hospital,hospital,True,67.18982,24.8408,4836,1102,Karachi
+node/5130354330,Momin Medical Centre & Maternity Home,clinic,False,67.02925,24.87412,4796,909,Karachi
+node/5130354335,Leo Medicos,clinic,False,67.02734,24.87088,4800,907,Karachi
+node/5130354340,Dow Lab Collection Center,clinic,False,67.1826,24.88273,4786,1093,Karachi
+node/5130354341,Al Nas Hospital,hospital,True,67.16274,24.87641,4793,1069,Karachi
+node/5130374115,Al Noor Clinic,clinic,False,66.98892,24.8711,4800,861,Karachi
+node/5130374118,AL NOOR EYE HOSPITAL,hospital,True,67.06755,24.83757,4840,955,Karachi
+node/5130396231,Al Shahfa Optical Centre,clinic,False,66.96154,24.91856,4743,828,Karachi
+node/5130443944,Al Shifa Medical and Welfare Clinic,clinic,False,67.13749,24.9349,4723,1039,Karachi
+node/5130443945,Al Shifa Maternity Home,clinic,False,67.09778,24.98907,4658,991,Karachi
+node/5130443946,Alshifa Clinic,clinic,False,67.07109,24.82134,4859,959,Karachi
+node/5130498587,Dar Al Shifa Medical & Dental Center,clinic,False,67.07044,24.81355,4869,959,Karachi
+node/5130498588,Al-Shifa Poly Clinic & Ultrasound Center,clinic,False,66.99674,24.85265,4822,870,Karachi
+node/5130498592,Al Shifa Medical Center,clinic,False,67.00307,24.94512,4711,878,Karachi
+node/5130498593,Al Shifa Clinic,clinic,False,67.06367,24.89611,4770,950,Karachi
+node/5130498594,DSRA Medical Centre,clinic,False,67.05024,24.84353,4833,934,Karachi
+node/5130498597,Alvi Dental Hospital DHA,clinic,False,67.0606,24.80691,4877,947,Karachi
+node/5130498598,Ansari Eye Hospital,clinic,False,67.06779,24.97355,4677,955,Karachi
+node/5130498599,Sunny Medical Haroon Palaza,clinic,False,67.06852,24.97329,4677,956,Karachi
+node/5130498601,Anwar Homeo Clinic,clinic,False,67.07705,24.95326,4701,966,Karachi
+node/5130498604,Kanza Anwar Clinic,clinic,False,66.99978,24.86739,4804,874,Karachi
+node/5130498606,Dr Anwar Clinic,clinic,False,67.04974,24.81511,4867,934,Karachi
+node/5130498609,Anwar Clinic & Hospital,clinic,False,67.13058,24.87471,4795,1031,Karachi
+node/5130498611,APWA Shirin EYE Hospital,hospital,True,67.02078,24.91624,4746,899,Karachi
+node/5130498612,NOOR BANO EYE HSOPITAL,hospital,True,67.02059,24.91692,4745,899,Karachi
+node/5130517087,Siddiqui Medical Center,hospital,True,67.02093,24.92247,4738,899,Karachi
+node/5130611430,Aziz Medical Centre,clinic,False,67.03072,24.92574,4734,911,Karachi
+node/5130682836,Asian Hair Transplant & Skin Care Center Karachi,hospital,True,67.06303,24.88226,4786,950,Karachi
+node/5130682837,Asif Eye Hospital,clinic,False,67.07033,24.8806,4788,958,Karachi
+node/5130682839,Atia General Hospital,hospital,True,67.18317,24.882,4787,1094,Karachi
+node/5130682840,Aurangzeb Memorial Maternity & General Hospital,hospital,True,67.06518,24.9801,4669,952,Karachi
+node/5130682842,Ayesha Clinic,clinic,False,67.07897,25.00697,4637,969,Karachi
+node/5130682843,Azam Medical Centre,clinic,False,67.0858,24.85186,4823,977,Karachi
+node/5130682846,Aziz Medical Centre,clinic,False,67.19547,24.85657,4817,1109,Karachi
+node/5130682847,Azizullah Medical & General Store,clinic,False,67.19567,24.85654,4817,1109,Karachi
+node/5130682849,Aziza Hussaini Hospital,hospital,True,67.07189,24.94089,4716,960,Karachi
+node/5130682854,Dr Nargis Hospital,hospital,True,67.09875,24.94461,4711,993,Karachi
+node/5130682855,Western Dental Hospital,hospital,False,67.10248,24.93317,4725,997,Karachi
+node/5130682861,Cheezal Dental & Medical Hospital,hospital,False,67.12246,24.91938,4742,1021,Karachi
+node/5130682866,Sindh Lab,clinic,False,67.14409,24.82345,4857,1047,Karachi
+node/5130682867,Baldia Hospital,hospital,True,67.14195,24.82398,4856,1044,Karachi
+node/5130682868,Kashaf Dental Clinic,clinic,False,67.14125,24.8235,4857,1044,Karachi
+node/5130682869,Dr. Salman's Orthodontic & Dental Implantology Centre,clinic,False,67.08864,24.8779,4792,980,Karachi
+node/5130890299,Concept Fertility Centre,hospital,True,67.03544,24.83212,4846,917,Karachi
+node/5130890300,Aesthetic Shape,clinic,False,67.06496,24.80325,4881,952,Karachi
+node/5130890301,Cosmo Derme Skin Treatment Clinic,clinic,False,67.04825,24.79424,4892,932,
+node/5130890302,Shadman Town Children Hospital,hospital,True,67.06075,24.96282,4690,947,Karachi
+node/5130890303,Dar-ul-Shifa,clinic,False,67.04542,24.79878,4886,929,Karachi
+node/5130890304,Dental Care Centre,clinic,False,67.03635,24.82692,4853,918,Karachi
+node/5130890305,Jamiyat Hospital,hospital,True,67.041,24.83219,4846,923,Karachi
+node/5130890307,Ziauddin Hospital (Keamari),hospital,True,67.00339,24.8164,4865,878,Karachi
+node/5130890309,Dr. Hilal Akhtar Mahpuri,clinic,False,67.0796,24.90352,4761,970,Karachi
+node/5130890311,Khair-un Nisa Hospital,hospital,True,67.09724,24.92959,4729,991,Karachi
+node/5130890312,Dr. Mitha's Dental Practice,clinic,False,67.03957,24.81823,4863,921,Karachi
+node/5130890313,Dr. Mudassir Dental Clinic,clinic,False,67.07627,24.9035,4761,966,Karachi
+node/5130890314,Dr. Mughals Health Centre,clinic,False,67.05007,24.8147,4867,934,Karachi
+node/5130890317,Dr. Rafiq Tareen Skin Clinic,clinic,False,67.04026,24.81758,4864,922,Karachi
+node/5130890318,Dr. Shouket Dental Clinic,clinic,False,67.09693,24.94252,4714,990,Karachi
+node/5130890319,Dr. Zia & Associates Dental Practice,clinic,False,67.04668,24.79752,4888,930,
+node/5130890721,Dr. Essa Laboratory and Diagnostics Centre,hospital,False,67.06677,24.79267,4894,954,Karachi
+node/5130890722,Essa Laboratory & Diagnostic Centre,clinic,False,67.08563,24.8492,4826,977,Karachi
+node/5130921742,Essa Laboratory & Diagnostic Centre,clinic,False,67.14578,24.88285,4786,1049,Karachi
+node/5130921743,Essa Laboratory & Diagnostic Centre,clinic,False,67.14574,24.88325,4785,1049,Karachi
+node/5130921744,Essa Laboratory & Diagnostic Centre,clinic,False,67.12385,24.91127,4751,1023,Karachi
+node/5130921745,Essa Laboratory & Diagnostic Centre,clinic,False,67.06151,24.88145,4787,948,Karachi
+node/5130921746,Eye Watch,clinic,False,67.06517,24.87992,4789,952,Karachi
+node/5130921747,Family Health Centre,hospital,True,67.07492,24.84315,4833,964,Karachi
+node/5130921749,Farzana Clinic,hospital,True,67.02181,24.91341,4749,900,Karachi
+node/5130921750,Fatima Eye Hospital,hospital,True,67.18303,24.8833,4785,1094,Karachi
+node/5130954908,The Federal Clinic Maternity Home,hospital,True,67.08147,24.94165,4715,972,Karachi
+node/5130954909,Fidai Hospital,hospital,True,67.06459,24.92588,4734,952,Karachi
+node/5130954910,FM Hospital,hospital,True,67.05259,24.95796,4695,937,Karachi
+node/5130954911,FON General Hospital & Karachi Urology Centre,hospital,True,67.09331,24.9123,4750,986,Karachi
+node/5130954915,Godhra Muslim Medical Centre & Charitable Hospital,hospital,True,67.08028,24.97066,4680,970,Karachi
+node/5130954918,North Lane Hospital,hospital,True,67.0794,24.97316,4677,969,Karachi
+node/5130954919,Gulshan General Hospital,hospital,True,67.09816,24.9375,4720,992,Karachi
+node/5130954920,Rajput General Hospital,hospital,True,67.10106,24.93888,4718,995,Karachi
+node/5130955221,JS Bank,hospital,True,67.10127,24.93864,4719,996,Karachi
+node/5130955223,Dr. Essa Laboratory & Diagnostic Centre,clinic,False,67.1016,24.93837,4719,996,Karachi
+node/5130955228,Hafeez Clinic & Dental Surgery,clinic,False,67.09576,24.91987,4741,989,Karachi
+node/5130968256,Nadeem Medical Centre,hospital,True,67.0967,24.9189,4742,990,Karachi
+node/5130968259,Hajra Medical Centre,hospital,True,67.20403,24.92725,4732,1119,Karachi
+node/5130968261,R5 Aesthetics & Healthcare,clinic,False,67.03193,24.8038,4880,912,Karachi
+node/5130993637,Ilyas Clinic,clinic,False,67.07781,24.92458,4736,967,Karachi
+node/5130993639,Masomeen Medical,clinic,False,67.02818,24.89973,4765,908,Karachi
+node/5130993640,Moeez Medical Store,clinic,False,67.02792,24.90016,4765,908,Karachi
+node/5131024095,IMTIAZ EYE CARE,clinic,False,66.99558,24.92372,4737,869,Karachi
+node/5131024096,Jamal Medical Store,clinic,False,66.9955,24.92355,4737,869,Karachi
+node/5131024100,Ismat Eye Hospital,hospital,True,67.09578,24.92648,4733,989,Karachi
+node/5131024105,Atomic Energy Medical Centre,hospital,True,67.04813,24.85131,4823,932,Karachi
+node/5132578829,Dr. Javed Homeo Clinic,clinic,False,67.07217,24.92298,4737,961,Karachi
+node/5132578831,Jawaid Eye Hospital,hospital,True,67.08275,24.908,4755,973,Karachi
+node/5132578832,Junaid Clinic & Medical Store,clinic,False,67.06259,24.95901,4694,949,Karachi
+node/5132578834,Dr.Arsalan Siddiqi,clinic,False,67.06196,24.95793,4695,948,Karachi
+node/5132712719,Kchs Medical centre,hospital,True,67.0824,24.87353,4797,973,Karachi
+node/5132720024,Khalil Welfare Eye Hospital,hospital,True,67.07049,24.97231,4678,959,Karachi
+node/5132720028,Sindh Govt Hospital,hospital,True,67.07063,24.9727,4678,959,Karachi
+node/5132720034,Shah Sultana Memorial Welfare Center,hospital,True,67.06072,24.9354,4723,947,Karachi
+node/5132720036,Kashif Dental Clinic,clinic,False,67.12625,24.91307,4749,1026,Karachi
+node/5132720037,Khalid Eye Clinic,clinic,False,67.03307,24.9167,4745,914,Karachi
+node/5132720039,Khizar Eye Clinic And Optic,clinic,False,67.06183,24.82374,4857,948,Karachi
+node/5132720040,Khyber Hospital,hospital,True,66.99881,24.93112,4728,873,Karachi
+node/5132720041,Paracha Hospital,hospital,True,67.0298,24.94778,4708,910,Karachi
+node/5132720042,Khyber Institute of Health Sciences and Technology,hospital,True,66.95802,24.96556,4686,824,Karachi
+node/5132720043,Kidney Care Centre,hospital,True,67.04393,24.85015,4825,927,Karachi
+node/5132720046,"Al-Baraka Hospital, Karachi",hospital,True,67.04744,24.86003,4813,931,Karachi
+node/5132720047,MSF Clinic,clinic,False,66.97965,24.86824,4803,850,Karachi
+node/5132720049,Lady Dufferin Hospital,hospital,True,67.00836,24.85846,4815,884,Karachi
+node/5132720068,Lakhanis Eye Hospital,hospital,True,67.06275,24.9291,4730,949,Karachi
+node/5132890212,Islamic Mission Hospital,hospital,True,67.11373,24.81756,4864,1010,Karachi
+node/5132890214,Fomg Hospital,hospital,True,67.11572,24.81892,4862,1013,Karachi
+node/5132942490,Madani Shifa Hospital,hospital,True,67.11963,24.8285,4851,1018,Karachi
+node/5133026853,Laser Inn Aesthetic Hair Transplant Karachi,clinic,False,67.02127,24.81403,4868,900,Karachi
+node/5133026855,Laser Vision Centre,clinic,False,67.03253,24.82625,4854,913,Karachi
+node/5133026856,Laserline Cosmoderma Clinic,clinic,False,67.03539,24.82294,4857,916,Karachi
+node/5133026860,Childlife Foundation - CHK Pediatric ER,hospital,True,67.01106,24.85988,4813,887,Karachi
+node/5133026861,Dr. Sameer Qureshi & Associates,clinic,False,67.14206,25.02346,4617,1044,Karachi
+node/5133026862,"Hijama Clinic, Abdul Rafay Qureshi, A-251, Architect Engineers Society, Gulistan E Jouhar",clinic,False,67.15708,24.93118,4728,1062,Karachi
+node/5133026864,Mahar Medical Center,clinic,False,67.03358,24.80611,4878,914,Karachi
+node/5133026866,Ashiq Memorial Hospital,hospital,True,67.08708,24.84744,4828,978,Karachi
+node/5133026867,Manzoor Hair Transplant,clinic,False,67.02333,24.81791,4864,902,Karachi
+node/5133026868,Maqsood Eye Hospital,clinic,False,67.10991,24.90647,4757,1006,Karachi
+node/5133026871,M.S. Clinic,clinic,False,67.04557,24.79716,4888,929,
+node/5133026872,Matab Hamdard,clinic,False,67.15837,24.88672,4781,1064,Karachi
+node/5133026875,HI LiFe Hospital,hospital,True,67.06279,24.94333,4713,949,Karachi
+node/5133026877,Medilink,clinic,False,67.03463,24.82158,4859,916,Karachi
+node/5133026880,Mehrun Nisa Eye Clinic,clinic,False,67.01812,24.86495,4807,896,Karachi
+node/5133026889,Messiah Clinic,clinic,False,67.08962,24.91964,4741,982,Karachi
+node/5133026896,Mother Child Care,clinic,False,67.03154,24.89332,4773,912,Karachi
+node/5133026899,Mohammadi Hospital Gulberg,hospital,True,67.07145,24.94178,4715,960,Karachi
+node/5133026904,Dr Muslim Eye Care Hospital,clinic,False,67.0699,24.93302,4725,958,Karachi
+node/5133026905,Naila Maternity Hospital,hospital,True,67.14526,24.88344,4785,1048,Karachi
+node/5133026906,National Institute of Cardiovascular Diseases,hospital,True,67.03932,24.85362,4821,921,Karachi
+node/5133026907,National Institute of Child Health (NICH),clinic,False,67.04229,24.85351,4821,925,Karachi
+node/5133026912,NMI Hospital,hospital,True,67.02838,24.86623,4806,908,Karachi
+node/5133026914,Dr. Jehangir Shah,clinic,False,67.01901,24.81322,4869,897,Karachi
+node/5133026915,Pain Relief Clinic Dr. Jehangir Shah,clinic,False,67.0216,24.81562,4866,900,Karachi
+node/5133026916,Park View Clinic,clinic,False,67.0263,24.81812,4863,906,Karachi
+node/5133026917,Patel Hospital,hospital,True,67.09723,24.93499,4723,991,Karachi
+node/5133026918,Mansoora Homeopathic Clinic,clinic,False,67.08265,24.93859,4719,973,Karachi
+node/5133026919,Abdul Rehman General Hospital,hospital,True,67.01642,24.93341,4725,894,Karachi
+node/5133026920,Sana Clinic,clinic,False,67.0679,24.92685,4733,955,Karachi
+node/5133028121,Sarwat Clinic,clinic,False,67.15635,24.83962,4837,1062,Karachi
+node/5133028123,Dr Shahid Raza,clinic,False,67.07764,24.86188,4811,967,Karachi
+node/5133028124,Shahid Clinic,clinic,False,67.19418,24.85612,4818,1107,Karachi
+node/5133028126,Shahrukh Clinic,clinic,False,67.02287,24.86154,4811,901,Karachi
+node/5133028128,Shahrukh Hospital,hospital,True,67.05098,24.95506,4699,935,Karachi
+node/5133028130,Shamsi Hospital,hospital,True,67.17145,24.87955,4790,1080,Karachi
+node/5133028132,Shaukat Khanum Memorial Trust,hospital,True,67.03325,24.8347,4843,914,Karachi
+node/5133028134,Sindh Government Hospital Korangi,hospital,True,67.16366,24.82897,4850,1070,Karachi
+node/5133028135,Sindh Institute of Reproductive Medicine (SIRM),hospital,True,67.18306,24.88205,4787,1094,Karachi
+node/5133028136,The Children Hospital,hospital,True,67.18595,24.88045,4788,1097,Karachi
+node/5133028137,Lasersoft-the Skin Clinic,clinic,False,67.03713,24.82417,4856,919,Karachi
+node/5133028139,Skin Care Centre,clinic,False,67.06338,24.92644,4733,950,Karachi
+node/5133028140,Dr. Javed Clinic,clinic,False,67.07116,24.91737,4744,959,Karachi
+node/5133028141,Smile Point Dentistry,clinic,False,67.048,24.79927,4886,932,Karachi
+node/5133028143,The Dental Art & Surgery,clinic,False,67.06713,24.83159,4847,955,Karachi
+node/5133028147,Taj Eye Hospital,clinic,False,67.06022,24.93183,4727,946,Karachi
+node/5133037189,Baqai Hospital - Gadap,hospital,True,67.21337,24.98794,4659,1130,Karachi
+node/5133048481,Khatak Hospital,hospital,True,67.20659,24.85067,4824,1122,Karachi
+node/5133102870,Medicall General Hospital,hospital,True,67.06458,24.97854,4671,951,Karachi
+node/5133102875,Transform,clinic,False,67.01639,24.81505,4867,894,Karachi
+node/5133102877,Yasin Eye Hospital,hospital,True,67.07359,24.93908,4718,962,Karachi
+node/5133102879,Raheem Hospital,hospital,True,67.07375,24.9389,4718,963,Karachi
+node/5133102880,Zehra Clinic,clinic,False,67.08223,24.98309,4665,973,Karachi
+node/5133102881,Al Zehra Clinic,clinic,False,67.20204,24.88309,4785,1116,Karachi
+node/5133102883,Zubaida Diagnostics Dr Tahir,hospital,True,67.07391,24.9276,4732,963,Karachi
+node/5133363020,Karachi Homoeopathic Medical College & Hospital,hospital,True,67.19465,24.84093,4836,1108,Karachi
+node/5133370625,Al Razi Hospital,hospital,True,67.18735,24.84098,4836,1099,Karachi
+node/5133405491,"Doctors Plaza, The Plaza",hospital,True,67.03492,24.82156,4859,916,Karachi
+node/5133425771,Fouzia Clinic,clinic,False,67.18275,24.83871,4839,1093,Karachi
+node/5133425777,MALC Landhi Leprosy Centre,hospital,True,67.18022,24.8374,4840,1090,Karachi
+node/5133527581,Al Massiha Hospital,hospital,True,67.17965,24.83629,4841,1090,Karachi
+node/5133527584,Baldia Hospital,hospital,True,67.17737,24.83451,4844,1087,Karachi
+node/5133527587,Landhi Polyclinic,clinic,False,67.17709,24.83493,4843,1087,Karachi
+node/5133527588,Dr Mrs.Hameeda,clinic,False,67.17695,24.83484,4843,1086,Karachi
+node/5133527593,doctor ansari clicnic,clinic,False,67.17627,24.83373,4845,1086,Karachi
+node/5133527609,Abbasi Clinic,clinic,False,67.172,24.83127,4847,1080,Karachi
+node/5134471420,Hamdard University OPD,hospital,True,67.01258,25.07927,4550,889,
+node/5134471725,Shifa ul Mulk Memorial Hospital,hospital,True,67.01401,25.09002,4537,891,
+node/5134770390,Helping Friends Organization,hospital,True,67.05058,24.9254,4735,935,Karachi
+node/5135016125,Mustafa Hospital,hospital,True,67.06309,24.8416,4835,950,Karachi
+node/5135061566,Behtar Zindagi Center Korangi,hospital,True,67.17179,24.83149,4847,1080,Karachi
+node/5135075376,Fatima Bai Hospital,hospital,True,67.03685,24.88315,4785,918,Karachi
+node/5135145895,Dr. Rajesh Clinic,clinic,False,67.04552,24.82908,4850,929,Karachi
+node/5135145896,Dr.Naval And Dr.Shahnaz Clinic,clinic,False,67.04522,24.82906,4850,928,Karachi
+node/5135309365,Rais Clinic Dr Toqeer Ahmed,clinic,False,67.1762,24.82509,4855,1085,Karachi
+node/5135309390,Landhi 3 Dispensary Landhi Town,clinic,False,67.18881,24.83771,4840,1101,Karachi
+node/5135474730,Razia Sultana Hospital,hospital,True,67.19958,24.83967,4837,1113,Karachi
+node/5137256172,Fahad Poly Clinic,clinic,False,67.10353,24.93651,4721,998,Karachi
+node/5137256193,Aga Khan University Hospital Medical Centre,clinic,False,67.10271,24.9377,4720,997,Karachi
+node/5137399529,Dow Lab Collection Centre,clinic,False,67.14423,24.82441,4856,1047,Karachi
+node/5137608471,Qasmi Dawakhana,clinic,False,67.06681,24.95007,4705,954,Karachi
+node/5137608482,Tooba Medical Centre,hospital,True,67.0637,24.94436,4712,950,Karachi
+node/5137608497,Farooq e Azam Medical Hospital,hospital,True,67.05196,24.94926,4706,936,Karachi
+node/5137626762,Aga Khan University HospitalMedical,hospital,True,67.15315,24.82587,4854,1058,Karachi
+node/5137950731,Dilshad Clinc - Chandni Chowk,clinic,False,67.06293,24.88973,4777,950,Karachi
+node/5140896530,Sheikh Eye & Diabetic Hospital,hospital,True,67.05594,24.95429,4700,941,Karachi
+node/5140896531,Al-Khidmat Medical Centre,hospital,True,67.05644,24.95412,4700,942,Karachi
+node/5140896535,Zahida Mumta Hospital,hospital,True,67.05802,24.95657,4697,944,Karachi
+node/5140919480,Dr Farida's Clinic,clinic,False,67.04311,24.94889,4706,926,Karachi
+node/5140969321,Shabbir Medical Center,hospital,True,67.03259,24.93973,4717,913,Karachi
+node/5140969328,Shah Medical Center,hospital,True,67.03348,24.9346,4723,914,Karachi
+node/5142642730,Fatima Dental Hospital,hospital,False,67.06999,24.9211,4740,958,Karachi
+node/5142741144,Mall Physiotherapy Clinic - Zamzama,clinic,False,67.04027,24.81632,4865,922,Karachi
+node/5142741147,Karachi Clinic & Maternity Home,hospital,True,67.11859,24.92257,4738,1016,Karachi
+node/5142749108,The Dental District,clinic,False,67.04801,24.79394,4892,932,
+node/5142802051,KDLB OPD,hospital,True,66.99097,24.84873,4827,863,Karachi
+node/5142917278,Pakistan Medical & Dental Council,hospital,False,67.02491,24.85722,4816,904,Karachi
+node/5143101205,SSGC City Clinic,clinic,False,67.03325,24.86993,4801,914,Karachi
+node/5143101733,Dr Liaqat Rana Clinic,clinic,False,67.03685,24.86927,4802,918,Karachi
+node/5143276359,South Side General Hospital,hospital,True,67.0763,24.83713,4840,966,Karachi
+node/5143300425,Dr Usman Ghani,hospital,True,67.04548,24.871,4800,929,Karachi
+node/5143300443,Aga Khan Laboratory,clinic,False,67.04428,24.87192,4799,927,Karachi
+node/5143340852,Shah General Hospital,hospital,True,67.20495,24.852,4823,1120,Karachi
+node/5144678712,J.O Clinic,clinic,False,67.07147,24.97615,4674,960,Karachi
+node/5144939655,SIUT Mahrunnisa Medical Center,hospital,True,67.13076,24.80961,4873,1031,Karachi
+node/5145241858,Tabba Kidney Institute,hospital,True,67.06586,24.92319,4737,953,Karachi
+node/5145241869,Rehman Hospital,hospital,True,67.07414,24.90287,4762,963,Karachi
+node/5145310112,Dr Sabri Clinic,clinic,False,67.0441,24.86971,4801,927,Karachi
+node/5145371998,Psychiatry ward 20,hospital,True,67.04393,24.85239,4822,927,Karachi
+node/5145372003,POLIO Control Room,hospital,True,67.04662,24.84869,4827,930,Karachi
+node/5145372004,EOC Buliding,hospital,True,67.04714,24.84856,4827,931,Karachi
+node/5146847952,Pakistan Institute of Medical Advancement,hospital,True,67.06596,24.92929,4730,953,Karachi
+node/5146930683,Aga Khan Dispensary Salimabad,clinic,False,67.07569,24.93471,4723,965,Karachi
+node/5147427838,Dr Shamnam Cassim,clinic,False,67.0647,24.88382,4784,952,Karachi
+node/5147519462,Elegance Plastic Surgery Clinic,clinic,False,67.06333,24.88123,4788,950,Karachi
+node/5147519463,Elegance Hair Transplant Karachi,clinic,False,67.06348,24.88142,4787,950,Karachi
+node/5147639134,Hamdard Matab Clinic,clinic,False,67.06508,24.88501,4783,952,Karachi
+node/5147643033,Dr. Zahid Pharmacy,clinic,False,67.0149,24.94197,4715,892,Karachi
+node/5147772667,Sajid Clinic,clinic,False,67.013,24.941,4716,890,Karachi
+node/5147825920,Karim Bux Nursing Hostal,hospital,True,67.06485,24.89813,4767,952,Karachi
+node/5147829623,Sina Old Sabzi Mandi Clinic,clinic,False,67.06312,24.90171,4763,950,Karachi
+node/5149587324,PIA Medical,hospital,True,67.0932,24.87481,4795,986,Karachi
+node/5149689895,The Aga Khan University Hospital Laboratory,clinic,False,67.06362,24.87765,4792,950,Karachi
+node/5149752222,CDGK Clinic,clinic,False,67.05742,24.90888,4754,943,Karachi
+node/5153106194,Sahil Medical Centre,hospital,True,67.07291,24.83155,4847,961,Karachi
+node/5156598714,Landhi Medical Complex,hospital,True,67.18971,24.84276,4834,1102,Karachi
+node/5156794553,Cardio Surgery Centre,hospital,True,67.14628,24.87805,4791,1050,Karachi
+node/5156794555,Al-Mustafa Medical Centre Maternity Home,hospital,True,67.15448,24.87846,4791,1059,Karachi
+node/5156794585,Faizan Homeo Clinic,clinic,False,67.19203,24.87199,4799,1104,Karachi
+node/5156794593,Government Hospital,hospital,True,67.22261,24.90901,4754,1141,Karachi
+node/5156794596,Al Tibri General Hospital,hospital,True,67.22512,24.88506,4783,1144,Karachi
+node/5157033899,Dr.Jay's Remedy,clinic,False,67.06061,24.93785,4720,947,Karachi
+node/5157387576,fatmah hospital,hospital,True,67.01442,24.93913,4718,891,Karachi
+node/5158643476,Muslim Khatri Charitable Hospital,hospital,True,67.0831,24.97597,4674,974,Karachi
+node/5158915950,Imtiaz Memorial Hospital,hospital,True,67.00906,24.94386,4712,885,Karachi
+node/5158915980,Khawaja Garib Nawz Dispensary,clinic,False,67.00122,24.95245,4702,875,Karachi
+node/5160729715,OT Complex CHK,hospital,True,67.01146,24.85867,4815,888,Karachi
+node/5160729718,Burns Center,hospital,True,67.00895,24.85963,4813,885,Karachi
+node/5162601766,Okhai Memon Complex,hospital,True,66.99236,24.85844,4815,865,Karachi
+node/5162670371,Hussain Kumhar Hospital,hospital,True,67.00325,24.87463,4795,878,Karachi
+node/5162828834,Aga Khan Hospital for Women and Children,hospital,True,66.99124,24.86498,4807,863,Karachi
+node/5162828837,Masoomeen Hospital,hospital,True,66.99599,24.85822,4815,869,Karachi
+node/5171197617,Al-Mustafa Medical Centre,hospital,True,67.08314,24.90834,4755,974,Karachi
+node/5172982168,Shoukat Omer Memorial Hospital,hospital,True,67.15154,24.88414,4784,1056,Karachi
+node/5174094341,Anjuman e Ehbab Dar ul Shifa Hospital,hospital,True,67.04911,24.93782,4720,933,Karachi
+node/5175883625,Hamdard University Dental Hospital,hospital,False,67.05204,24.94684,4709,936,Karachi
+node/5175883626,Haleem Hospital,hospital,True,67.05097,24.94589,4710,935,Karachi
+node/5188687719,Abdullah Haroon Hospital,hospital,True,67.12608,24.88472,4783,1025,Karachi
+node/5190148925,KMC Hospital,hospital,True,66.98182,24.95465,4699,852,Karachi
+node/5199415800,Farooq e Azam Computer Institute,hospital,True,67.05232,24.94932,4706,937,Karachi
+node/5199415802,Agha Khan Laboratory,clinic,False,67.05324,24.94977,4705,938,Karachi
+node/5208337208,KAMAL DENTAL SURGERY,clinic,False,67.07981,24.94167,4715,970,Karachi
+node/5218044266,Aqsa Medical Centre,hospital,True,67.60341,24.73751,4960,1598,Thatta
+node/5218044273,Gujjo Dispensary,clinic,False,67.7701,24.7437,4953,1798,Thatta
+node/5218044288,Civil Hospital Thatt,hospital,True,67.89541,24.7482,4947,1948,Thatta
+node/5219504533,Civil Hospital Kotri,hospital,True,68.30731,25.36733,4204,2443,Jamshoro
+node/5226273855,Health Care Hospital,hospital,True,67.03491,24.92917,4730,916,Karachi
+node/5226556628,CAA Medical Board,hospital,True,67.14416,24.88858,4779,1047,Karachi
+node/5226556643,Star General Hospital,hospital,True,67.16792,24.88464,4783,1076,Karachi
+node/5228298784,Nimrah Hospital,hospital,True,67.22759,24.83273,4846,1147,Karachi
+node/5228298785,AL Syed Hospital & Meternity Home,hospital,True,67.22729,24.83275,4846,1147,Karachi
+node/5230413120,Ghusia Clinic,clinic,False,67.01201,24.87126,4799,888,Karachi
+node/5232539122,The Aga Khan Hospital for Women and Children Kharadar,hospital,True,66.99628,24.85412,4820,870,Karachi
+node/5232539143,,hospital,True,66.98246,24.86772,4804,853,Karachi
+node/5239180001,City Dental Hospital Baqai,hospital,False,67.03104,24.92065,4740,911,Karachi
+node/5249828329,Noor Clinic,clinic,False,67.047,24.95772,4696,930,Karachi
+node/5251853004,Shabnam Clinic,clinic,False,68.36003,25.31533,4267,2506,Hyderabad
+node/5251853017,Quaid e Azam Complex,hospital,True,68.36226,25.39626,4169,2509,Hyderabad
+node/5251853728,Bhittai Animal Hospital,hospital,False,68.32468,25.3716,4199,2464,Jamshoro
+node/5251853739,Wapda Hospital,hospital,True,68.32781,25.37627,4193,2467,Jamshoro
+node/5251853742,CPSP REGIONAL CENTRE,hospital,True,68.33271,25.37719,4192,2473,Jamshoro
+node/5251853770,MaaJee Hospital,hospital,True,68.36343,25.37373,4197,2510,Hyderabad
+node/5251864410,Al khair General Hospital Sukkur,hospital,True,68.8457,27.7076,1396,3089,Sukkur
+node/5251864420,Bhatti Hospital,hospital,True,68.84278,27.7093,1394,3085,Sukkur
+node/5251866839,Dawood Clinic,clinic,False,68.83942,27.70619,1398,3081,Sukkur
+node/5251906897,Marie Stopes Regional Office Sukkur,hospital,True,68.8384,27.71049,1392,3080,Sukkur
+node/5252043362,Hali Clinic,clinic,False,68.37838,25.37705,4193,2528,Hyderabad
+node/5252165004,Al Rehman Maternity Home,clinic,False,68.84664,27.69976,1405,3090,Sukkur
+node/5252214955,Agha Khan Laboratory Collection Unit,clinic,False,68.33563,25.39311,4173,2477,Hyderabad
+node/5252215014,Aga Khan Maternal & Child Care Centre,hospital,True,68.35404,25.41268,4150,2499,Hyderabad
+node/5252216022,Hospital Plantation,hospital,True,68.34757,25.41872,4143,2491,Hyderabad
+node/5252216023,Wali Bhai Rajputana Hospital,hospital,True,68.34841,25.41919,4142,2492,Hyderabad
+node/5252277846,City Care Hospital,hospital,True,68.36942,25.38159,4187,2517,Hyderabad
+node/5252561722,,clinic,False,67.009,24.93051,4728,885,Karachi
+node/5253616366,Civil Hospital Qazi Ahmed,hospital,True,68.10615,26.30027,3085,2201,Nawabshah
+node/5253616369,MCH Hospita,hospital,True,68.10277,26.30202,3083,2197,Nawabshah
+node/5253619488,Al Faisal Medical Centre,hospital,True,68.84634,27.69897,1406,3090,Sukkur
+node/5253756616,Rural health center,clinic,False,67.97447,26.57557,2754,2043,Naushehro Feroze
+node/5253791374,Seeja Clinic,clinic,False,68.3812,25.38607,4182,2531,Hyderabad
+node/5253791378,Al-Shifa Memon Charitable Hospital,hospital,True,68.38003,25.38521,4183,2530,Hyderabad
+node/5253791387,Homeopathic Clinic,clinic,False,68.36672,25.38561,4182,2514,Hyderabad
+node/5253791413,Cosmetic Laser Centre,clinic,False,68.36311,25.39353,4173,2510,Hyderabad
+node/5253791417,Isra University Hospital Laboratory,hospital,False,68.36291,25.39601,4170,2509,Hyderabad
+node/5253791418,Saddar Medical Center,hospital,True,68.36283,25.3958,4170,2509,Hyderabad
+node/5253907812,Sindh Homeopathic Medical College & Hospital,hospital,False,68.37593,25.38857,4179,2525,Hyderabad
+node/5253907817,Al Muslim Marwar Charitable Hospital,hospital,True,68.37768,25.38986,4177,2527,Hyderabad
+node/5253909128,Hajra Medical Center,hospital,True,68.37607,25.39626,4169,2525,Hyderabad
+node/5253909129,FIDAI Medical Center,hospital,True,68.371,25.39609,4170,2519,Hyderabad
+node/5253909131,Liaquat University Hospital,clinic,False,68.36767,25.40026,4165,2515,Hyderabad
+node/5253909133,CHBC-HYDERABAD,hospital,True,68.37138,25.40258,4162,2520,Hyderabad
+node/5253909134,GG JAGHRANI MATERNAL & CHILD CARE CENTRE,hospital,True,68.37024,25.40318,4161,2518,Hyderabad
+node/5253909137,FA Poly Clinic,hospital,True,68.3695,25.40485,4159,2517,Hyderabad
+node/5253909140,Ali Bhai Vishram Charitable Trust,hospital,True,68.37106,25.40589,4158,2519,Hyderabad
+node/5253909141,Shakeel Dental,clinic,False,68.36929,25.40664,4157,2517,Hyderabad
+node/5254067384,Sir Cowasji Jehangir Institute of Psychiatr,hospital,True,68.3307,25.37582,4194,2471,Jamshoro
+node/5255206886,Taulka Hospital Kandiaro,hospital,True,68.21353,27.05406,2180,2330,Naushehro Feroze
+node/5255390960,JAVED MEDICAL CENTER,clinic,False,68.50447,27.2815,1907,2679,Khairpur
+node/5255460661,Ranipur Civil Hospital,hospital,True,68.50649,27.28274,1906,2682,Khairpur
+node/5255508530,Dr Khursheed Sheikh Hospital,hospital,True,68.52113,27.35145,1823,2699,Khairpur
+node/5255508536,Isra Medical Center,hospital,True,68.5204,27.35692,1817,2698,Khairpur
+node/5255508538,Eye Hospital,hospital,True,68.5246,27.34864,1827,2704,Khairpur
+node/5255690188,SIUT Sukkur Branch,hospital,True,68.84968,27.66078,1452,3094,Sukkur
+node/5255848314,Aliwahan Rohri,clinic,False,68.92328,27.6838,1424,3182,Sukkur
+node/5259602111,Sukkur Hospital,hospital,True,68.83207,27.7059,1398,3072,Sukkur
+node/5259602116,Israre Shifa Hospital,hospital,True,68.81429,27.72334,1377,3051,Sukkur
+node/5259602120,Sindh Rangers Hospital,hospital,True,68.81676,27.73558,1362,3054,Sukkur
+node/5259800626,Chiniot General Hospital,hospital,True,67.13315,24.84263,4834,1034,Karachi
+node/5265850536,Hamdard Dawakhana,clinic,False,67.07185,24.83327,4845,960,Karachi
+node/5269189188,Qurat Ul Ann Hospital,hospital,True,67.18901,24.90205,4763,1101,Karachi
+node/5269335956,Ajmeri Herbal Cancer Dawakhana & Research Centre,clinic,False,67.18952,24.89954,4766,1101,Karachi
+node/5269655689,Asim Clinic & Maternity Home,clinic,False,67.14661,24.87863,4791,1050,Karachi
+node/5273680059,Pakistan Steel Hundred Bed Hospital,hospital,True,67.34406,24.86095,4812,1287,Karachi
+node/5281786565,Fatimid Foundation Karachi,hospital,True,67.03364,24.88157,4787,914,Karachi
+node/5283630577,St. Elizabeth Hospital,hospital,True,68.35599,25.37255,4198,2501,Hyderabad
+node/5283909425,Raja Hospital and Maternity Home,hospital,True,68.39106,25.39365,4173,2543,Hyderabad
+node/5285950511,Nami Homeopathic Clinic,hospital,False,68.36496,25.39062,4176,2512,Hyderabad
+node/5285950512,Dental Care Center,hospital,False,68.36487,25.39082,4176,2512,Hyderabad
+node/5285951822,Bin Tayyab Medical Complex,hospital,True,68.36418,25.39756,4168,2511,Hyderabad
+node/5285951837,Abbas Clinic And Maternity Home,clinic,False,68.37294,25.39137,4175,2522,Hyderabad
+node/5285951858,The Black Lion Hospital,hospital,True,68.36146,25.38398,4184,2508,Hyderabad
+node/5286054986,Kosar Medical Center,hospital,True,67.06063,24.91616,4746,947,Karachi
+node/5287119639,Al-Shifa Hospital & Maternity Home,hospital,True,67.18079,24.87632,4793,1091,Karachi
+node/5287119643,Zia Clinic,clinic,False,67.17725,24.87649,4793,1087,Karachi
+node/5297001603,Alsehat Rehabilitation Services,hospital,True,67.12566,24.91468,4747,1025,Karachi
+node/5297001604,Sana Medical Centre,clinic,False,67.12226,24.91396,4748,1021,Karachi
+node/5297001605,PIA Hospital Complex,hospital,True,67.12083,24.91404,4748,1019,Karachi
+node/5297001617,Al-Madina Medical Center,clinic,False,67.11915,24.90849,4755,1017,Karachi
+node/5297150742,M J Memorial AL Medical Center,hospital,True,67.1414,24.91383,4748,1044,Karachi
+node/5297464001,Mother Care Hospital,hospital,True,67.0658,24.92916,4730,953,Karachi
+node/5297630132,Behtar Zindagi Center - Minerva,hospital,True,67.03629,24.82753,4852,918,Karachi
+node/5300544443,Dhoraji Kidmai Dispensary,clinic,False,67.0938,24.93212,4726,987,Karachi
+node/5300544464,Rida Medical Center,hospital,True,67.07227,24.90956,4754,961,Karachi
+node/5306005133,Sick Bay NORE-I,hospital,True,67.00325,24.84064,4836,878,Karachi
+node/5308420702,Naseem Medical Centre,hospital,True,67.07406,24.83415,4844,963,Karachi
+node/5311735172,Zara Clinic & Maternity Home,hospital,True,66.93674,24.9454,4711,798,Karachi
+node/5314791822,Bahar Ali Memorial Clinic And Meternity Home,clinic,False,66.88406,25.0236,4617,735,
+node/5314852216,Pathri Wala Peer MOHAMMAD RAHEEM,hospital,True,66.77443,25.15392,4460,603,
+node/5314852221,Zahid Medical Centre & Maternity Home,hospital,True,66.88489,25.02718,4612,736,
+node/5315974161,Mohammad Maternity Home,hospital,True,66.66453,25.38858,4179,471,
+node/5317775547,"The Smart School, Iqbal Campus",hospital,True,67.13355,24.92873,4731,1034,Karachi
+node/5318288921,Al Haq Clinic,clinic,False,67.0662,24.91676,4745,953,Karachi
+node/5318288946,Suriya Medical Center,clinic,False,67.05799,24.91587,4746,944,Karachi
+node/5318467715,Governemnt Vaccination Centre,hospital,True,67.07505,24.94526,4711,964,Karachi
+node/5319718138,Nasim Medical Centre,hospital,True,68.36183,25.38507,4183,2508,Hyderabad
+node/5321739749,City Care Hospital,hospital,True,68.35343,25.35702,4217,2498,Hyderabad
+node/5323368815,Wapda Hospital,hospital,True,68.35156,25.3635,4209,2496,Hyderabad
+node/5323458677,Gulshan E Elahi Medical Center,hospital,True,68.35955,25.35619,4218,2505,Hyderabad
+node/5323577401,Bilal Clinic,clinic,False,68.35441,25.35774,4216,2499,Hyderabad
+node/5327143139,AL-Shifa Hospital,hospital,True,68.44467,25.59836,3927,2608,Jamshoro
+node/5327509702,Shah Muhammad Tunio Medical Center,hospital,True,68.282,26.78418,2504,2412,Naushehro Feroze
+node/5329124584,Abdullah Abad Hospital,hospital,True,67.06079,25.03352,4605,947,Karachi
+node/5329128337,Saleem Hospital & Maternity Home,hospital,True,67.06726,24.96785,4684,955,Karachi
+node/5329382230,Al-Mujeeb Hospital,hospital,True,67.06513,25.02393,4616,952,Karachi
+node/5331329914,Shahan Dawakhana,clinic,False,67.02715,24.9274,4732,907,Karachi
+node/5331331027,Aga Khan University Hospital Medical Centre Garibabad Karachi,clinic,False,67.0602,24.90894,4754,946,Karachi
+node/5331331046,Feroza Clinic,clinic,False,67.02416,24.89894,4766,903,Karachi
+node/5333236745,Isolation Hospital Airport Karachi,hospital,True,67.15095,24.91427,4748,1055,Karachi
+node/5335088906,Huda Homeo Clinic 3.0·2 reviews,clinic,False,67.0594,24.94011,4717,945,Karachi
+node/5336256066,Biochemic & Homeopathic Clinic,hospital,False,67.10439,24.94812,4707,999,Karachi
+node/5336525291,Red Crescent Hospital,hospital,True,68.86635,27.69681,1409,3114,Sukkur
+node/5336525292,Anwar Paracha Hospital,hospital,True,68.86772,27.69732,1408,3115,Sukkur
+node/5336782561,Ameena Yousu Hospital,hospital,True,66.96936,24.90037,4765,837,Karachi
+node/5338152497,Dr. Iqbal Pathan,clinic,False,68.99434,25.52964,4009,3267,Mirpurkhas
+node/5338152502,Al Hamza Clinic,clinic,False,69.24858,25.28508,4303,3572,Mirpurkhas
+node/5338152503,Dr. Suleman Jinji,clinic,False,69.01044,25.53034,4009,3287,Mirpurkhas
+node/5338152504,Dr. Capt. Aijaz Laghari,clinic,False,69.01498,25.52645,4013,3292,Mirpurkhas
+node/5338152506,Dr. Nazim Paracha,clinic,False,69.24752,25.28683,4301,3571,Mirpurkhas
+node/5338152507,Taluka Hospital,hospital,True,69.2495,25.28483,4303,3573,Mirpurkhas
+node/5338152508,The children's hospital,hospital,True,68.99434,25.52977,4009,3267,Mirpurkhas
+node/5340918755,PPHI Govt. Hospital,hospital,False,68.81812,27.73118,1368,3056,Sukkur
+node/5345379621,Falahi Medical Center,hospital,True,67.05169,24.89275,4774,936,Karachi
+node/5346835905,Sultan Hospital,hospital,True,67.0545,24.89307,4773,939,Karachi
+node/5346835906,Aga Khan Laboratory PIB Collection Point,clinic,False,67.05424,24.89275,4774,939,Karachi
+node/5346894294,Indus Hospital Dialysis Centre,hospital,True,67.05183,24.89049,4776,936,Karachi
+node/5346919270,Jam-e-Kauser Public Welfare Hospital,hospital,True,67.05312,24.89605,4770,938,Karachi
+node/5350757689,Karachi Laboratory,clinic,False,67.06693,24.87625,4794,954,Karachi
+node/5355902891,Dr. Zia ul Baaqi Ansari,clinic,False,69.02148,25.52878,4010,3300,Mirpurkhas
+node/5355903373,Dr. M. Faisal Khan;Dr. Yasmeen Aziz,clinic,False,69.0204,25.52936,4010,3298,Mirpurkhas
+node/5355903374,,clinic,False,69.02575,25.53253,4006,3305,Mirpurkhas
+node/5355903375,Dr. Mohan Lal,clinic,False,68.99722,25.52634,4013,3271,Mirpurkhas
+node/5355903425,Dr. Tabinda Ashraf,clinic,False,69.01802,25.51211,4030,3296,Mirpurkhas
+node/5355903426,Dr. Hameer Chand,clinic,False,69.02426,25.5318,4007,3303,Mirpurkhas
+node/5355903427,Dr. Rafia Manthar,clinic,False,69.0153,25.52599,4014,3292,Mirpurkhas
+node/5363095041,Dr. Tribad Ghir,clinic,False,69.24731,25.28698,4301,3571,Mirpurkhas
+node/5365867974,Dr. Nuzamuddin Gilal,clinic,False,69.01519,25.52624,4014,3292,Mirpurkhas
+node/5365867975,Dr. Naheed Naz,clinic,False,69.01602,25.53245,4006,3293,Mirpurkhas
+node/5365867976,Dr. Chetan Kumar,clinic,False,69.24715,25.28631,4301,3571,Mirpurkhas
+node/5365868247,,clinic,False,69.02229,25.5437,3993,3301,Mirpurkhas
+node/5365868248,Akbar Foundation,hospital,True,69.24441,25.28829,4299,3567,Mirpurkhas
+node/5383541713,CWC,hospital,True,67.09768,24.87827,4791,991,Karachi
+node/5384787750,Dr. Abdul Qadir Khan,clinic,False,69.01477,25.52609,4014,3292,Mirpurkhas
+node/5384787751,Dr. Mohammad Khan Panhwar,clinic,False,69.01423,25.52602,4014,3291,Mirpurkhas
+node/5384787752,Dr. Imran Khan Shirani,clinic,False,69.01153,25.51929,4022,3288,Mirpurkhas
+node/5384787754,Dr. Masoom Clinic,clinic,False,69.01679,25.53135,4007,3294,Mirpurkhas
+node/5384787756,Dr. M. A. Khan,clinic,False,69.00845,25.51585,4026,3284,Mirpurkhas
+node/5384788143,Dr. Ashfaq Memon,clinic,False,69.01527,25.52608,4014,3292,Mirpurkhas
+node/5384788144,DR. Nigar AHMED,clinic,False,69.0137,25.5188,4022,3290,Mirpurkhas
+node/5384788145,Naveen Clinic Dr. Balchand Motiani,clinic,False,69.01077,25.51319,4029,3287,Mirpurkhas
+node/5384788146,Ali Medicare,hospital,True,69.02034,25.5279,4012,3298,Mirpurkhas
+node/5384788147,Dr. Lata Kamal,clinic,False,69.02073,25.52955,4010,3299,Mirpurkhas
+node/5384788148,Raheela Soomro,clinic,False,69.00794,25.5316,4007,3284,Mirpurkhas
+node/5384788149,Dr. Nasir Khan,clinic,False,69.01298,25.51902,4022,3290,Mirpurkhas
+node/5400798821,Dental store feroze,clinic,False,67.01757,24.85931,4814,895,Karachi
+node/5406053530,Dr. Mohan lal,clinic,False,69.37769,25.82677,3653,3727,Sanghar
+node/5406053531,Dr. Bharat Kumar Khatri,clinic,False,69.3774,25.82704,3653,3727,Sanghar
+node/5406055514,Dr. GangaRam,clinic,False,69.01588,25.43412,4124,3293,Mirpurkhas
+node/5406055639,PPHI,clinic,False,69.01518,25.4341,4124,3292,Mirpurkhas
+node/5406055640,Dr. Khushi Ram,clinic,False,69.37793,25.82662,3653,3728,Sanghar
+node/5406055641,Dr. Gori Amar,clinic,False,69.37867,25.82731,3652,3728,Sanghar
+node/5406055642,Dr. Prem Babu,clinic,False,69.37795,25.82664,3653,3728,Sanghar
+node/5406055828,Dr. Zakaria Rao,clinic,False,69.01848,25.52214,4018,3296,Mirpurkhas
+node/5406055829,Dilip bachani,clinic,False,69.37947,25.82736,3652,3729,Sanghar
+node/5419777225,PPHI khario fazal,hospital,False,70.63467,25.29874,4287,5236,Tharparkar
+node/5419777226,Civil Hospital khensar,hospital,True,70.48119,25.36975,4201,5051,Tharparkar
+node/5440377991,Dispensary,hospital,False,68.76139,27.49324,1653,2988,Khairpur
+node/5476033525,Ayesha General Hospital عائشہ جنرل ہسپتال,hospital,True,67.35791,24.8665,4805,1303,Karachi
+node/5481213456,Dr. Ghansham Das,clinic,False,69.24788,25.28645,4301,3571,Mirpurkhas
+node/5481213457,Dr. Ameen Bhayo,clinic,False,69.37264,25.82709,3652,3721,Sanghar
+node/5481213504,Dr. Rafiq Khara,clinic,False,69.11031,25.15402,4460,3406,Mirpurkhas
+node/5481213508,Dr. Sarfaraaz Ahmad,clinic,False,69.11128,25.15612,4458,3408,Mirpurkhas
+node/5481213516,Dr. Madad Ali,clinic,False,69.10984,25.15446,4460,3406,Mirpurkhas
+node/5481213521,Mushtaque,clinic,False,69.11079,25.15572,4458,3407,Mirpurkhas
+node/5481213593,Dr. Narain Das Lohana,clinic,False,69.10771,25.15615,4458,3403,Mirpurkhas
+node/5481213594,Dr Ahmad Nawaz,clinic,False,69.10994,25.15496,4459,3406,Mirpurkhas
+node/5481213595,Dr. Abdul Jabbar Dal,clinic,False,69.10974,25.15508,4459,3406,Mirpurkhas
+node/5481213813,Dr. B. Santosh Malhi,clinic,False,69.11032,25.1542,4460,3406,Mirpurkhas
+node/5481213814,Dr. Parveen Tariq,clinic,False,69.11086,25.15388,4460,3407,Mirpurkhas
+node/5481213815,Civil hospital,hospital,True,69.10994,25.15333,4461,3406,Mirpurkhas
+node/5481213816,Dr. Saeeda Rehman,clinic,False,69.10919,25.15449,4460,3405,Mirpurkhas
+node/5481213818,Dr. Chandar Prakash Soni,clinic,False,69.1085,25.15564,4458,3404,Mirpurkhas
+node/5539297221,RHC GARHI HASSAN SARKI,hospital,True,68.73739,28.33011,649,2959,Jacobabad
+node/5581614723,Creek General Hospital,hospital,True,67.13068,24.81514,4867,1031,Karachi
+node/5606565821,Rahila Research & Reference Lab Larkana,hospital,True,68.20932,27.55786,1576,2325,Qambar Shahdadkot
+node/5881288351,Tariq Hospital,hospital,True,67.06678,24.84785,4828,954,Karachi
+node/5931438566,Karachi Laboratory & Ultrasound centre,hospital,False,67.0674,24.84773,4828,955,Karachi
+node/5931460911,Health House,clinic,False,67.0666,24.84667,4829,954,Karachi
+node/5936246867,Jinnah Medical Centre,hospital,True,67.06851,24.8471,4828,956,Karachi
+node/5936458699,Health House,clinic,False,67.06751,24.84681,4829,955,Karachi
+node/5957901130,Mevi Clinic & Vacination Centre,hospital,True,67.06896,24.84756,4828,957,Karachi
+node/5961565766,Al Shifa Clinic,hospital,True,67.06825,24.84492,4831,956,Karachi
+node/5969248156,Dr Abdusattar Mohammad Hashim,clinic,False,67.02858,24.8638,4808,908,Karachi
+node/6012650834,Noor Homeo Clinic,hospital,False,67.06796,24.84647,4829,956,Karachi
+node/6014685064,Hasaan Homeo Clinic and Store Dr M.Amin Homeo Physician/Dr M.Afzal Khan Family Physician  Also Diagnos Laboratory Collection Point,hospital,False,67.07006,24.84746,4828,958,Karachi
+node/6024652091,Halte House,clinic,False,67.06863,24.84485,4831,956,Karachi
+node/6031369069,DOW Dental Hospital,clinic,False,67.05785,24.84794,4827,943,Karachi
+node/6043702245,Majid Clinic,hospital,True,67.07092,24.84329,4833,959,Karachi
+node/6055033545,Modern Clinic,clinic,False,67.07111,24.84412,4832,959,Karachi
+node/6059395133,Fatima Jinnah Dental Hospital,hospital,False,67.07082,24.84324,4833,959,Karachi
+node/6076475407,Alhajama Clinic,hospital,True,67.07209,24.84523,4831,961,Karachi
+node/6085408295,Rehman Clinig,hospital,True,67.07469,24.84818,4827,964,Karachi
+node/6091356990,RHC Kandhra,hospital,True,68.86188,27.58564,1542,3108,Khairpur
+node/6094592072,sabz sitara,hospital,True,67.07169,24.84665,4829,960,Karachi
+node/6094684396,Al-Shafa Clinic,hospital,True,67.07207,24.84686,4829,960,Karachi
+node/6094726699,Noor Clinic,hospital,True,67.07225,24.84683,4829,961,Karachi
+node/6109350185,"AGA Khan Hospital for Women and Children, Garden East Karachi,",hospital,True,67.03517,24.88338,4785,916,Karachi
+node/6209431056,Dr. Noman Clinic,clinic,False,67.06737,24.8467,4829,955,Karachi
+node/6273601168,Civil Hospital Usta Muhammad,hospital,True,68.04196,28.17443,836,2124,
+node/6275746276,Muhammadi Welfare Clinic,clinic,False,67.06901,24.84586,4830,957,Karachi
+node/6305478232,Fatma Hospital,hospital,True,67.11081,24.91799,4743,1007,Karachi
+node/6335733985,Maria Medical Centre,clinic,False,67.13101,24.8166,4865,1031,Karachi
+node/6339320886,Bahria hospital,hospital,True,67.31104,25.01559,4626,1247,Karachi
+node/6443247998,Al Badar Clinic,clinic,False,67.79667,27.44691,1709,1830,Qambar Shahdadkot
+node/6508419415,Sindh Electro X-Ray Institute,clinic,False,67.01991,24.86233,4810,898,Karachi
+node/6536942431,Govt Despincery,clinic,False,67.01619,24.84248,4834,893,Karachi
+node/6539191170,Siddiqui Clinic,clinic,False,67.02034,24.84384,4832,898,Karachi
+node/6539244185,Saima Medical & Maternity Home,clinic,False,67.0203,24.84312,4833,898,Karachi
+node/6539484559,Asma Medical Clinic,clinic,False,67.01835,24.84261,4834,896,Karachi
+node/6539484560,khyber clinic,clinic,False,67.01837,24.84273,4834,896,Karachi
+node/6539484562,Asma Medical Clinic 2,clinic,False,67.01816,24.84228,4834,896,Karachi
+node/6542465492,Health House,clinic,False,67.01869,24.84137,4835,896,Karachi
+node/6544954981,AKU PHC,clinic,False,67.01956,24.84198,4835,897,Karachi
+node/6545018374,Sabz Sitara Alshifa Meternity Home,clinic,False,67.01778,24.84204,4835,895,Karachi
+node/6547203449,Pak Clinic,clinic,False,67.01786,24.8414,4835,895,Karachi
+node/6553107988,Meher Medical Centre,clinic,False,67.0175,24.84106,4836,895,Karachi
+node/6565445386,MIR BHUTTO HOUSE Rajokhanani,clinic,False,68.8521,24.98137,4667,3097,Badin
+node/6582345536,Rural Health Center Bagh O Bahar,clinic,False,70.60964,28.5011,444,5206,
+node/6732207987,LRBT Rashidabad Eye Hospital,hospital,True,68.67459,25.4593,4094,2884,Tando Allahyar
+node/6732207989,College of Pharmacy LUMHS Jamshoro,hospital,False,68.26913,25.4312,4128,2397,Jamshoro
+node/6732207990,Regional Blood Center LUMHS Jamshoro,hospital,True,68.26994,25.43119,4128,2398,Jamshoro
+node/6732220485,LRBT Rashidabad Eye Hospital,hospital,True,68.67451,25.45931,4094,2883,Tando Allahyar
+node/6758652193,Indus Medical & General Store,hospital,True,67.35768,24.87112,4800,1303,Karachi
+node/7013175986,Sind Government Dispensary,hospital,False,67.10952,24.91783,4744,1005,Karachi
+node/7079980076,"Laser City Hair Transplant, Aesthetic & Cosmetic Surgery Centre",hospital,True,67.02166,24.81577,4866,900,Karachi
+node/7222487398,Sidho Homeo Pathic,hospital,False,67.06791,24.84768,4828,955,Karachi
+node/7227130279,Kouser Clinic,hospital,True,67.0672,24.84596,4830,955,Karachi
+node/7227130280,Al-Shifa Welfate Medical Centre,hospital,True,67.07508,24.84889,4826,964,Karachi
+node/7229396472,Urban KMC Dispensary,hospital,False,67.07818,24.85029,4825,968,Karachi
+node/7229396477,Marwat Clinig,hospital,True,67.07267,24.84492,4831,961,Karachi
+node/7229396482,Al- Mustafa Care Hospital,hospital,True,67.07282,24.84486,4831,961,Karachi
+node/7229485427,Bakht Bhari Hospital,hospital,True,67.07315,24.84374,4833,962,Karachi
+node/7229485428,Pakistan Medical Centre,hospital,True,67.07636,24.84965,4825,966,Karachi
+node/7229485429,Top City Child Clinic,hospital,True,67.07609,24.84943,4826,965,Karachi
+node/7229485430,Muzzamil CLinic,hospital,True,67.07452,24.8479,4828,963,Karachi
+node/7229485431,Asad Clinic,hospital,True,67.0743,24.84761,4828,963,Karachi
+node/7229485432,Dr. Ahmad Dental Clinic,hospital,False,67.07161,24.84399,4832,960,Karachi
+node/7229485433,Azam Town General Hospital,hospital,True,67.07101,24.84314,4833,959,Karachi
+node/7229485438,Tabani Hospital,hospital,True,67.07294,24.84484,4831,962,Karachi
+node/7241483963,Rehmania Dawakhana,hospital,True,67.07471,24.84414,4832,964,Karachi
+node/7241491367,Al-Rehman Clinic,hospital,True,67.07599,24.84935,4826,965,Karachi
+node/7241491368,Muzamil Clinic,hospital,True,67.07168,24.84406,4832,960,Karachi
+node/7241491369,Bismillah Bhukhari Hospital,hospital,True,67.07778,24.8485,4827,967,Karachi
+node/7241491370,Sonny-j Kumar Clinic,hospital,True,67.07748,24.84794,4827,967,Karachi
+node/7241491371,Madina Homeo Pethic,hospital,False,67.07572,24.84684,4829,965,Karachi
+node/7241491372,Khadija Homeo Pethic,hospital,False,67.07234,24.84596,4830,961,Karachi
+node/7241491373,Al-Khair Clinic,hospital,True,67.0743,24.84389,4832,963,Karachi
+node/7241491374,B.P.W Clinic,hospital,True,67.0726,24.8428,4834,961,Karachi
+node/7241498809,Muskan Welfar Trust,hospital,True,67.0727,24.84379,4832,961,Karachi
+node/7241550214,,hospital,True,67.07035,24.84695,4829,958,Karachi
+node/7241935191,Dr. Noording Clinic,hospital,True,67.06787,24.84743,4828,955,Karachi
+node/7284024036,Health House,clinic,False,67.07074,24.84381,4832,959,Karachi
+node/7284024037,Health House,clinic,False,67.06969,24.84638,4829,958,Karachi
+node/7284024038,Health House,clinic,False,67.07246,24.8463,4829,961,Karachi
+node/7284024039,Health House,clinic,False,67.07329,24.84742,4828,962,Karachi
+node/7284024040,Health House,clinic,False,67.07198,24.84322,4833,960,Karachi
+node/7284024045,Health House,clinic,False,67.07435,24.84271,4834,963,Karachi
+node/7284024050,Health House,clinic,False,67.0765,24.84905,4826,966,Karachi
+node/7284024051,Health House,clinic,False,67.07687,24.84949,4826,966,Karachi
+node/7304824586,Metro Lions Hospital,hospital,True,66.99985,24.92172,4739,874,Karachi
+node/7462911452,Rahim yar khan hospital,hospital,True,70.33341,28.39395,572,4874,
+node/8099603618,PPHI Serish Nagar,hospital,False,68.31653,25.38379,4184,2454,Jamshoro
+node/8166401041,Rehab general Hospital,hospital,True,70.30519,28.43672,521,4840,
+node/8202069617,Dr Ghulam Zuhra Channa,clinic,False,68.26543,25.42711,4132,2393,Jamshoro
+node/8918920785,UHP field site,hospital,True,67.0698,24.84568,4830,958,Karachi
+node/8950847475,Al Hamra Medical Centre,clinic,False,67.07975,24.87521,4795,970,Karachi
+node/8950847476,Al Khidmat Homeopathic Clinic,clinic,False,67.03386,24.86183,4811,915,Karachi
+node/8950847478,Dar us Sehat Clinic,clinic,False,67.12665,24.91491,4747,1026,Karachi
+node/8950847479,Jinnah Post Graduate Medical Centre,clinic,False,67.04591,24.85248,4822,929,Karachi
+node/8951792330,Zainab Panjwani Memorial Hospital,hospital,True,67.03386,24.86183,4811,915,Karachi
+node/8951792331,PNS Shifa Hospital,hospital,True,67.05085,24.83686,4841,935,Karachi
+node/8951792333,Pakistan Rangers Hospital,hospital,True,67.05023,24.86632,4805,934,Karachi
+node/9062205384,Zia clinic,hospital,True,67.19074,24.90205,4763,1103,Karachi
+node/9135928774,Pinjani Limb Care,clinic,False,67.03136,24.82125,4860,912,Karachi
+node/9492513307,Insaaf Medical Centre and nursing school,clinic,False,67.09964,24.97084,4680,994,Karachi
+node/9847788552,Rescue 1122 Sub-Station,clinic,False,70.27366,28.43587,522,4802,
+node/9919479617,Dr. Tahira's Clinic,clinic,False,67.08757,24.87757,4792,979,Karachi
+node/9960537315,Basic Health Unit Village Qaim Babar,clinic,False,68.58614,25.29591,4290,2777,Hyderabad
+node/9960581670,DCD Saiendad Wassan Jo Goth,clinic,False,68.62957,25.19383,4412,2829,Hyderabad
+node/10003329160,Ganga Bai,hospital,True,68.63814,27.95273,1102,2840,Shikarpur
+node/10082935944,RHC Bangul Dero,clinic,False,68.28308,27.72794,1371,2414,Qambar Shahdadkot
+node/10127524856,,hospital,True,68.53225,25.12404,4496,2713,Hyderabad
+node/10199125441,Civil Hospital Talhar,hospital,True,68.82107,24.88646,4781,3059,Badin
+node/10283113803,Civil Hospital,hospital,True,67.72559,26.44362,2913,1745,Jamshoro
+node/10283953933,Rural Health Centre - Lal Khan Lashari,clinic,False,67.78935,26.50726,2836,1821,Jamshoro
+node/10283953962,Rural Health Centre - Talti,clinic,False,67.81062,26.52967,2809,1847,Jamshoro
+node/10284013528,Sayed Abdullah Shah Bunyadi Sehat Markaz,clinic,False,67.71499,26.5184,2823,1732,Jamshoro
+node/10284169085,Basic Health Center Kamal Khan,clinic,False,67.63797,26.64367,2673,1640,Dadu
+node/10284257724,Basic Health Unit - Puran,clinic,False,67.91917,26.73933,2558,1977,Naushehro Feroze
+node/10316528843,Basic Health Unit Aminani,clinic,False,67.80217,26.64048,2676,1837,Dadu
+node/10571682994,BHU Ghaibi Dero,clinic,False,67.64432,27.59482,1531,1647,Qambar Shahdadkot
+node/10571831921,BHU Mir Pur Buriro,clinic,False,67.63816,27.77031,1321,1640,Qambar Shahdadkot
+node/10605315201,Zehra's Aesthetix,clinic,False,67.02316,24.81726,4864,902,Karachi
+node/10647607189,MCHC Muhammadpur Odho,clinic,False,68.27741,28.00737,1036,2407,Jacobabad
+node/10687913374,MALC Bihar Lyari Leprosy Centre,hospital,True,66.98529,24.87227,4798,856,Karachi
+node/10687936597,MALC New Karachi Leprosy Centre,hospital,True,67.05811,24.96695,4685,944,Karachi
+node/10688458269,MALC Rah-e-Najat Leprosy Centre,hospital,True,67.1508,25.01714,4624,1055,Karachi
+node/10688723587,MALC Malir Leprosy Centre,hospital,True,67.18821,24.88671,4781,1100,Karachi
+node/10688735633,MALC Gadap Leprosy Centre,hospital,True,67.175,25.02839,4611,1084,Karachi
+node/10688735634,MALC Orangi Leprosy Centre,hospital,True,66.99745,24.93667,4721,871,Karachi
+node/10688735635,MALC Baldia Leprosy Centre,hospital,True,66.96617,24.91492,4747,833,Karachi
+node/10688735636,MALC Maskan-e-Rahat Leprosy Centre,hospital,True,67.03694,24.87539,4795,918,Karachi
+node/10688735637,MALC Liaquatabad Leprosy Centre,hospital,True,67.04359,24.901,4764,926,Karachi
+node/10688770062,MALC Marie Adlelaide Leprosy Centre Headquarters HQ,hospital,True,67.024,24.85927,4814,903,Karachi
+node/10694591472,Maira medical clinic,clinic,False,67.1011,24.9685,4683,995,Karachi
+node/10741574823,Basic health,clinic,False,66.9083,24.85148,4823,764,Karachi
+node/10911365114,"Civil Hospital, Chachro",hospital,True,70.24717,25.11116,4512,4771,Tharparkar
+node/11276460194,BHU Ali Mardan Jamali,hospital,False,68.66029,25.71332,3789,2866,Sanghar
+node/11336159370,dr shiraz house,clinic,False,70.65108,28.64539,271,5255,
+node/11364293626,Lala's Health Center,clinic,False,67.05665,24.85714,4816,942,Karachi
+node/11366874568,Men's Care Clinics,clinic,False,67.06383,24.88088,4788,951,Karachi
+node/11521059969,My Pet Hospital Clifton Branch,hospital,True,67.03926,24.83229,4846,921,Karachi
+node/11707702737,Basic Health Unit Bhit Bhaiti,hospital,False,69.48188,25.66358,3849,3852,Sanghar
+node/11707764391,Sanghar BHU Khahi,hospital,False,69.41686,25.62011,3901,3774,Sanghar
+node/11707857419,BHU Alam Khan Zardari,hospital,False,68.50537,26.03542,3402,2680,Sanghar
+node/11707901139,Basic Health Unit Bilawal Hingorjo,hospital,False,69.49196,25.68644,3821,3864,Sanghar
+node/11707902261,Golo Pir BHU (Basic Health Unit),hospital,False,68.50674,25.91698,3545,2682,Matiari
+node/11707903273,Basic Health Unit Hamzo Dars,hospital,False,69.44851,25.66597,3846,3812,Sanghar
+node/11707915990,Basic Health Unit Yameen Hingorgo,hospital,False,69.50203,25.69772,3808,3876,Sanghar
+node/11707921197,GD Jadam Dars,hospital,False,69.48201,25.73881,3758,3852,Sanghar
+node/11707921295,Juma Village Government Dispensary (GD),hospital,False,68.46175,25.91559,3546,2628,Matiari
+node/11707933447,Kamil Kerio BHU (Basic Health Unit),hospital,False,68.48034,26.12329,3297,2650,Sanghar
+node/11707942876,DCD Ghujhri,hospital,False,69.51293,25.707,3797,3890,Sanghar
+node/11707943533,GD Amin Dars,hospital,False,69.48975,25.75516,3739,3862,Sanghar
+node/11707968388,Basic Health Unit Hathongo,hospital,False,69.46196,25.79034,3697,3828,Sanghar
+node/11707968399,NAWAB ZUBAIR TALPUR ED HOSPITAL GROUND,hospital,True,68.67148,25.20323,4401,2880,Hyderabad
+node/11707968400,GD MANIK LAGHARI,hospital,False,68.74681,25.21969,4381,2970,Tando Allahyar
+node/11707968401,BHU GHULAB LAGHARI,hospital,False,68.77647,25.21834,4383,3006,Tando Allahyar
+node/11707968402,BHU CHAUDHRY FATEH MOHAMMAD,hospital,False,68.96279,25.21001,4393,3229,Badin
+node/11707968403,GD DUMBALO,hospital,False,68.95125,25.14712,4468,3216,Badin
+node/11707974895,Basic Health Unit Kalu Rajar,hospital,False,69.37726,25.82584,3654,3727,Sanghar
+node/11708000363,DCD Loon Khan,hospital,False,69.30059,25.85456,3620,3635,Sanghar
+node/11708001530,Basic Health Unit Malook Mehar,hospital,False,69.29959,25.88703,3581,3634,Sanghar
+node/11708027867,Basic Health Unit Haji Hassan Hingoro,hospital,False,69.34846,25.9052,3559,3692,Sanghar
+node/11708028401,Basic Health Unit Muhammad Bux Rajar,hospital,False,69.34326,25.94732,3508,3686,Sanghar
+node/11708045990,GD Pir Hamid Shah,hospital,False,69.2679,24.80864,4875,3595,Badin
+node/11708045991,ED Misri Khoso,hospital,False,69.26371,24.80125,4884,3590,Badin
+node/11708045993,ED Mohammad Bachal Ahmedani,hospital,False,69.2561,24.81146,4871,3581,Badin
+node/11708045994,DCD Mehrab Chandio,hospital,False,69.29649,24.83892,4838,3630,Badin
+node/11708045995,BHU Wali Muhammad Malkani,hospital,False,69.25707,24.87567,4794,3582,Badin
+node/11708045996,ED Ghulam Mohammad kamboh,hospital,False,69.2237,24.8634,4809,3542,Badin
+node/11708062441,Basic Health Unit Tando Mitha Khan,hospital,False,69.20363,25.99158,3455,3518,Sanghar
+node/11708063770,Basic Health Unit Qazi Wali Muhammad Rajar,hospital,False,69.29042,25.97395,3476,3623,Sanghar
+node/11708065530,Basic Health Unit Peru Mal,hospital,False,69.12842,25.88124,3588,3428,Sanghar
+node/11708067594,Basic Health Unit Dhilyar,hospital,False,69.29232,25.97471,3475,3625,Sanghar
+node/11708077278,Basic Health Unit Chaman Das,hospital,False,69.17674,25.8727,3598,3486,Sanghar
+node/11708079924,Basic Health Unit Muhib Ali Junejo,hospital,False,69.13847,25.85863,3615,3440,Sanghar
+node/11708091039,BHU phir Jo goth,hospital,False,67.95765,24.61436,5108,2023,Thatta
+node/11708091040,BHU Ghorabari,hospital,False,67.82818,24.39374,5373,1868,Thatta
+node/11708091041,PHHI GARHO,hospital,False,67.60536,24.30505,5479,1600,Thatta
+node/11708091042,Achar Jakhro,hospital,True,67.8489,24.79806,4887,1893,Thatta
+node/11708091043,BHU Chatochand,hospital,False,67.96017,24.79403,4892,2026,Thatta
+node/11708091044,PPHI Dhabeji,hospital,False,67.52518,24.79095,4896,1504,Karachi
+node/11708091045,PHHI Ghulamullah,hospital,False,67.81984,24.6031,5121,1858,Thatta
+node/11708091046,PHHI gujjo,hospital,False,67.76996,24.74406,4952,1798,Thatta
+node/11708091047,PHHI Haji Muhammad Sodho,hospital,False,67.59489,24.55748,5176,1588,Thatta
+node/11708091048,PHHI Jhimpir,hospital,False,68.00962,25.0268,4613,2086,Thatta
+node/11708091049,PHHI Ali Baher,hospital,False,68.1013,24.92784,4732,2196,Thatta
+node/11708091050,PHHI Buhara,hospital,False,67.58473,24.46069,5292,1576,Thatta
+node/11708091051,PPHI Gail Mori,hospital,False,67.91446,24.53832,5199,1971,Thatta
+node/11708091052,PPHI Ghari Wah,hospital,False,67.68771,24.56652,5165,1699,Thatta
+node/11708091053,PHHI Jokhio Village,hospital,False,67.60076,24.61435,5108,1595,Thatta
+node/11708091054,PHHI M.K.Road,hospital,False,67.54043,24.61291,5110,1523,Thatta
+node/11708091055,PPHI Noor Muhammad Thahim,hospital,False,67.67316,24.74082,4956,1682,Thatta
+node/11708091057,PPHI Tando Hafiz Shah,hospital,False,68.3099,25.1758,4434,2446,Hyderabad
+node/11708092536,GD Ubedullah Mastoi,hospital,False,68.00013,27.77101,1320,2074,Qambar Shahdadkot
+node/11708092538,Thoof Chosool,hospital,True,68.17944,27.70858,1395,2289,Qambar Shahdadkot
+node/11708092539,GD Luqman Siyal,hospital,False,68.05486,27.88431,1184,2140,Qambar Shahdadkot
+node/11708092540,GD Naurang Sharif,hospital,False,68.06197,27.58843,1539,2148,Qambar Shahdadkot
+node/11708092541,Govt Dispensary Sangah PPHI Dispensary,hospital,False,68.04634,27.58015,1549,2130,Qambar Shahdadkot
+node/11708092542,,hospital,True,68.04681,27.51757,1624,2130,Qambar Shahdadkot
+node/11708092543,MCHC Lau Raunk,hospital,True,67.9116,27.49903,1646,1968,Qambar Shahdadkot
+node/11708092545,MCHC Nasirabad,hospital,True,67.9168,27.38674,1781,1974,Qambar Shahdadkot
+node/11708092546,BHU Wadho Kalhoro,hospital,False,67.95271,27.39611,1770,2017,Qambar Shahdadkot
+node/11708106302,DCD Madina Farm,hospital,False,68.88675,24.79943,4886,3138,Badin
+node/11708106303,BHU Rip,hospital,False,68.83066,24.79263,4894,3071,Badin
+node/11708106304,DCD	Achh Sharif,hospital,True,68.9254,24.77234,4918,3184,Badin
+node/11708106305,BHU Ali bux Shah,hospital,False,68.94273,24.7211,4980,3205,Badin
+node/11708106306,BHU Yousuf Shah,hospital,False,68.82215,24.72299,4977,3061,Badin
+node/11708106307,GD Lakhadino Sarejo,hospital,False,68.79641,24.71709,4984,3030,Badin
+node/11708106308,BHU Tarai,hospital,False,68.66767,24.68671,5021,2875,Badin
+node/11708106309,DCD Noor Mohd,hospital,False,68.66674,24.71102,4992,2874,Badin
+node/11708106310,BHU Rahuki,hospital,False,68.56696,24.75485,4939,2754,Badin
+node/11708106311,GD Abdullah Samoo,hospital,False,68.57645,24.80602,4878,2766,Badin
+node/11708106312,RHC Kario Ghanwar,hospital,True,68.60651,24.80454,4880,2802,Badin
+node/11708106313,BHU Khorwah,hospital,False,68.41321,24.75201,4943,2570,Tando Muhammad Khan
+node/11708106314,BHU Junna,hospital,False,68.65712,24.86047,4812,2863,Tando Muhammad Khan
+node/11708106315,GD Baghli,hospital,False,68.55845,24.85993,4813,2744,Tando Muhammad Khan
+node/11708106316,BHU Ali Muhammad Maheere,hospital,False,68.52247,24.85191,4823,2701,Tando Muhammad Khan
+node/11708106317,BHU Ahmed Rajo,hospital,False,68.62359,24.43309,5325,2822,Badin
+node/11708106318,DCD	Talib Buchyo,hospital,True,68.76408,24.44623,5310,2991,Badin
+node/11708106320,BHU Lal Bux Notkaini,hospital,False,68.85384,24.52588,5214,3099,Badin
+node/11708106321,BHU Luwari Sharif,hospital,False,68.89755,24.5672,5164,3151,Badin
+node/11708113254,Government Dispensary Karim Dad Junejo,hospital,False,69.12156,26.0386,3399,3420,Sanghar
+node/11896576355,Basic Health Unit Bahdmi,hospital,False,68.93375,24.39452,5372,3195,Badin
+node/11896590111,BHU Mir Hassan Mari,hospital,False,68.6715,25.73178,3767,2880,Sanghar
+node/11896590117,Mohd Hashim jat,hospital,True,69.05747,24.5958,5130,3343,Badin
+node/11896591229,Saboo Khan Chang,hospital,True,68.85173,24.46487,5287,3096,Badin
+node/11896608950,ED Gul Muhammad Chang,hospital,False,68.79235,24.58579,5142,3025,Badin
+node/11896612359,BHU Malook Junejo,hospital,False,68.6108,25.78934,3698,2807,Sanghar
+node/11896612958,Ishaque Dero,hospital,True,69.2122,24.57376,5156,3529,Badin
+node/11896613364,BHU CHUTIARYOON,hospital,False,69.19189,26.05701,3377,3504,Sanghar
+node/11896613803,BHU MARO DERA,hospital,False,68.00223,27.38627,1781,2077,Qambar Shahdadkot
+node/11896613869,Chakyani,hospital,True,67.98158,27.83453,1244,2052,Qambar Shahdadkot
+node/11896614008,Punjab Chak-2,hospital,True,69.01337,24.46532,5287,3290,Badin
+node/11896618344,Hamal,hospital,True,67.62041,27.38691,1781,1618,Qambar Shahdadkot
+node/11896619925,BHU Hammar Parhyar,hospital,False,68.77111,24.5748,5155,2999,Badin
+node/11896620274,ED Dost Ali Chang,hospital,False,68.88577,24.43295,5325,3137,Badin
+node/11896620428,Artallary Chak,hospital,True,69.12047,24.54973,5185,3419,Badin
+node/11896620729,Panhwer Mori,hospital,True,69.08318,24.48899,5258,3374,Badin
+node/11896620789,Ghatahar,hospital,True,67.96716,27.53331,1605,2035,Qambar Shahdadkot
+node/11896623009,BHU Dhani Parto Rajpar,hospital,False,69.1087,25.95829,3495,3404,Sanghar
+node/11896623023,Basic Health Facility Gharo,hospital,False,68.73327,24.54392,5192,2954,Badin
+node/11896623535,BHU BASSI,hospital,False,69.0297,25.82313,3657,3310,Sanghar
+node/11896623815,BHU Qazi Mohammed Juman,hospital,False,68.61989,26.16949,3242,2818,Nawabshah
+node/11896623904,BHU Ghulam Hussain Parhyar,hospital,False,68.72796,24.55001,5185,2948,Badin
+node/11896624866,BHU Mian Dad Chinjni,hospital,False,67.88498,27.34743,1828,1936,Qambar Shahdadkot
+node/11896625888,Qabaili Chak,hospital,True,69.21013,24.54829,5187,3526,Badin
+node/11896625984,Government Dispensary Ramzan Abro,hospital,False,68.70888,24.63171,5087,2925,Badin
+node/11896626695,Basic Health Unit Pritamabad,hospital,False,68.69208,26.25976,3133,2904,Nawabshah
+node/11896626777,BHU	KUMB DARHOO,hospital,False,68.5436,25.83185,3647,2726,Sanghar
+node/11896631324,GD DIN MOHMMAD KAKEPOTO,hospital,False,68.59086,26.13376,3284,2783,Sanghar
+node/11896631325,Gogharo,hospital,True,68.00409,27.47236,1678,2079,Qambar Shahdadkot
+node/11896631690,GD RANA RAJPUT NAGAR,hospital,False,68.57328,25.87137,3599,2762,Sanghar
+node/11896633577,2 Khuda Bux Wahocho   BHU Khandu   Basic Health Unit Khandoo   BHU Mian Dad Chinjni  BHU Khuda Bux Wahoocho,hospital,False,67.86755,27.42305,1737,1915,Qambar Shahdadkot
+node/11896635639,BHU Khandu,hospital,False,67.71306,27.50432,1640,1730,Qambar Shahdadkot
+node/11896638977,GD Allahbad,hospital,False,68.74155,24.59315,5133,2964,Badin
+node/11896639090,BHU Soomar Wassan,hospital,False,68.67689,26.17705,3233,2886,Nawabshah
+node/11896642891,Ghulam Ali Magsi,hospital,True,67.95607,27.72721,1372,2021,Qambar Shahdadkot
+node/11896642894,BHU NAUABAD,hospital,False,68.94658,25.81371,3669,3210,Sanghar
+node/11896643388,GD MEHRAB KHAN LASKANI,hospital,False,68.95366,25.85614,3618,3218,Sanghar
+node/11896645394,GD Mavji Kohli,hospital,False,68.7242,24.62064,5100,2943,Badin
+node/11896646759,BHU Mian Dad Chinjni,hospital,False,67.91069,27.35331,1821,1967,Qambar Shahdadkot
+node/11896646760,BHU Kot Ghulam Shah,hospital,False,68.16711,27.073,2157,2275,Naushehro Feroze
+node/11896650595,District Council Dispensary Shadi Larg,hospital,False,69.14917,24.62737,5092,3453,Badin
+node/11896652303,BHU Baqir Nizamani,hospital,False,68.54156,25.87316,3597,2724,Sanghar
+node/11896654682,GD Ranwati,hospital,False,68.03762,27.68072,1428,2119,Qambar Shahdadkot
+node/11896655148,GD DILOR MORI,hospital,False,68.79347,25.84589,3630,3026,Sanghar
+node/11896659713,ED Allah Bachayo Hajjam,hospital,False,68.72204,24.65618,5058,2940,Badin
+node/11896661881,Saeed Khan Bhugari,hospital,True,69.06453,24.6654,5047,3351,Badin
+node/11896662231,Basic Health Unit Ali Murad Chandio,hospital,False,68.98551,24.57619,5154,3257,Badin
+node/11896662825,GD SACHE DINO WARAH,hospital,False,68.69368,25.78837,3699,2906,Sanghar
+node/11896663102,Expremential Dispensary Qaziabad,hospital,False,69.04239,24.55817,5175,3325,Badin
+node/11896664231,Ali Mohd Khaskheli,hospital,True,69.00577,24.61965,5101,3281,Badin
+node/11896666494,GD Mula Makhan,hospital,False,68.57882,25.78465,3703,2769,Sanghar
+node/11896667459,MohdAli Guramani,hospital,True,67.91219,27.6391,1478,1969,Qambar Shahdadkot
+node/11896679873,Basic Health Unit Dadah,hospital,False,69.11384,24.94921,4706,3411,Badin
+node/11896681130,BHU Khalifo Qasim,hospital,False,69.10962,24.74927,4946,3406,Badin
+node/11896681131,Basic Health Unit Turk Farm,hospital,False,69.06583,24.7445,4952,3353,Badin
+node/11896681132,DCD Abdullah Junejo,hospital,False,69.05644,24.69999,5005,3342,Badin
+node/11896681133,BHU Saeed Khan Bhugri,hospital,False,69.0645,24.66542,5046,3351,Badin
+node/11896681134,GD Sultan Seenharo,hospital,False,69.11425,24.87814,4791,3411,Badin
+node/11896681135,GD Bakho Chandio,hospital,False,69.14014,24.88228,4786,3442,Badin
+node/11896681136,Government Dispensary Adhori Tail,hospital,False,69.06996,24.87578,4794,3358,Badin
+node/11896681137,Government Dispensary Sangi Pharo,hospital,False,69.185,24.93709,4720,3496,Mirpurkhas
+node/11896681138,Government Dispensary Mevo Khan Laghari,hospital,False,69.19595,24.95553,4698,3509,Mirpurkhas
+node/11896681139,BHU BARHOON,hospital,False,68.69916,26.08266,3346,2913,Sanghar
+node/11896681140,BHU Mohd Hassan Gujrati,hospital,False,69.49737,25.14276,4474,3871,Umerkot
+node/11896681145,BHU Haji Fateh Mohammad Rajar,hospital,False,69.56684,25.4268,4133,3954,Umerkot
+node/11896681146,BHU	Haji Moula Bux Rajar,hospital,False,69.65599,25.48092,4068,4061,Sanghar
+node/11896681147,BHU Kharoro Syed,hospital,False,69.74112,25.40597,4158,4163,Umerkot
+node/11896681148,BHU Kunri Memon,hospital,False,69.58156,25.15424,4460,3972,Umerkot
+node/11896681149,BHU	Mahendre-Jo-Par,hospital,False,70.1841,25.56876,3962,4695,Umerkot
+node/11896681150,BHU Mir Din Muhammad,hospital,False,69.52978,25.3706,4200,3910,Umerkot
+node/11896681151,BHU	Nabisar Thar,hospital,False,69.64297,25.07295,4557,4046,Umerkot
+node/11896681152,BHU	Okraro Chania,hospital,False,70.21116,25.30994,4273,4727,Umerkot
+node/11896681153,BHU	Padhriyo Farm,hospital,False,69.46061,25.20933,4394,3827,Umerkot
+node/11896681154,BHU Saleh Bambhro,hospital,False,69.3983,25.39832,4167,3752,Umerkot
+node/11896681155,BHU Samaro Road,hospital,False,69.45015,25.3055,4278,3814,Umerkot
+node/11896681156,BHU Shadi Palli,hospital,False,69.23675,25.60241,3922,3558,Sanghar
+node/11896681157,BHU Nawaz Ali,hospital,False,69.39238,25.41982,4141,3745,Umerkot
+node/11896681158,BHU	Talhi,hospital,False,69.48088,24.97472,4675,3851,Umerkot
+node/11896682610,GD Sadique Machi,hospital,False,68.00587,27.58592,1542,2081,Qambar Shahdadkot
+node/11896685574,BHU Haji Muhammad Boohar,hospital,False,68.99072,24.55931,5174,3263,Badin
+node/11896686192,Plus Arzi Bhutto,hospital,True,68.15188,27.83178,1247,2256,Qambar Shahdadkot
+node/11896686193,DCD Hayat Solangi,hospital,False,68.99783,24.63417,5084,3271,Badin
+node/11896686415,Sijawal Dhoodho,hospital,True,69.29224,27.95567,1098,3625,Ghotki
+node/11896689341,ED Haji Gul Mohammad Jamali,hospital,False,68.96372,24.55674,5177,3230,Badin
+node/11896705720,ED Allah Dad Burgari,hospital,False,68.90015,25.08299,4545,3154,Badin
+node/11896717033,Plus Bhambho Khan Chandio,hospital,True,68.07731,27.69146,1415,2167,Qambar Shahdadkot
+node/11898061531,DCD	Mevo Khan Leghari,hospital,True,69.19585,24.95547,4698,3509,Mirpurkhas
+node/11898061532,GD MohdKhan Jarwar,hospital,False,69.11383,25.04409,4592,3411,Mirpurkhas
+node/11898061533,GD Shewani Mohallah,hospital,False,69.72765,25.35996,4213,4147,Umerkot
+node/11898061534,MCH Shewani Mohallah,hospital,True,69.72734,25.35824,4215,4147,Umerkot
+node/11898061535,BHU Darelo,hospital,False,69.44277,25.07676,4553,3805,Umerkot
+node/11898061536,BHU Rana Jageer,hospital,False,69.71548,25.45114,4104,4133,Umerkot
+node/11898061537,GD Muzaffer Hussian Shah,hospital,False,69.68506,25.27788,4312,4096,Umerkot
+node/11898061538,GD Kerlo,hospital,False,69.50144,24.61683,5105,3876,Tharparkar
+node/11898061540,GD Amin Muhammad Rajar,hospital,False,69.47663,25.49991,4045,3846,Umerkot
+node/11919183737,BHU	GIDARAPAN,hospital,False,68.53415,25.85256,3622,2715,Sanghar
+node/11919183738,BHU Plus Ghazi Khan Khuhawar,hospital,False,68.08798,27.61016,1513,2180,Qambar Shahdadkot
+node/12064997023,Family Care Clinic & Ultrasound Center,clinic,False,67.11398,24.89867,4767,1011,Karachi
+node/12123720021,Tabba Heart Emergency Ward,hospital,True,67.0646,24.91928,4742,952,Karachi
+node/12123878579,Mukhzan Homoeo Clinic Dr. Afshan,clinic,False,67.07077,24.91694,4745,959,Karachi
+node/12125521132,Naheed Medical Center,clinic,False,67.06759,24.95073,4704,955,Karachi
+node/12125814809,Naqshbandi Keem Remedies,clinic,False,67.06875,24.95393,4700,957,Karachi
+node/12125822046,Al Majeed Heart Clinic,clinic,False,67.06859,24.95377,4700,956,Karachi
+node/12125929649,Life Health Care,clinic,False,67.06843,24.92276,4738,956,Karachi
+node/12125954710,Al-Moin Homeo Clinic,clinic,False,67.06893,24.92262,4738,957,Karachi
+node/12126095808,Aasma consultant welfare clinic,clinic,False,67.13896,24.87814,4791,1041,Karachi
+node/12126218766,Karachi Central Hospital,hospital,True,67.07582,24.93737,4720,965,Karachi
+node/12126312630,Aziz Hospital,clinic,False,67.12553,24.82066,4860,1025,Karachi
+node/12127686093,MATIN CLINIC,clinic,False,67.05997,24.87236,4798,946,Karachi
+node/12127749871,Tryl Max,hospital,True,67.06581,24.91645,4745,953,Karachi
+node/12127881734,Sarwat Homoeo Clinic,clinic,False,67.06527,24.91591,4746,952,Karachi
+node/12128165411,Specialist Clinic,clinic,False,67.15141,24.88205,4787,1056,Karachi
+node/12128213394,Meds Health,clinic,False,67.07333,24.95816,4695,962,Karachi
+node/12129104132,Al-Khidmat Medical Center,clinic,False,67.05699,24.95402,4700,942,Karachi
+node/12129112657,Mumtaz Hospital,hospital,True,67.05293,24.94956,4706,938,Karachi
+node/12129127255,Nizami Dawakhana Karachi,clinic,False,67.04846,24.94511,4711,932,Karachi
+node/12129138211,,clinic,False,67.04744,24.94376,4712,931,Karachi
+node/12129314575,Dr Muhammad Younas Clinic,clinic,False,67.06362,24.91464,4747,950,Karachi
+node/12129454408,Aman clinic,clinic,False,67.06365,24.9146,4747,950,Karachi
+node/12131003669,Family Health Clinic (Dr. Rubina Faisal),clinic,False,67.06301,24.91409,4748,950,Karachi
+node/12131046322,Arham Clinic,clinic,False,67.15256,24.88319,4785,1057,Karachi
+node/12131061955,Eye Clinic,clinic,False,67.0587,24.91562,4746,944,Karachi
+node/12131102879,Nofil Trader,clinic,False,67.062,24.91341,4749,948,Karachi
+node/12131140617,Generations Health Services,clinic,False,67.06725,24.94953,4706,955,Karachi
+node/12131490647,HEALTH CARE HOMEOPATHIC CLINIC,clinic,False,67.06514,24.91461,4747,952,Karachi
+node/12131493117,Saqlain Dawakhana,clinic,False,67.06498,24.91479,4747,952,Karachi
+node/12131496573,Mustafa Family Clinic,clinic,False,67.15465,24.88467,4783,1060,Karachi
+node/12131501414,Anamta homeopathic clicinc,clinic,False,67.15446,24.88468,4783,1059,Karachi
+node/12131514823,Bismilla Homeo Clinic,clinic,False,67.15506,24.8847,4783,1060,Karachi
+node/12131549207,Shan Homeo Clinic,clinic,False,67.06695,24.95025,4705,954,Karachi
+node/12131936368,Bilal Clinic,clinic,False,67.06481,24.9499,4705,952,Karachi
+node/12132096118,Tabba Heart Institute,hospital,True,67.06339,24.91868,4743,950,Karachi
+node/12132110626,Sehatmand Zindagi center Gulshan Main,hospital,True,67.08154,24.91498,4747,972,Karachi
+node/12132455862,AL-Falah Urgent Care Clinic,hospital,True,67.15763,24.88312,4785,1063,Karachi
+node/12132463331,Dua homeopathic clinic & store,clinic,False,67.08009,24.91272,4750,970,Karachi
+node/12133446533,Muhammad's Dental Clinic,clinic,False,67.07266,24.92185,4739,961,Karachi
+node/12133470431,Samdani Hospital,hospital,True,67.08821,24.92152,4739,980,Karachi
+node/12133520629,Shaheed Manoor Alam Arain,hospital,True,67.16015,24.88096,4788,1066,Karachi
+node/12133575781,Hijama Care Farzana Dawakhana,hospital,True,67.07518,24.92199,4739,964,Karachi
+node/12133647534,Meritime General Hospital And Meternity Home,hospital,True,67.06359,24.9524,4702,950,Karachi
+node/12133719109,Dr. Faraz Asim Medical Center,clinic,False,67.0768,24.92515,4735,966,Karachi
+node/12133780029,Mustafa medical complex formerly Abbasi Medical Centre. Karachi pakistan.,clinic,False,67.07843,24.92643,4733,968,Karachi
+node/12133808512,اقراء میڈیکل,clinic,False,67.07845,24.92645,4733,968,Karachi
+node/12133910396,District Health Office Central Karachi,hospital,True,67.07921,24.9259,4734,969,Karachi
+node/12133918368,Hajira memorial hospital,hospital,True,67.08929,24.92332,4737,981,Karachi
+node/12134015903,Fatima Clinic,clinic,False,67.08059,24.91777,4744,971,Karachi
+node/12134193190,Mehmood Memorial Hospital,hospital,True,67.08244,24.92953,4730,973,Karachi
+node/12134281347,Ali's Medical Center,hospital,True,67.06709,24.95652,4697,955,Karachi
+node/12134282153,Azaan Herbal Treatment Centre,hospital,True,67.05468,24.84521,4831,940,Karachi
+node/12134286235,Al-Shifa Clinic,clinic,False,67.14509,24.88204,4787,1048,Karachi
+node/12134309802,Al Wasay Medical Center,hospital,True,67.09284,24.92499,4735,985,Karachi
+node/12134338524,Care And cure Clinic,clinic,False,67.06701,24.95599,4698,954,Karachi
+node/12137243232,Homoe Health Clinic,clinic,False,67.08346,24.92968,4729,974,Karachi
+node/12137285889,Al Rehman Clinic,clinic,False,67.06487,24.95354,4701,952,Karachi
+node/12137312894,Dr Aimen Dental Clinic in Karachi - Best Dental Doctor,clinic,False,67.07191,24.8748,4795,960,Karachi
+node/12137334414,THO OFFICE SHAH FAYSAL TOWN,hospital,True,67.14479,24.8814,4787,1048,Karachi
+node/12137338889,Sindh Government Hospital Shah Faisal Town,hospital,True,67.1448,24.88119,4788,1048,Karachi
+node/12137346924,SGD THO OFFICE ahah Faysal town,hospital,True,67.14472,24.88133,4787,1048,Karachi
+node/12137419956,Taseer Clinic,clinic,False,67.08107,24.92801,4731,971,Karachi
+node/12137467147,Alvi Homeopathic Clinic,clinic,False,67.14361,24.88146,4787,1046,Karachi
+node/12137511367,WAQAT JAHAN MEDICAL WELFARE TRUST,hospital,True,67.14185,24.88187,4787,1044,Karachi
+node/12137522051,Roshan Homeo Clinic,clinic,False,67.07581,24.92224,4738,965,Karachi
+node/12137573946,Rida Medical Centre,hospital,True,67.07218,24.90966,4753,961,Karachi
+node/12137886525,ABDUL REHMAN ZUBAIDI HOUSE,clinic,False,67.14259,24.88049,4788,1045,Karachi
+node/12138418506,Health homoeopathic clinic,clinic,False,67.07512,24.91076,4752,964,Karachi
+node/12138427624,Mona's Physiotherapy Home Visit ( females only ),clinic,False,67.07391,24.91037,4753,963,Karachi
+node/12138492782,Shakaib Dental & Orthodontic Clinic,hospital,False,67.07064,24.90989,4753,959,Karachi
+node/12139134131,Memon Diabatic and Digonastic Center Gulshan-E-Iqbal,hospital,True,67.07208,24.91002,4753,960,Karachi
+node/12139278463,A-1 Shamim Compund,hospital,True,67.0772,24.91758,4744,967,Karachi
+node/12139345686,NK consultant clinic,clinic,False,67.07595,24.91893,4742,965,Karachi
+node/12139442731,Hijama/Cupping,clinic,False,67.07632,24.91966,4741,966,Karachi
+node/12139499939,Karachi Emergency & Medical Centre,hospital,True,67.06955,24.90596,4758,957,Karachi
+node/12139620326,Alhameed Welvear Medical Store,hospital,False,67.16645,24.84313,4833,1074,Karachi
+node/12139676881,Central Surgery Medical Centre,clinic,False,67.01725,24.87321,4797,895,Karachi
+node/12139816840,One Health Laboratory-Gulshan e Shamim,clinic,False,67.07595,24.91727,4744,965,Karachi
+node/12139835793,The public health and medical care clinic,clinic,False,67.07626,24.91682,4745,966,Karachi
+node/12139854670,Medi Clinic,clinic,False,67.07603,24.91706,4745,965,Karachi
+node/12139963090,Lady Rafat Medical Centre - LRMC,hospital,True,67.18998,24.90159,4763,1102,Karachi
+node/12140157270,Finger steel ring cutting master,hospital,True,67.16514,24.84086,4836,1072,Karachi
+node/12140205403,AS CABLE NETWORK,hospital,True,67.06573,24.91189,4751,953,Karachi
+node/12140375811,Al farooqi dawakhana and pansar store international,clinic,False,67.01777,24.87228,4798,895,Karachi
+node/12140423128,Fazale Illahi Hospital,hospital,True,67.1074,24.82312,4857,1003,Karachi
+node/12140566283,Matab Naeemi & Hijama Centre,clinic,False,67.06441,24.95972,4693,951,Karachi
+node/12141465051,Bawany Clinic,clinic,False,67.01777,24.87429,4796,895,Karachi
+node/12141510721,Uzma Medical Centre (Previously known as Uzma Maternity Home UMH),hospital,True,67.07504,24.90397,4760,964,Karachi
+node/12141569468,Zahra Dental Clinic,hospital,False,67.07514,24.90365,4761,964,Karachi
+node/12141579574,Al Noor Medical & General Store,hospital,True,67.07489,24.9034,4761,964,Karachi
+node/12141717924,M.H Lakhani Clinic,clinic,False,67.01594,24.87431,4796,893,Karachi
+node/12141723961,Central Hospital Usmanabad سینٹرل ہسپتال,hospital,True,67.01536,24.87443,4796,892,Karachi
+node/12141785553,Ansar,clinic,False,67.01487,24.87396,4796,892,Karachi
+node/12141788729,Baloch medical centre,hospital,True,67.01356,24.87313,4797,890,Karachi
+node/12141793469,The Okhai Memon Poly Clinic,clinic,False,67.0574,24.91564,4746,943,Karachi
+node/12141823780,AISHA ABEDIN CLINIC & MATERNITY HOME,clinic,False,67.17526,24.83571,4842,1084,Karachi
+node/12141836078,Meternity Homes Hospital,hospital,True,67.17467,24.8392,4838,1084,Karachi
+node/12141864913,Okhai Memon Hospital,hospital,True,67.05741,24.91594,4746,943,Karachi
+node/12141919384,Govt Dispensary,hospital,False,67.17483,24.83525,4843,1084,Karachi
+node/12142079055,Mubarak Optical,clinic,False,67.12247,24.82589,4854,1021,Karachi
+node/12142129726,JIQ hospital,hospital,True,67.169,24.83109,4848,1077,Karachi
+node/12142346001,OTC HOSPITAL,hospital,True,67.05577,24.91763,4744,941,Karachi
+node/12142719854,WAPDA KPI DISPENSARY KARACHI,hospital,False,67.07747,24.9072,4756,967,Karachi
+node/12143477393,Zubair Hospital,hospital,True,67.01588,24.87531,4795,893,Karachi
+node/12143536907,Zubair Medical Center,clinic,False,67.01387,24.87403,4796,891,Karachi
+node/12143606320,Shahbaz Family Care Clinic,clinic,False,67.01567,24.87626,4793,893,Karachi
+node/12143716063,CARE MAMA CONSULTANT CLINIC,clinic,False,67.01708,24.87711,4792,894,Karachi
+node/12143745369,Noor Medical Centre & Pharmacy,hospital,False,67.01853,24.87661,4793,896,Karachi
+node/12143802314,Ayesha Clinic,clinic,False,67.01887,24.87679,4793,897,Karachi
+node/12143878375,Central Homeo Clinic,clinic,False,67.04362,24.94877,4706,926,Karachi
+node/12143879527,Owaisi Homeo Clinic,clinic,False,67.04642,24.94966,4705,930,Karachi
+node/12144064563,Zainab Khatoon Clinic and Pharmacy,clinic,False,67.06653,24.851,4824,954,Karachi
+node/12144084027,سعد دواخانہ,clinic,False,67.06692,24.85114,4824,954,Karachi
+node/12144239976,Shahid Medical Center Korangi 1 Karachi,hospital,True,67.13423,24.8227,4858,1035,Karachi
+node/12144259375,Marium Zahoor Eye Care Clinic,hospital,True,67.13436,24.82259,4858,1035,Karachi
+node/12144285424,Shahid Medical Center Korangi 1 Dr M.A.Gohar Ortho,hospital,True,67.13429,24.82277,4858,1035,Karachi
+node/12144315074,Child Care Hospital,hospital,True,67.13219,24.82203,4859,1033,Karachi
+node/12144317661,SoulMind Hospital,hospital,True,67.0638,24.94544,4710,951,Karachi
+node/12144317662,Areeba Medical Center,hospital,True,67.06391,24.94555,4710,951,Karachi
+node/12144327744,Hasan Homeo Clinic (Dr Shoaib),clinic,False,67.05769,24.94567,4710,943,Karachi
+node/12144366861,Asif Dental Clinic,clinic,False,67.0706,24.85235,4822,959,Karachi
+node/12144371952,Aziz Hospital,hospital,True,67.12971,24.82143,4859,1030,Karachi
+node/12144409842,Kamran Clinic,clinic,False,67.013,24.87396,4796,890,Karachi
+node/12144444538,Ajmeri Herbal Cancer Dawakhana,clinic,False,67.07185,24.85331,4821,960,Karachi
+node/12144779857,Hospital,hospital,True,67.07453,24.85409,4820,963,Karachi
+node/12145490954,Specialist Homeopathic Clinic,clinic,False,67.01196,24.87269,4798,888,Karachi
+node/12145699729,Faiz Sain Ghani (Homeopathic Clinic),clinic,False,67.00958,24.87374,4797,885,Karachi
+node/12145775395,"EPI Vaccination Centre, UC 34, Karimabad",hospital,True,67.0603,24.91967,4741,946,Karachi
+node/12145865533,Naheed Medical Centre,hospital,True,67.06914,24.9038,4760,957,Karachi
+node/12145942387,KUTYANA EYE HOSPITAL,hospital,True,67.05814,24.91982,4741,944,Karachi
+node/12146009431,,clinic,False,67.05891,24.92137,4739,945,Karachi
+node/12146151546,Dastagir Welfare Medical Centre,clinic,False,67.13538,24.82676,4853,1036,Karachi
+node/12146244093,Khokhar hospital,hospital,True,67.12759,24.82963,4849,1027,Karachi
+node/12146266819,Shams Clinic,clinic,False,67.03693,24.81017,4873,918,Karachi
+node/12146291798,Al Janat Welfare Association Karachi,clinic,False,67.12771,24.83176,4847,1027,Karachi
+node/12146384828,Dr. Sheeba Medical Centre And Materniry Home,hospital,True,67.0708,24.90207,4763,959,Karachi
+node/12146445184,Mothercare Hospital Karachi,hospital,True,67.06883,24.90325,4761,957,Karachi
+node/12146512466,Dr.Ayub Khan Clinic,clinic,False,67.06775,24.90104,4764,955,Karachi
+node/12146547766,ZEMAL CLINIC,clinic,False,67.01919,24.87839,4791,897,Karachi
+node/12146588728,Allana house,hospital,True,67.04518,24.79525,4891,928,
+node/12146594189,CANYON DENTAL & HAIR TRASPLANT STUDIOS,hospital,False,67.04809,24.79386,4892,932,
+node/12146665595,Qazi Sajid,clinic,False,67.05216,24.79152,4895,937,
+node/12147542655,Khayyam Hospital,clinic,False,67.05241,24.89944,4766,937,Karachi
+node/12147633319,DR HAIDER MEDICAL CLINIC,clinic,False,67.06136,24.91818,4743,948,Karachi
+node/12147650201,Faiz general and skin care walfare clinic,clinic,False,67.02671,24.87331,4797,906,Karachi
+node/12149673968,Noorani Clinic,clinic,False,67.06383,24.92535,4735,951,Karachi
+node/12150953560,Fazal Clinic Dr. Syed Haroon Rashid,clinic,False,67.05331,24.94726,4708,938,Karachi
+node/12150957073,DR NOEM FAROOqi CLINIC,clinic,False,67.05326,24.94753,4708,938,Karachi
+node/12151033912,Smart drug and poison information center,hospital,True,67.06008,24.94258,4714,946,Karachi
+node/12151265186,Al Noor Tibbe Nabwi Welfare Foundation,hospital,True,67.04371,24.89784,4768,926,Karachi
+node/12151300958,Hajra medicao and skin care center,clinic,False,67.13702,24.8356,4842,1038,Karachi
+node/12151413639,Niazi Dental Clinic,clinic,False,67.04371,24.89916,4766,926,Karachi
+node/12151453414,Dr. Caption,hospital,True,67.0431,24.89955,4766,926,Karachi
+node/12151494648,Family Medical Center And Diagnostics Center,clinic,False,67.04237,24.89814,4767,925,Karachi
+node/12151570321,Faisal Clinic,clinic,False,67.06717,24.92624,4734,955,Karachi
+node/12151593415,Bhittai Medical Center,hospital,True,67.13111,24.81914,4862,1031,Karachi
+node/12151613578,Madina Medical Store,hospital,False,67.08554,24.85192,4823,977,Karachi
+node/12151919804,Hashmanis Dental Care & Aesthetics (popularly known as Hashmani Eye Hospital),hospital,False,67.03915,24.87041,4801,921,Karachi
+node/12151984441,Al Yasir Clinic,clinic,False,67.0846,24.85257,4822,976,Karachi
+node/12151990678,New morning durg rehab center,hospital,True,67.01465,24.87113,4800,892,Karachi
+node/12153337741,Hakim Qari Syed Faizulhaque,clinic,False,67.04354,24.89993,4765,926,Karachi
+node/12153391829,AKAR Hospital (Jamiyat Hospital),hospital,True,67.04187,24.89864,4767,924,Karachi
+node/12153493655,BAQAI CLINIC (Dr. Khalid Iqbal Baqai),clinic,False,67.01589,24.86975,4801,893,Karachi
+node/12153498094,Eduljee Dinshaw Dispensary,hospital,False,67.01583,24.86982,4801,893,Karachi
+node/12153622005,Nayab Shaftil,clinic,False,67.07015,24.92443,4736,958,Karachi
+node/12153633329,"Sehatmand Zindagi Center, Garden",hospital,True,67.01941,24.87427,4796,897,Karachi
+node/12153730317,Sindh Social Dispencery Shah Faisal,hospital,True,67.15243,24.88454,4784,1057,Karachi
+node/12153781323,Shahana/Rais Memorial Clinic,hospital,True,67.08234,24.82279,4858,973,Karachi
+node/12153794269,Adeeba Maternity & Medical Center,hospital,True,67.08146,24.82214,4858,972,Karachi
+node/12153898499,Konsultus,clinic,False,67.05558,24.94428,4712,941,Karachi
+node/12153994356,Al-Hamd Orthopedic Clinic,clinic,False,67.01486,24.86764,4804,892,Karachi
+node/12154002032,Arif Shah Hospital,hospital,True,67.07175,24.92445,4736,960,Karachi
+node/12154015739,Rajkot Memon Hospital,hospital,True,67.01536,24.86768,4804,892,Karachi
+node/12154021840,Rajkot Memon Hospital,hospital,True,67.01536,24.86768,4804,892,Karachi
+node/12154155137,Amir Clinic,clinic,False,67.04339,24.90089,4764,926,Karachi
+node/12154605224,Alsafa hajama center,clinic,False,67.05483,24.93833,4719,940,Karachi
+node/12154981129,Emergency NIBD,hospital,True,67.07491,24.92702,4733,964,Karachi
+node/12155023028,حمزہ جراح کلینک,hospital,True,67.08169,24.82383,4856,972,Karachi
+node/12155148704,Sobhraj Maternity Hospital,hospital,True,67.01631,24.85802,4815,894,Karachi
+node/12155149272,Sobhraj Hospital KKF Service,hospital,True,67.01629,24.85781,4816,894,Karachi
+node/12155278462,فرزانہ کلینک,clinic,False,67.08248,24.82447,4856,973,Karachi
+node/12155371757,Aslam Eye Hospital,hospital,True,67.04719,24.9055,4758,931,Karachi
+node/12155450384,AHSAS clinic,clinic,False,67.03478,24.91613,4746,916,Karachi
+node/12155482147,HAMDARD Matab,hospital,True,67.0479,24.90647,4757,931,Karachi
+node/12155580403,#Hash Clinic's,clinic,False,67.05518,24.8437,4833,940,Karachi
+node/12155941561,Tabba Kidney Diagnostic & Consultation Centre,hospital,True,67.05538,24.8445,4832,940,Karachi
+node/12155978396,Abdus Samad Memorial Hospital,hospital,True,67.04855,24.90901,4754,932,Karachi
+node/12156971058,JDC Nazimabad Free Dialysis Center,clinic,False,67.0486,24.94318,4713,932,Karachi
+node/12157131632,Doctor mazhar dental surgery clinic,clinic,False,67.0756,24.92862,4731,965,Karachi
+node/12157236623,The Aesthetic Skin Studio,clinic,False,67.0749,24.92489,4735,964,Karachi
+node/12157246959,Meena homeopatic clinic,clinic,False,67.07427,24.92372,4737,963,Karachi
+node/12157301338,Noman Homoeo Clinic,clinic,False,67.08021,24.92874,4731,970,Karachi
+node/12157407614,Fazal Clinic,clinic,False,67.07805,24.93071,4728,968,Karachi
+node/12157499155,Fozia Aman Hospital,hospital,True,67.04182,24.90799,4755,924,Karachi
+node/12157499190,Ansari Clinic,clinic,False,67.04175,24.90671,4757,924,Karachi
+node/12157537793,EPI VACCINATION OUTREACH,clinic,False,67.0415,24.90711,4756,924,Karachi
+node/12157557607,Zubaida hospital Dr Ambreen,hospital,True,67.04114,24.90678,4757,923,Karachi
+node/12157586122,Ahsan clinic,clinic,False,67.05121,24.93906,4718,935,Karachi
+node/12157595760,Ziya Cilenic,hospital,True,67.04013,24.90747,4756,922,Karachi
+node/12157783331,Shumaila Medical Center,hospital,True,67.07666,24.83985,4837,966,Karachi
+node/12157805933,Noor Medical Center,clinic,False,67.07664,24.83954,4838,966,Karachi
+node/12158202830,R691/15f.b area osaka electronics center,clinic,False,67.07905,24.93172,4727,969,Karachi
+node/12158304609,Dr abdali clinic,clinic,False,67.0444,24.90691,4757,927,Karachi
+node/12158310051,Sajjad khatna (child),clinic,False,67.04373,24.90714,4756,926,Karachi
+node/12158340810,Shah Medical Center,hospital,True,67.04416,24.90722,4756,927,Karachi
+node/12159374258,Al-Noor Eye clinic,clinic,False,67.07868,24.93136,4727,968,Karachi
+node/12159862897,Sana Clinic,clinic,False,67.07361,24.83818,4839,962,Karachi
+node/12159973927,Zubaida Diagnostics Dr Tahir,hospital,True,67.07407,24.92766,4732,963,Karachi
+node/12160084910,Hammad Foundation Medical Complex,hospital,True,67.03381,24.91079,4752,915,Karachi
+node/12160464833,Arsal Health Care,clinic,False,67.03293,24.91638,4745,914,Karachi
+node/12160482755,Specialist Care Clinic,clinic,False,67.03316,24.91654,4745,914,Karachi
+node/12160493026,Healthy Pakistan Medical Centre,hospital,True,67.03313,24.91647,4745,914,Karachi
+node/12160511405,Qayyum Qureshi Homeopathic Clinc,clinic,False,67.0723,24.92675,4733,961,Karachi
+node/12160515081,Maghrabi,clinic,False,67.07222,24.92678,4733,961,Karachi
+node/12161375904,Mohamadi clinic,clinic,False,67.07295,24.9263,4733,962,Karachi
+node/12161397019,Al Zehra Medical Centre,clinic,False,67.07024,24.92892,4730,958,Karachi
+node/12161619045,Brooke Hospital For Animals - Pakistan,hospital,False,67.01855,24.86068,4812,896,Karachi
+node/12161623139,"Dr,. Ghazala maternity Hospital",hospital,True,67.0342,24.90898,4754,915,Karachi
+node/12161630744,Richmond Crawford Veterinary Hospital,hospital,False,67.01856,24.86083,4812,896,Karachi
+node/12161641246,lakhani clinic,clinic,False,67.06805,24.92717,4732,956,Karachi
+node/12161644240,Aligarh homeo clinic,clinic,False,67.02031,24.86178,4811,898,Karachi
+node/12161697839,potty postin,clinic,False,67.03668,24.90853,4755,918,Karachi
+node/12161711255,FAMILY CARE CLINIC,clinic,False,67.03789,24.90891,4754,919,Karachi
+node/12161773488,Charity,clinic,False,67.03793,24.90712,4756,920,Karachi
+node/12161779047,B.H.Y Hospital (Dr. Ahmed S.Y Dermatologist),hospital,True,67.04078,24.83211,4846,923,Karachi
+node/12161785545,Baqai Medical University · Rheumatology Unit,hospital,True,67.03486,24.90774,4756,916,Karachi
+node/12161786967,Baqai Foot Care Clinic,hospital,True,67.03574,24.90778,4756,917,Karachi
+node/12161793660,Baqai Institute of Cardiovascular Disease,hospital,True,67.03615,24.90784,4756,917,Karachi
+node/12161817397,Begum Haji Yousuf Hospital,hospital,True,67.04092,24.83215,4846,923,Karachi
+node/12161961724,Faizan Clinic,clinic,False,67.07209,24.93101,4728,961,Karachi
+node/12161970742,Hammad Homoeo Clinic,clinic,False,67.0719,24.93087,4728,960,Karachi
+node/12162006796,Agha Khan Family Health Center And Dispensary,hospital,False,67.07089,24.93127,4727,959,Karachi
+node/12162718557,Sindh government mother and child,hospital,True,67.03198,24.90637,4757,912,Karachi
+node/12162733610,DHO Office District Central,clinic,False,67.03204,24.90645,4757,912,Karachi
+node/12162733831,Dow University Hospital - Nazimabad,hospital,True,67.03178,24.90668,4757,912,Karachi
+node/12162733833,,hospital,True,67.03166,24.90581,4758,912,Karachi
+node/12162739716,Govt Maternity Hospital,hospital,True,67.03184,24.90651,4757,912,Karachi
+node/12162742927,MCH Centre - Polio vaccination center,hospital,True,67.03181,24.90623,4758,912,Karachi
+node/12162751022,Alkhidmat Virology & Genetic Lab,hospital,True,67.03187,24.90481,4759,912,Karachi
+node/12162762044,Al-Khidmat Hospital,hospital,True,67.03192,24.90557,4758,912,Karachi
+node/12162803080,Specialist,clinic,False,67.03498,24.90221,4762,916,Karachi
+node/12162921132,Usman medical,hospital,True,67.03557,24.8974,4768,917,Karachi
+node/12164748172,SIUT Hajiani Chatul Bai Dialysis Centre,hospital,True,67.02506,24.87961,4789,904,Karachi
+node/12164752016,Mariam General Hospital,hospital,True,67.05301,24.93447,4724,938,Karachi
+node/12164761007,SIUT dialysis center garden,hospital,True,67.02487,24.8799,4789,904,Karachi
+node/12164816613,Doli Khata Dispensary,hospital,False,67.02518,24.87156,4799,904,Karachi
+node/12164843468,Dr.Zeba Anwar,clinic,False,67.02734,24.87218,4798,907,Karachi
+node/12164850803,Holy Family Hospital,hospital,True,67.02798,24.87213,4798,908,Karachi
+node/12164877679,FAiTh Fight Against Thalassemia,clinic,False,67.02823,24.86878,4802,908,Karachi
+node/12165263056,Dr. Kishor motiani,clinic,False,67.07802,24.93461,4723,968,Karachi
+node/12165279160,Homoeo-Cure Clinic,clinic,False,67.04722,24.93441,4724,931,Karachi
+node/12165309135,Patii Wale (Jaweed Bhai),clinic,False,67.07602,24.93564,4722,965,Karachi
+node/12165543685,HEALTH CARE CLINIC,clinic,False,67.07245,24.8307,4848,961,Karachi
+node/12165562836,Dua Foundation,hospital,True,67.06355,24.92878,4730,950,Karachi
+node/12165596172,Ibn-e-Sina Dawakhana happy chowrangi,clinic,False,67.06417,24.92786,4732,951,Karachi
+node/12165599034,National Thalassemia Institute,hospital,True,67.06361,24.92813,4731,950,Karachi
+node/12165973706,Bukhari Arcade,clinic,False,67.12729,24.82762,4852,1027,Karachi
+node/12167840468,Clininc hospital,clinic,False,67.0278,24.88217,4786,907,Karachi
+node/12167867112,"LNH Medical Services, Naseerabad, F.B. Area",hospital,True,67.0698,24.93231,4726,958,Karachi
+node/12167936613,Health Cure,clinic,False,67.07037,24.93309,4725,958,Karachi
+node/12168066092,Dr Ghafoor Medical Centre,hospital,True,67.07346,24.93525,4723,962,Karachi
+node/12168099676,ABBASI HOMOEO CLINIC,clinic,False,67.12616,24.83193,4847,1025,Karachi
+node/12168142980,Zam Zam General And Medicos,clinic,False,67.04501,24.9351,4723,928,Karachi
+node/12168246140,Kharadar General Hospital,hospital,True,66.99537,24.85374,4821,868,Karachi
+node/12168605280,Kutiyana Memon Hospital,hospital,True,66.99339,24.85197,4823,866,Karachi
+node/12168613864,Naya Jeevan OPD Network,hospital,True,66.99366,24.85194,4823,866,Karachi
+node/12168885878,Diamond Era Nursing Care Home,hospital,True,67.02823,24.87842,4791,908,Karachi
+node/12168918094,Pro-faisal office,clinic,False,67.0303,24.87996,4789,910,Karachi
+node/12169421106,Esthetique cosmetic clinic,clinic,False,67.07188,24.93577,4722,960,Karachi
+node/12169667947,Tib Medical and Dental Centre- TMDC,hospital,False,67.0608,24.93193,4727,947,Karachi
+node/12169788136,Mubarak Optical,clinic,False,67.12116,24.82563,4854,1019,Karachi
+node/12169958409,NICVD Chest Pain Unit Under Gizri Flyover,hospital,True,67.04871,24.81889,4862,932,Karachi
+node/12170101811,Moina Clinic,clinic,False,67.069,24.93817,4719,957,Karachi
+node/12170161647,Peerabad dispensary,hospital,False,67.0303,24.89535,4771,910,Karachi
+node/12170234061,Zainab Clinic,clinic,False,66.99112,24.86056,4812,863,Karachi
+node/12171305620,Hira Medical Center,hospital,True,67.06977,24.94095,4716,958,Karachi
+node/12171334687,Imam Manzil,clinic,False,67.06902,24.94035,4717,957,Karachi
+node/12171403918,Al-Muhammadi Medical Centre & Maternity Home - AMC,hospital,True,67.06768,24.93963,4717,955,Karachi
+node/12171619502,EECP Treatment Center RMC,hospital,True,67.06643,24.93813,4719,954,Karachi
+node/12172026964,Muzammil Homeopathic Store And Clinic,clinic,False,67.02577,24.89726,4768,905,Karachi
+node/12172064254,Hawwa eye hospital,hospital,True,67.02353,24.89606,4770,902,Karachi
+node/12172089813,Tabrez Ortho Centre,clinic,False,67.03088,24.87686,4793,911,Karachi
+node/12172295134,Khair-un Nisa Eye Hospital,hospital,True,67.03237,24.87636,4793,913,Karachi
+node/12172563970,AL HAYAT MEDICAL CENTER,clinic,False,67.02053,24.89107,4776,899,Karachi
+node/12173016895,Saleem khokhar,clinic,False,67.05222,24.90852,4755,937,Karachi
+node/12173707286,Habib Bhai Patti Walay,hospital,True,67.02975,24.88454,4784,910,Karachi
+node/12174208460,SAYYADA MEDICAL CENTER,hospital,True,67.05788,24.9391,4718,943,Karachi
+node/12178113493,RO Clinic,clinic,False,67.03463,24.88386,4784,916,Karachi
+node/12178162357,"Aga Khan Hospital and Diagnostic Centre, Garden",hospital,True,67.03533,24.88307,4785,916,Karachi
+node/12178176531,Physiotherapy facilities available,hospital,True,67.03383,24.88172,4787,915,Karachi
+node/12179787517,AL HUDA HIJAMA North Nazimabad Branch (Main),hospital,True,67.05981,24.94034,4717,946,Karachi
+node/12179904644,Cardiac emergency center,clinic,False,67.05096,24.91201,4751,935,Karachi
+node/12179905875,Advance emergency center,hospital,True,67.05076,24.91153,4751,935,Karachi
+node/12179924113,Sindh Government Hospital Liaquatabad,hospital,True,67.05099,24.91169,4751,935,Karachi
+node/12180011818,"Aga Khan Health Care, Zohrabad",hospital,True,67.03967,24.93853,4719,922,Karachi
+node/12180015891,Hi-Life Hospital,hospital,True,67.06343,24.944,4712,950,Karachi
+node/12180029329,SAM Hospital,hospital,True,67.06353,24.94411,4712,950,Karachi
+node/12180419334,Areeba Clinic,hospital,True,67.06406,24.94353,4713,951,Karachi
+node/12180769466,Dr Rajput Clinic,clinic,False,67.04516,24.87357,4797,928,Karachi
+node/12182123662,FWC No 1,hospital,True,67.04415,24.91422,4748,927,Karachi
+node/12182400189,Ayaan Maternity Home,hospital,True,67.04713,24.91454,4748,931,Karachi
+node/12183430940,Health Care Homeopathic Clinic,clinic,False,67.06293,24.9411,4716,950,Karachi
+node/12183460631,Alkhidmat Medicare Gulberg,hospital,True,67.06584,24.94213,4714,953,Karachi
+node/12183468140,Kamran Clinic,clinic,False,67.06738,24.9435,4713,955,Karachi
+node/12183526837,خانقاہ چھنگے شاہ ثانی ۔ قیصر شفی اللہ,clinic,False,67.0394,24.91922,4742,921,Karachi
+node/12183541702,Nazimabad Physiotherapy And Rehabilitation Centre,clinic,False,67.03928,24.91838,4743,921,Karachi
+node/12183961771,Hirani ENT Clinic,clinic,False,67.04234,24.9376,4720,925,Karachi
+node/12183986348,Buffer Zone Medical Center,hospital,True,67.06641,24.9586,4695,954,Karachi
+node/12184031463,AlHuda welfare Clinic,clinic,False,67.08027,24.94278,4714,970,Karachi
+node/12184110847,Zam Zam Hospital,hospital,True,67.03379,24.91829,4743,915,Karachi
+node/12184118320,Dua Dialysis & Kidney Care Centre,clinic,False,67.03346,24.91935,4742,914,Karachi
+node/12184130182,Hemophilia Welfare Society Karachi,hospital,True,67.0328,24.91834,4743,913,Karachi
+node/12184150497,Centre Optical (Contact Lens and Hearing Care,clinic,False,67.03351,24.91807,4743,914,Karachi
+node/12184168067,Anmol hospital bahawalpur,hospital,True,67.13894,24.88153,4787,1041,Karachi
+node/12184202350,Fatmiyah Dialysis Center . Dr.Mehdi,hospital,True,67.03397,24.87805,4791,915,Karachi
+node/12184233855,A.O. HOSPITAL,hospital,True,67.03208,24.91791,4744,912,Karachi
+node/12184243745,Medicare Centre,hospital,True,67.03201,24.87975,4789,912,Karachi
+node/12185307927,Fatima Burn Centre,hospital,True,67.07133,24.96134,4691,960,Karachi
+node/12185925757,Al Hamza General Hospital pharmacy,hospital,False,67.04424,24.94485,4711,927,Karachi
+node/12185998689,shafiq clanic johar block 8,clinic,False,67.15486,24.92546,4734,1060,Karachi
+node/12186123081,Mustafa Child Clinic,clinic,False,67.15225,24.92242,4738,1057,Karachi
+node/12186227162,Eman clinics and Matrnity home,clinic,False,67.15032,24.91597,4746,1054,Karachi
+node/12187856124,Lateef Skin Clinic,clinic,False,67.08743,24.85158,4823,979,Karachi
+node/12188129311,Ashiq Memorial Hospital,hospital,True,67.08699,24.84773,4828,978,Karachi
+node/12188254919,Dr Shazia Medical Centre & Maternity Home,hospital,True,67.03739,24.94424,4712,919,Karachi
+node/12188254921,Kulsoom Medical Center,hospital,True,67.03694,24.94373,4713,918,Karachi
+node/12188301402,Essa General Hospital,hospital,True,67.03385,24.94021,4717,915,Karachi
+node/12188392007,Hospital Road,hospital,True,67.13516,24.91984,4741,1036,Karachi
+node/12188416412,Neuro Psychiatric Clinic,clinic,False,67.03764,24.94338,4713,919,Karachi
+node/12188437756,Al Shifa Homoeo Clinic,clinic,False,67.04009,24.94491,4711,922,Karachi
+node/12189792366,"EPI Center, Pirzada Abdus Saith Dispensary, Muslimabad society, Dhakana Road, Jamshed Quarters, Jamshed Town, District East.",hospital,False,67.04821,24.87621,4794,932,Karachi
+node/12189841452,Hasnain Medical center,hospital,True,67.02308,24.94837,4707,902,Karachi
+node/12190011794,BHU Baloch Goth.,clinic,False,67.0216,24.94942,4706,900,Karachi
+node/12190070497,Sindh Goverment Pirzada Abdul Sattar Hospital,hospital,True,67.04772,24.87633,4793,931,Karachi
+node/12190096473,BHU Govt. Dispensary,hospital,False,67.02169,24.9497,4705,900,Karachi
+node/12190100306,Shan-e-Shifa Clinic,hospital,True,67.02229,24.94905,4706,901,Karachi
+node/12190155959,Red Crescent Medical Center,hospital,True,67.04497,24.87866,4791,928,Karachi
+node/12190967951,GMT Centre,hospital,True,67.02389,24.86681,4805,903,Karachi
+node/12191285743,Dr Akhtar Khan Rajas Clinic,hospital,True,67.02391,24.86676,4805,903,Karachi
+node/12191551423,Hafeez Orthopedic Surgery & Spine Manipulation Clinic,clinic,False,67.02428,24.86723,4804,903,Karachi
+node/12191660156,Skin Clinic,clinic,False,67.02392,24.86676,4805,903,Karachi
+node/12191677244,Khalil Nadeem Packages Surgery Services,hospital,True,67.02329,24.86709,4804,902,Karachi
+node/12191774574,Dr.Lateef Mian s' Neuro clinic,clinic,False,67.02348,24.86683,4805,902,Karachi
+node/12191822011,Prof Dr Khalid Mehmood,clinic,False,67.02345,24.86689,4805,902,Karachi
+node/12191837858,Metro Health Care,hospital,True,67.02415,24.86707,4805,903,Karachi
+node/12191849443,Prof Dr. Khalida Soomro,clinic,False,67.02425,24.86735,4804,903,Karachi
+node/12192617770,Bashir Ahmed Medical and Dental Clinic,clinic,False,67.11998,24.91304,4749,1018,Karachi
+node/12194316274,The Consultants Clinic,clinic,False,67.02414,24.86739,4804,903,Karachi
+node/12194431478,Karachi X-ray Portable Services,clinic,False,67.02025,24.86798,4803,898,Karachi
+node/12194480284,Karachi Rehab Center,clinic,False,67.03624,24.91126,4751,917,Karachi
+node/12194647584,Indus Club,hospital,True,67.04565,24.92963,4729,929,Karachi
+node/12194867593,Psychologist Dr. Daniyal,hospital,True,67.10723,24.92592,4734,1003,Karachi
+node/12195300737,Hussain Lakhani Hospital - Official,hospital,True,67.04255,24.92174,4739,925,Karachi
+node/12196270623,PTCL Nazimabad Health Center,hospital,True,67.0326,24.92315,4737,913,Karachi
+node/12196274137,Jazeera medical center,hospital,True,67.03358,24.92543,4734,914,Karachi
+node/12196377538,jazeera medicare,clinic,False,67.03364,24.92573,4734,914,Karachi
+node/12196745579,Anabiya General hospital,hospital,True,67.02418,24.9279,4732,903,Karachi
+node/12197278509,KGN DISPENSARY,clinic,False,66.99986,24.95663,4697,874,Karachi
+node/12197439911,العمار دارالشفاء Al Ammar Darul Shifa,clinic,False,67.09674,24.94247,4714,990,Karachi
+node/12197620413,Karachi Police Hospital,hospital,True,67.01898,24.86692,4805,897,Karachi
+node/12197628260,Sindh Police Hospital Karachi,hospital,True,67.01834,24.86716,4804,896,Karachi
+node/12197712191,Noshahi dental clinic,clinic,False,67.01404,24.86671,4805,891,Karachi
+node/12197725163,Al Nasir clinic,clinic,False,67.01428,24.86718,4804,891,Karachi
+node/12197730006,Dr Birbal,clinic,False,67.01459,24.86768,4804,892,Karachi
+node/12200019677,Godhra Muslim Medical Centre (trust),hospital,True,67.01522,24.86885,4802,892,Karachi
+node/12200316530,Zulfiqar Diabetes and Thyroid Clinic,hospital,True,67.0178,24.86684,4805,895,Karachi
+node/12201079832,KIKD Karachi institute of kidney disease,hospital,True,67.05509,24.92799,4731,940,Karachi
+node/12201098189,Zainab Medical Centre,hospital,True,67.05706,24.9223,4738,942,Karachi
+node/12201261073,Pegham e shafa dawakhana,clinic,False,67.02655,24.92138,4739,906,Karachi
+node/12202004846,Karam Nagina Angothy,clinic,False,67.05327,24.9189,4742,938,Karachi
+node/12202056746,Memon medical center,hospital,True,66.99614,24.91953,4742,869,Karachi
+node/12202060923,Usmani Health Care,clinic,False,67.02289,24.92164,4739,901,Karachi
+node/12202071139,Homeopathic Clinic Dr Khursheed,clinic,False,67.02999,24.92793,4731,910,Karachi
+node/12202131277,Anwar Medical,hospital,True,66.98904,24.91891,4742,861,Karachi
+node/12202143032,Roohi Clinic,clinic,False,67.02138,24.92063,4740,900,Karachi
+node/12202144813,Alkhidmat Clinic,clinic,False,67.02141,24.92011,4741,900,Karachi
+node/12202168809,Zia Medical Zia colony SITE,hospital,True,66.98819,24.91858,4743,860,Karachi
+node/12203457774,The save citizen rehabilitation center,hospital,True,67.01668,24.86309,4809,894,Karachi
+node/12203672380,ZIA UR REHMAN MANZIL,clinic,False,67.05367,24.92005,4741,938,Karachi
+node/12204764968,Ghyas Clinic,clinic,False,67.02973,24.93337,4725,910,Karachi
+node/12204764971,Rajput Clinic,clinic,False,67.03002,24.93384,4724,910,Karachi
+node/12205234103,Shani Clinic,clinic,False,67.02405,24.91829,4743,903,Karachi
+node/12205324534,K.K Hospital,hospital,True,66.97657,24.9149,4747,846,Karachi
+node/12205333980,Khan Hospital,hospital,True,66.97474,24.91648,4745,844,Karachi
+node/12205376067,SINA Baldia Clinic,clinic,False,66.97412,24.91532,4747,843,Karachi
+node/12205398836,Ahmed Ibrahim Welfare Eye Hospital,hospital,True,66.97192,24.91323,4749,840,Karachi
+node/12205418818,Clinic,clinic,False,67.02226,24.91586,4746,901,Karachi
+node/12206027452,Best Neurosurgeon Dr Bashir Ahmad Khan,clinic,False,67.02314,24.86844,4803,902,Karachi
+node/12206291365,Mallick Medical Center,hospital,True,67.02261,24.91331,4749,901,Karachi
+node/12206303950,(DENTAL DEPARTMENT)HAWWA MEDICAL CENTER,hospital,False,67.02215,24.91382,4748,901,Karachi
+node/12206317132,Hawwa Medical Center حوا میڈیکل سینٹر,hospital,True,67.02215,24.91376,4748,901,Karachi
+node/12206357569,Matab Tameer-e-Sehat,clinic,False,67.02421,24.91384,4748,903,Karachi
+node/12206492297,DR ZIAUDDIN HOSPITAL NORTH NAZIMABAD,hospital,True,67.05367,24.93433,4724,938,Karachi
+node/12206636115,Taha Medical Center KHI,hospital,True,67.05315,24.93211,4726,938,Karachi
+node/12207025597,Ayesha ultrasound & medical clinic,hospital,True,66.97146,24.91417,4748,840,Karachi
+node/12207121441,Pirzada Dispensary,hospital,False,66.9666,24.92243,4738,834,Karachi
+node/12207125871,Ali Clinic,clinic,False,66.96313,24.92706,4733,830,Karachi
+node/12207127133,Khan medical clinic,clinic,False,66.96395,24.92718,4732,831,Karachi
+node/12207137890,AKUH Child Centre,hospital,True,67.03902,24.9388,4718,921,Karachi
+node/12207804862,Dr Mohammad Jamil Bhojanis Clinic,clinic,False,67.0239,24.86685,4805,903,Karachi
+node/12207819127,Dr Tariq Rafiqs Clinic,clinic,False,67.0239,24.86677,4805,903,Karachi
+node/12208495572,M sami health business,hospital,True,67.01869,24.91126,4751,896,Karachi
+node/12208787515,Binoria Medical Centre,hospital,True,67.01529,24.90774,4756,892,Karachi
+node/12211503525,Raza Homeo Clinic,clinic,False,66.99128,24.9762,4674,864,Karachi
+node/12211504441,Aftab Clinic,clinic,False,66.99142,24.97525,4675,864,Karachi
+node/12211525113,Ahmad hassan Ishaque,clinic,False,67.20827,24.86002,4813,1124,Karachi
+node/12211567829,Faizan Homeopathic clinic & store,clinic,False,67.1985,24.87134,4799,1112,Karachi
+node/12211659156,Zoha Poly And Dental Clinic,clinic,False,67.19761,24.8721,4798,1111,Karachi
+node/12211848565,Prof. Sohail Akhtar,clinic,False,67.04512,24.92401,4736,928,Karachi
+node/12211858710,"Office Biomedical Engineering, Dr. Ziauddin Hospital",hospital,True,67.04567,24.92443,4736,929,Karachi
+node/12211946347,Dr.Shahid Idrees,clinic,False,67.04542,24.92038,4741,929,Karachi
+node/12211976800,Alternative Health Care Clinic,hospital,True,67.0468,24.92082,4740,930,Karachi
+node/12212053707,Maqbool Clinic Dr. Shehnaz Zaheer,clinic,False,67.0431,24.94803,4707,926,Karachi
+node/12213532114,DR M.YIUSUF ARAIN,hospital,True,66.99537,24.89635,4769,868,Karachi
+node/12213554656,OMI Hospital,hospital,True,67.0261,24.86756,4804,905,Karachi
+node/12213558018,City Medical Centre SSGC,clinic,False,67.02652,24.86748,4804,906,Karachi
+node/12213573227,COMPANIONS - The Pet Clinic,clinic,False,67.02645,24.86687,4805,906,Karachi
+node/12213583964,Dr Mehdi S. Chunara Clinic,hospital,True,67.04868,24.91932,4742,932,Karachi
+node/12213600924,Bibi Zahida Eye Clinic,hospital,True,67.0247,24.86686,4805,904,Karachi
+node/12213603842,Al Taj diagnostic & Consultant Clinics,hospital,True,67.02432,24.86679,4805,903,Karachi
+node/12213606437,The Liver Centre,hospital,True,67.02426,24.86679,4805,903,Karachi
+node/12213799553,Ayaan Maternity Home,hospital,True,67.04691,24.91596,4746,930,Karachi
+node/12213925592,Doctors Saleem ullah clinic,hospital,True,67.04164,24.91717,4744,924,Karachi
+node/12213944918,"Raheem Clinic, رحیم کلینک",clinic,False,67.04224,24.91523,4747,925,Karachi
+node/12213971743,Al noor Medical & Dental clinic,clinic,False,67.15055,24.92596,4734,1055,Karachi
+node/12214229090,Dr. Ali Clinic,clinic,False,66.99458,24.89493,4771,867,Karachi
+node/12214244213,Doctor's & Physio Clinic,clinic,False,67.05065,24.95687,4697,935,Karachi
+node/12214297912,Eye Glass Shop,hospital,True,66.99223,24.97127,4679,865,Karachi
+node/12215759966,ammi cilinic,clinic,False,67.05179,24.95315,4701,936,Karachi
+node/12215770531,DARUS SHIFA HOMEO CLINIC,clinic,False,67.04739,24.9544,4700,931,Karachi
+node/12215837693,Javaria Clinic,clinic,False,66.99374,24.96891,4682,866,Karachi
+node/12215860992,Wak Eye Hospital,clinic,False,67.15772,24.93564,4722,1063,Karachi
+node/12215864099,Korean Christian Hospital,hospital,True,66.99382,24.97044,4680,867,Karachi
+node/12215864100,"Good Samaritan ""German Hospital""",hospital,True,66.99359,24.97032,4681,866,Karachi
+node/12215876546,Shehzad Shafiq Hijama Centre,hospital,True,66.99877,24.96854,4683,873,Karachi
+node/12216047127,CAPTAIN JEHANGIR (PEDAIS-GA),hospital,True,67.04977,24.89205,4775,934,Karachi
+node/12216056638,"EPI Center, PIB Maternity Home, Gulshan Iqbal, District East.",hospital,True,67.04977,24.89241,4774,934,Karachi
+node/12216097628,"Indus Hospital, Dialysis Center",hospital,True,67.05163,24.89062,4776,936,Karachi
+node/12216097629,Alkhidmat PIB Medical center,hospital,True,67.0523,24.89083,4776,937,Karachi
+node/12216231786,Town Health Office,hospital,True,67.07497,24.94577,4710,964,Karachi
+node/12216231787,JDC Samanabad dialysis center,clinic,False,67.07521,24.94575,4710,964,Karachi
+node/12216901154,Al Noor Medical Centre,hospital,True,67.03511,24.87341,4797,916,Karachi
+node/12218730130,Hijama Centre,hospital,True,67.03184,24.87068,4800,912,Karachi
+node/12218742073,H.U.S.R,hospital,True,67.03184,24.87062,4800,912,Karachi
+node/12218862586,Dr .A.Sattar Khatri,hospital,True,67.0542,24.89383,4772,939,Karachi
+node/12219392283,Pakistan Association For Mental Health,hospital,True,67.02531,24.86853,4803,904,Karachi
+node/12219397723,Richmond crafwood venteraty hospital,hospital,True,67.02475,24.86839,4803,904,Karachi
+node/12222001044,Specialist Medical Centre SMC,hospital,True,67.03377,24.8715,4799,915,Karachi
+node/12222434411,Family Medical Center,hospital,True,67.05786,24.89433,4772,943,Karachi
+node/12222516619,Ammi Jan Hospital امّی جان ہسپتال,hospital,True,66.99589,24.95757,4696,869,Karachi
+node/12222585296,Tanveer's Ultrasound Clinic - Saddar,clinic,False,67.02415,24.86448,4808,903,Karachi
+node/12224049788,Family Health Hospital (Karachi),hospital,True,67.03458,24.87547,4794,915,Karachi
+node/12224089949,Soldier Bazar Maternity Home,hospital,True,67.03407,24.87671,4793,915,Karachi
+node/12224098728,Oriental Optics & Eye Clinic,hospital,True,67.03481,24.87696,4793,916,Karachi
+node/12224100123,Fatima Zehra Free Dialysis Center JDC foundation ( Soldier Bazar),hospital,True,67.03446,24.87666,4793,915,Karachi
+node/12224147965,Sindh Government Hospital PIB Colony,hospital,True,67.05894,24.89275,4774,945,Karachi
+node/12227999896,Arshi Dawakhana,clinic,False,67.07317,24.94374,4713,962,Karachi
+node/12228054137,ASGHAR HOMOEOPATHIC CLINIC,clinic,False,67.0762,24.94541,4711,965,Karachi
+node/12228092120,shaikh clinic,clinic,False,66.98447,24.88369,4785,855,Karachi
+node/12228128759,JJ Hospital,hospital,True,67.0258,24.8634,4809,905,Karachi
+node/12231268273,عوامی چیری ٹیبل ھاسپٹل,hospital,True,66.98697,24.88124,4788,858,Karachi
+node/12231575143,Asad CLINIC,clinic,False,67.05463,24.89302,4773,940,Karachi
+node/12231615802,Afaque Clinic,clinic,False,67.07535,24.96026,4693,964,Karachi
+node/12231626694,Tania Clinic,hospital,True,67.05586,24.8936,4773,941,Karachi
+node/12231638780,The Chohan Diabetes and Foot Care,clinic,False,67.07181,24.96166,4691,960,Karachi
+node/12231658518,Qayyum baig Memorial Dental Clinic,hospital,False,67.05486,24.89319,4773,940,Karachi
+node/12231673674,Hakeem Sajjad shah qadri,clinic,False,67.05684,24.89187,4775,942,Karachi
+node/12232000557,shifai poly clinic,clinic,False,67.06355,24.9996,4645,950,Karachi
+node/12232818043,Medical Centre,hospital,True,67.03105,24.87502,4795,911,Karachi
+node/12233234722,Zainab Medical & General Store,hospital,True,67.03023,24.87391,4796,910,Karachi
+node/12234958690,Family Welfare Health care Center,clinic,False,67.08539,24.92208,4739,976,Karachi
+node/12234971803,Ma-Ayesha Clinic,clinic,False,67.08537,24.92172,4739,976,Karachi
+node/12235013140,Aqeela Latif Memorial Hospital,hospital,True,67.06381,25.00142,4643,951,Karachi
+node/12235862166,Razia Sultana Medical Centre,hospital,True,67.08238,24.92229,4738,973,Karachi
+node/12235868447,Urban Health Center Ghousia Colony,hospital,True,67.05867,24.88867,4779,944,Karachi
+node/12235936946,Sadaf Homeo Clinic,clinic,False,67.04926,24.89089,4776,933,Karachi
+node/12237198326,Ability Enhancer Academy (AEA),hospital,True,67.08133,24.92012,4741,972,Karachi
+node/12237296818,"Dr.Masood (Skin,Nail & Hair) Clinic",clinic,False,67.08937,24.92654,4733,981,Karachi
+node/12237338169,Samad clinic,hospital,True,66.99744,24.89629,4769,871,Karachi
+node/12238289124,A.Q. Specialist Clinic,clinic,False,67.03263,24.85971,4813,913,Karachi
+node/12238331904,Green Star Clinic,clinic,False,67.033,24.86014,4813,914,Karachi
+node/12238431190,Imam Homeopathic Clinic,hospital,False,67.04553,24.88937,4778,929,Karachi
+node/12238434017,Lady Health Clinic,clinic,False,67.04412,24.88812,4779,927,Karachi
+node/12238658976,Tibb-e-nabvi Matab Aur Dawakhana,clinic,False,67.04267,24.88812,4779,925,Karachi
+node/12238694219,Danish Medical Center,hospital,True,67.1557,24.8781,4791,1061,Karachi
+node/12238715112,"Dr. Tariq Zia, ENT General Hospital",hospital,True,67.15503,24.87831,4791,1060,Karachi
+node/12240518979,Al Shifa Hijama Centre,clinic,False,67.08706,24.92619,4734,978,Karachi
+node/12240647218,Sabir Clinic,clinic,False,67.0866,24.92578,4734,978,Karachi
+node/12240647233,ALIM HOMEO CLINIC,clinic,False,67.08556,24.92539,4735,977,Karachi
+node/12241327832,Hassan Clinic,clinic,False,67.03105,24.85871,4815,911,Karachi
+node/12241372558,Anklesaria Eye Hospital,hospital,True,67.03117,24.87268,4798,911,Karachi
+node/12241598142,Dawakhana Hakeem Ajmal Khan,clinic,False,67.03028,24.86191,4811,910,Karachi
+node/12241672592,Al Qasim Specialist Clinic,clinic,False,66.98579,24.88846,4779,857,Karachi
+node/12241783164,Khyber Clinic,clinic,False,66.98586,24.88949,4778,857,Karachi
+node/12243538312,Abuzar Dental Care,clinic,False,67.04434,24.88246,4786,927,Karachi
+node/12243629134,اسعد فاروقی دواخانہ,clinic,False,67.04307,24.88186,4787,926,Karachi
+node/12243641102,Azma medical centre,clinic,False,67.04272,24.8816,4787,925,Karachi
+node/12243712246,City Health Care Centre,hospital,True,67.03443,24.87256,4798,915,Karachi
+node/12244057762,AXPulse,clinic,False,67.08923,24.92581,4734,981,Karachi
+node/12244057781,Tazeen Medical Center,clinic,False,67.08724,24.92543,4734,979,Karachi
+node/12244231760,Rizwan Clinic,clinic,False,67.08923,24.92861,4731,981,Karachi
+node/12244231767,Tibbe Nabvi Clinic and Store,clinic,False,67.08918,24.92798,4731,981,Karachi
+node/12244231783,Mashwara trust,clinic,False,67.09237,24.93024,4729,985,Karachi
+node/12244231785,Derm MD Care,clinic,False,67.09336,24.9291,4730,986,Karachi
+node/12244375614,Shershah Arain Welfare Hospital,hospital,True,66.98903,24.88537,4783,861,Karachi
+node/12244413768,A.R Dental Hospital,hospital,False,66.98658,24.88447,4784,858,Karachi
+node/12245843284,Garden Dental & Medical Centre,clinic,False,67.03635,24.87792,4791,918,Karachi
+node/12245871754,Modern Clinics,hospital,True,67.0425,24.88044,4788,925,Karachi
+node/12246062448,HAQUE PLANTERS INTERNATIONAL,clinic,False,67.02958,24.85928,4814,909,Karachi
+node/12246406338,Faiz Ul Rehman hospital,hospital,True,66.9845,24.88749,4780,855,Karachi
+node/12250134197,Khair un nisa hospital dr tharani road,hospital,True,67.0488,24.88095,4788,933,Karachi
+node/12250153439,Doct0r aq house,clinic,False,67.04839,24.88099,4788,932,Karachi
+node/12250161456,Rabiya mooun hospital,hospital,True,67.04952,24.88082,4788,933,Karachi
+node/12250406708,HOPE Children Hospital,hospital,True,67.03801,24.87837,4791,920,Karachi
+node/12250524051,Karachi X-Rays /CT scan & Ultrasound Center,hospital,True,67.03663,24.87502,4795,918,Karachi
+node/12250556776,"Dr Ausaf General Hospital , Consultant Clinic and Maternity Hospital (since 1980 )",hospital,True,67.06471,24.99168,4655,952,Karachi
+node/12250584648,Fayyazi General Hospital,hospital,True,67.06486,24.99175,4655,952,Karachi
+node/12250587522,Lab Care,clinic,False,67.06488,24.99105,4656,952,Karachi
+node/12250621854,Kashif Hospital & Maternity Home,hospital,True,67.065,24.99037,4657,952,Karachi
+node/12250681802,heaven for senior citizens,clinic,False,67.09243,24.92768,4732,985,Karachi
+node/12250719495,Asfar Clinic,clinic,False,67.05991,24.9897,4657,946,Karachi
+node/12250719721,Ahsan Medical Centre,hospital,True,66.96715,24.92622,4734,835,Karachi
+node/12250737545,Afser Poly Clinic,clinic,False,67.0599,24.98992,4657,946,Karachi
+node/12250789298,POLIO Control Room,hospital,True,67.04666,24.84843,4827,930,Karachi
+node/12250817895,Jinnah school of Nursing,hospital,True,67.04744,24.84899,4826,931,Karachi
+node/12250819419,EPI HAll Government Of Sindh,hospital,True,67.0468,24.84891,4826,930,Karachi
+node/12250823652,"Eye Ward-11, Jinnah Hospital",hospital,True,67.04747,24.84881,4826,931,Karachi
+node/12250853124,dental care & orthodonticts,clinic,False,67.09063,24.92803,4731,983,Karachi
+node/12250853136,Liver & Gastro Clinic ( LGC ),clinic,False,67.09201,24.9257,4734,984,Karachi
+node/12250874874,BMSI hostel JPMC karachi,hospital,True,67.04959,24.85094,4824,934,Karachi
+node/12251371872,Tabish Homeopathic Clinic,clinic,False,67.0922,24.92567,4734,985,Karachi
+node/12252249708,Dr.Azra Clinic,clinic,False,67.09675,24.92917,4730,990,Karachi
+node/12252307055,Iqbal Hospital,hospital,True,66.96767,24.9267,4733,835,Karachi
+node/12252359407,Sindh welfare clnix,hospital,True,66.96879,24.92744,4732,837,Karachi
+node/12252398037,Shaheen Clinic,clinic,False,66.96737,24.92509,4735,835,Karachi
+node/12252449979,Khadija Memorial Family Clinic,clinic,False,67.05211,24.88424,4784,937,Karachi
+node/12252603910,Hassan Raza,hospital,True,67.05733,24.98854,4659,943,Karachi
+node/12252624343,Noori Dawakhana,clinic,False,67.05719,24.98907,4658,943,Karachi
+node/12252634014,Palwasha Clinic And Maternity Home,hospital,True,66.97398,24.92496,4735,843,Karachi
+node/12252642899,Best Kidney OPD opd SIUT,hospital,True,67.01039,24.85872,4815,886,Karachi
+node/12252648136,,hospital,True,67.01034,24.85862,4815,886,Karachi
+node/12252667172,"Dr. Ruth K. M. Pfau, Civil Hospital Karachi",hospital,True,67.01032,24.85935,4814,886,Karachi
+node/12252702789,Maqbool Medical Center,hospital,True,66.97581,24.9257,4734,845,Karachi
+node/12252719511,Rehman Medical Centre,clinic,False,67.06268,24.98872,4659,949,Karachi
+node/12252898703,Ali Raza Clinic,hospital,True,67.03575,24.87579,4794,917,Karachi
+node/12254147917,FHC Abidabad (GCACI),hospital,True,66.97757,24.92633,4733,847,Karachi
+node/12254156688,Faiz Medical Center,clinic,False,66.97757,24.92575,4734,847,Karachi
+node/12254412196,United metrnity home,hospital,True,66.98461,24.93074,4728,856,Karachi
+node/12254439928,mian ahsan dental clinic,clinic,False,66.98466,24.93025,4729,856,Karachi
+node/12254830551,Ayesha Clinic Doctor Yasmeen Ashraf Gynecologist and Family Physician,clinic,False,67.05095,24.88415,4784,935,Karachi
+node/12254860347,Al Hameed Homeo Clinic & Store,clinic,False,67.09584,24.93078,4728,989,Karachi
+node/12254861171,Al Jannat Medical and Dental Care,clinic,False,66.98158,24.92893,4730,852,Karachi
+node/12254917837,Zubaida/Mithani Clinic,clinic,False,67.05004,24.88387,4784,934,Karachi
+node/12255010376,Radiant 3D X-ray,clinic,False,67.09956,24.93142,4727,993,Karachi
+node/12255446809,Virji Clinic,hospital,True,67.0356,24.87358,4797,917,Karachi
+node/12256184756,OGDCL Medical Center,hospital,True,67.03663,24.87482,4795,918,Karachi
+node/12256198888,Wazir OTC Hospital,hospital,True,67.03638,24.87427,4796,918,Karachi
+node/12258073009,Child Care Clinic Dr. Mushtaq Ahmed memon,clinic,False,67.05011,24.88408,4784,934,Karachi
+node/12258202305,Rangeen Shah Miyan Huzoor,clinic,False,67.00742,24.94858,4707,883,Karachi
+node/12258251455,MALC Headquarters - Marie Adelaide Leprosy Centre,hospital,True,67.02425,24.85892,4814,903,Karachi
+node/12258655224,SICVD Cardiac Emergency Hospital,hospital,True,66.96378,24.92219,4738,831,Karachi
+node/12258702062,Biamillah Homeo Clinic Sec A3 Karachi,clinic,False,66.96402,24.91941,4742,831,Karachi
+node/12258775638,Dr Farzana Lab,hospital,True,66.96418,24.91964,4741,831,Karachi
+node/12260391446,Al Fatima Hospital,hospital,True,67.09817,24.93082,4728,992,Karachi
+node/12260948739,Princess Hospital,hospital,True,67.00278,24.95098,4704,877,Karachi
+node/12260953697,Hagi Riaz ahmad,clinic,False,67.0033,24.94984,4705,878,Karachi
+node/12260975954,Nazish Poly Clinic & Maternity Home,clinic,False,67.00364,24.95075,4704,878,Karachi
+node/12260992667,Dr. Zaidi Eye Clinic,clinic,False,67.0882,24.91783,4744,980,Karachi
+node/12261017969,HSB Aesthetic Laser & Hair Transplant Centre,clinic,False,67.03377,24.82697,4853,915,Karachi
+node/12261116193,Family care homeoclinic,clinic,False,67.08265,24.91214,4750,973,Karachi
+node/12261159407,Gulshan Corner,clinic,False,67.09919,24.93531,4723,993,Karachi
+node/12261159413,Faisal Mansha,clinic,False,67.10023,24.93533,4723,994,Karachi
+node/12261164315,Hakeem Danish Razi,clinic,False,67.08128,24.91095,4752,972,Karachi
+node/12261164741,Dr abdul razak nabi clinic,clinic,False,67.10102,24.93824,4719,995,Karachi
+node/12262805010,Sindh Goverment Pirzada Abdul Sattar Hospital,hospital,True,67.04795,24.87579,4794,932,Karachi
+node/12265656457,Abc,clinic,False,67.05742,24.88286,4786,943,Karachi
+node/12266338773,Noor clinic,clinic,False,67.03631,24.86617,4806,918,Karachi
+node/12266891704,Aisha medical centre,clinic,False,67.0364,24.86727,4804,918,Karachi
+node/12266975140,Abdullah Consultants Clinic,hospital,True,67.03657,24.86753,4804,918,Karachi
+node/12267804563,Rafiq dental clinic,clinic,False,67.03639,24.86702,4805,918,Karachi
+node/12269331862,qazi children hospital,hospital,True,66.96443,24.91825,4743,831,Karachi
+node/12269377150,KhanQah Mulana abdul tawab shamzai,hospital,True,66.96297,24.91785,4744,830,Karachi
+node/12272816827,Tawakkal Medical Centre,hospital,True,67.09457,24.93928,4718,987,Karachi
+node/12273011304,Doctor Liaqat Clinic (Child Specialist),clinic,False,66.96418,24.91562,4746,831,Karachi
+node/12273095101,Perfection Dermatology & Plastic Surgery Centre,clinic,False,67.06106,24.88163,4787,947,Karachi
+node/12273247859,Rana Clinic,clinic,False,67.0371,24.86899,4802,919,Karachi
+node/12273321188,Carachi Hearing Aid Center,clinic,False,67.02904,24.86728,4804,909,Karachi
+node/12273323389,Talha AWAN Children Hospital,hospital,True,66.96628,24.91608,4746,834,Karachi
+node/12273345468,Dr.Aziz-ur-Rehman(Hepatologist)|Best gastroenterologist Doctor in Taj Medical Complex Saddar Karachi,clinic,False,67.03047,24.86794,4803,911,Karachi
+node/12273349399,Karachi Childern Hospital,hospital,True,66.96669,24.91626,4745,834,Karachi
+node/12273408315,"Al imran clinic Eye,Ent,Dental&Opticals",hospital,False,67.01468,24.8663,4805,892,Karachi
+node/12273411214,Al-Shifa Clinic,clinic,False,67.01449,24.86573,4806,891,Karachi
+node/12273417303,Bismillah clinic and surgical center,clinic,False,67.01448,24.8656,4806,891,Karachi
+node/12278015317,Karachi Clinic Dr. Ashraf Ghani,clinic,False,66.97087,24.91957,4742,839,Karachi
+node/12278107970,Noor Medical Centre,hospital,True,66.97073,24.91977,4741,839,Karachi
+node/12278143604,RM Neuro Physiotherapy Centre,hospital,True,66.97037,24.92038,4741,838,Karachi
+node/12278150192,Noor Medical Center ( Dr Basharat ),hospital,True,66.97076,24.92058,4740,839,Karachi
+node/12278165767,Farooq Hussain,clinic,False,66.97032,24.92216,4738,838,Karachi
+node/12278243112,Al Ahmed Medical Center,hospital,True,66.97026,24.92226,4738,838,Karachi
+node/12278336686,Patni Diganostic Center,hospital,True,66.96622,24.91851,4743,833,Karachi
+node/12278445362,ibne sina hospital,hospital,True,66.9661,24.91616,4746,833,Karachi
+node/12278453976,ibraheem welfare,hospital,True,66.96402,24.91482,4747,831,Karachi
+node/12278453977,Luqman Eye Clinic (LEC),hospital,True,66.96423,24.91494,4747,831,Karachi
+node/12278483829,TB Chest Hospital,hospital,True,67.1884,24.88645,4781,1100,Karachi
+node/12278505755,Al-Nisa Clinic,clinic,False,67.05667,24.9642,4688,942,Karachi
+node/12278516404,Veterinary Hospital Malir Karachi,hospital,False,67.19126,24.88235,4786,1104,Karachi
+node/12278525945,Ibn-e-Hassan Hospital,hospital,True,67.18757,24.87955,4790,1099,Karachi
+node/12279129217,العمار دارالشفاء Al Ammar Darul Shifa,clinic,False,67.09693,24.94238,4714,990,Karachi
+node/12279193280,,hospital,True,67.08987,24.92254,4738,982,Karachi
+node/12279193284,Zaki Medical Centre,hospital,True,67.09006,24.92258,4738,982,Karachi
+node/12281558256,Dr. Anjum Clinic (Skincare),clinic,False,67.19031,24.87813,4791,1102,Karachi
+node/12281564007,Medilife 2 clinics malir branch,hospital,True,67.1898,24.87827,4791,1102,Karachi
+node/12285004084,human shelter rescue welfare org,hospital,True,66.95927,24.91661,4745,825,Karachi
+node/12285052319,Afsar Memorial Hospital,hospital,True,67.05964,24.87875,4791,946,Karachi
+node/12285136296,Bahria International Hospital Karachi,hospital,True,67.31085,25.01367,4629,1247,Karachi
+node/12285166721,Zahra’s Health Clinic,clinic,False,67.31027,25.02952,4610,1246,Karachi
+node/12285172647,Dr.M.Ayaz Khan's physiotherapist,hospital,True,67.3111,25.01366,4629,1247,Karachi
+node/12285638248,Messiah dental care and aesthetics,hospital,False,67.09263,24.92231,4738,985,Karachi
+node/12285666925,Shafi Homeopathic Clinic,clinic,False,67.09258,24.92262,4738,985,Karachi
+node/12287545805,hijama Clinic Honey centre,clinic,False,66.96069,24.91632,4745,827,Karachi
+node/12287798427,Al Rehmat Hospital,hospital,True,66.95774,24.91428,4748,823,Karachi
+node/12287866215,Al Sadat Hospital,hospital,True,66.95792,24.91417,4748,824,Karachi
+node/12287976582,The Next Consultant Gulshan Branch,clinic,False,67.09481,24.92001,4741,988,Karachi
+node/12288122272,Bestmed International,clinic,False,67.0233,24.86437,4808,902,Karachi
+node/12288335947,Traffic Flow,clinic,False,67.30451,25.02362,4617,1239,Karachi
+node/12288447783,Saleem Yazdani Clinic,clinic,False,67.05433,24.87766,4792,939,Karachi
+node/12289862191,KAHALID MATERNITY CENTER,hospital,True,66.95715,24.91288,4750,823,Karachi
+node/12289882042,Family Care Hospital,hospital,True,67.05814,24.87584,4794,944,Karachi
+node/12289931197,Raza Maternity Home,hospital,True,67.03781,24.89841,4767,919,Karachi
+node/12289973220,Hospital,hospital,True,67.35788,24.86642,4805,1303,Karachi
+node/12290225742,Physiotherapy clinic,clinic,False,67.21587,24.94343,4713,1133,Karachi
+node/12293371610,Public Healthcare Center (Salman Brothers),hospital,True,66.95938,24.9101,4753,825,Karachi
+node/12293786477,Aziz Medicare Clifton Branch,hospital,True,67.03382,24.83012,4849,915,Karachi
+node/12293799230,Concept Fertility Centre Pakistan,hospital,True,67.03304,24.82968,4849,914,Karachi
+node/12293849192,Clinic5 - For Women and Children,clinic,False,67.03634,24.82718,4852,918,Karachi
+node/12294100017,Haleema Medicare,hospital,True,67.03202,24.89802,4767,912,Karachi
+node/12294153143,Ai Technologies,clinic,False,67.09037,24.91956,4742,982,Karachi
+node/12294153144,Karachi Institute Of Plastic Surgery,clinic,False,67.09051,24.91937,4742,983,Karachi
+node/12297159048,Clinical Advisors,clinic,False,67.09028,24.92009,4741,982,Karachi
+node/12297159049,Rehman Healthcare Centre,clinic,False,67.09026,24.91998,4741,982,Karachi
+node/12298656161,CODE-M,hospital,True,67.09171,24.91827,4743,984,Karachi
+node/12298746197,The Saeeds,clinic,False,67.09367,24.91962,4741,986,Karachi
+node/12298762104,Fizza Eye Care Center,clinic,False,67.09224,24.92091,4740,985,Karachi
+node/12299647350,Mother Care Maternity Clinic,clinic,False,67.03739,24.82931,4850,919,Karachi
+node/12299687151,Khidmat clinic pharm,clinic,False,67.02508,24.90113,4764,904,Karachi
+node/12301267086,Al-Hayah Clinic & Ultrasound center,clinic,False,67.10363,24.98477,4663,998,Karachi
+node/12301337784,Memon Medical Institute Hospital,hospital,True,67.14642,24.94568,4710,1050,Karachi
+node/12301393369,Memon Medical Institute Hospital EMERGENCY,hospital,True,67.14628,24.94608,4710,1050,Karachi
+node/12301467934,Abida Homeo Clinic,clinic,False,67.14579,24.94247,4714,1049,Karachi
+node/12301503654,Kiran Hospital,hospital,True,67.14491,24.94709,4708,1048,Karachi
+node/12304716213,Matab Hakeem Syed Mutti,clinic,False,67.10027,24.92074,4740,994,Karachi
+node/12304716216,Lifestyle Aesthetic Clinic Gulshan,clinic,False,67.10025,24.92143,4739,994,Karachi
+node/12476227101,Al Rasool Medical Centre,clinic,False,68.0408,28.17718,832,2123,
+node/12600193060,Dr Zafar Samjeo Clinic,clinic,False,68.04235,28.17823,831,2125,
+node/12749238798,D H O Sohbatpur,clinic,False,68.538,28.5188,422,2720,
+node/12749308730,Dr,clinic,False,68.46196,28.45743,496,2628,
+node/12814245978,Junaid X-Ray,clinic,False,68.43393,28.28584,702,2595,
+node/13135531536,Aziz Orthopaedic & General Hospital,hospital,True,69.01797,25.52708,4013,3296,Mirpurkhas
+node/13194476234,Saeed Medical Centre,hospital,True,67.37089,24.87315,4797,1319,Karachi
+node/13253316024,Free Snake Bite Treatment By Engro,clinic,False,69.68336,28.03772,1000,4094,Ghotki
+node/13259782791,Thaheem Clinic,clinic,False,67.88095,28.1573,856,1931,
+node/13599717342,Naseem Maternity Hospital,hospital,True,67.07797,24.83739,4840,968,Karachi
+node/13823328501,Aku,hospital,True,67.07177,24.89162,4775,960,Karachi
+node/13996264083,Dow Lab,hospital,True,67.10772,24.90918,4754,1003,Karachi
+node/13996264093,Al-Mustafa Clinic,clinic,False,67.1001,24.91051,4752,994,Karachi
+node/13998623031,Kalam Medical Center,clinic,False,67.10501,24.90882,4754,1000,Karachi
+node/14028426601,Tan patiyaan,clinic,False,70.15359,28.25206,743,4658,
+node/14058270900,PZP,hospital,True,67.07219,24.89258,4774,961,Karachi
+node/14058296701,Khimji Building,hospital,True,67.07308,24.89232,4774,962,Karachi
+node/14105826224,The City Hospital Larkana,hospital,True,68.19762,27.55996,1573,2311,Qambar Shahdadkot
+node/14228005215,River City Hospital,hospital,True,68.8148,27.72539,1375,3052,Sukkur
+node/14352777763,Maa Clinic,clinic,False,68.38804,25.40621,4158,2540,Hyderabad
+node/14367155717,The Modern Hospital Islamkot,hospital,True,70.17675,24.68897,5018,4686,Tharparkar
+node/14367155718,The Modern Hospital Mithi,hospital,True,69.79789,24.72454,4976,4231,Tharparkar
+node/14367164384,The Modern Hospital Hyderabad,hospital,True,68.40156,25.42757,4132,2556,Hyderabad
+node/14367164385,Amma Ayesha Children Hospital,hospital,True,68.36937,25.3842,4184,2517,Hyderabad
+node/14382949209,The Modern Clinic Kot Ghulam Mohammad,clinic,False,69.25497,25.28515,4303,3580,Mirpurkhas
+node/14382956409,The Modern Clinic Quaid-e-Azam Colony,clinic,False,67.09217,24.93755,4720,985,Karachi
+node/14382956410,The Modern Clinic Gulshan-e-Ghazi,clinic,False,66.96969,24.93394,4724,838,Karachi
+node/14382956411,The Modern Clinic Gulberg,clinic,False,67.07354,24.91747,4744,962,Karachi
+node/14382956412,The Modern Clinic Pehlwan Goth,clinic,False,67.14323,24.91744,4744,1046,Karachi
+node/14382956413,The Modern Clinic Sachal Goth,clinic,False,67.1276,24.95193,4703,1027,Karachi
+node/14382956414,The Modern Clinic Surjani Town,clinic,False,67.08254,25.00856,4635,973,Karachi
+node/14382956415,The Modern Clinic Kemari,clinic,False,66.98937,24.82101,4860,861,Karachi
+node/14382956416,The Modern Clinic Qaim Khani,clinic,False,66.95288,24.95034,4705,817,Karachi
+node/14382956417,The Modern Clinic Gulshan-e-Zia,clinic,False,66.98694,24.98156,4667,858,Karachi
+node/14382956418,The Modern Clinic Liaquatabad,clinic,False,67.04329,24.89756,4768,926,Karachi
+node/14382956419,The Modern Clinic Iftikhar,clinic,False,67.16013,24.99868,4647,1066,Karachi
+node/14431659233,Amir Shaheed Dispensary,clinic,False,67.07175,25.00177,4643,960,Karachi
+node/14441971060,Pakistan Welfare Medical Center,clinic,False,67.07523,24.99176,4655,964,Karachi
+way/93360500,American Hospital,hospital,True,68.35661,25.37269,4198,2502,Hyderabad
+way/93446365,,hospital,True,68.34335,25.36691,4205,2486,Hyderabad
+way/94345364,Hospital,hospital,True,68.35257,25.36857,4203,2497,Hyderabad
+way/94499788,Taluka Kotri Hospital,hospital,True,68.30758,25.36685,4205,2443,Jamshoro
+way/94849628,Cantonment Gen Hospital,hospital,True,68.36283,25.39207,4175,2509,Hyderabad
+way/94963967,,hospital,True,68.36173,25.38512,4183,2508,Hyderabad
+way/95041105,Gov't. Dispensary,hospital,False,68.36274,25.36794,4203,2509,Hyderabad
+way/95206581,Civil Hospital Lumhs Jamshoro,hospital,True,68.27092,25.43283,4126,2399,Jamshoro
+way/96684004,Civil Hospital Hyderabad,hospital,True,68.36736,25.40061,4164,2515,Hyderabad
+way/117990263,Combined Military Hospital Hyderabad,hospital,True,68.36073,25.39978,4165,2507,Hyderabad
+way/129450654,,hospital,True,66.94534,24.88066,4788,808,Karachi
+way/129457411,Medical School,hospital,True,66.95307,24.888,4779,818,Karachi
+way/151733317,Jinnah Medical College Hospital,hospital,True,67.12032,24.85806,4815,1018,Karachi
+way/152324960,Patel Hospital,hospital,True,67.09715,24.93533,4723,991,Karachi
+way/229681475,Bhatti Child Care Hospital,hospital,True,68.84525,27.70768,1396,3088,Sukkur
+way/295087045,Taluka Hospital Lakhi,hospital,True,68.69859,27.85287,1222,2912,Shikarpur
+way/327896360,Sheikh Zayed Medical College and Hospital,hospital,True,70.31487,28.41797,543,4852,
+way/352790756,Karachi X-Ray,clinic,False,67.03674,24.87502,4795,918,Karachi
+way/364185935,District Hospital,hospital,True,67.99769,27.58086,1548,2071,Qambar Shahdadkot
+way/364303445,National Medical Centre,hospital,True,67.05584,24.84666,4829,941,Karachi
+way/364638234,Divisional Headquarter hospital,hospital,True,66.61076,27.81089,1272,407,
+way/366034803,BHU New Pind,hospital,False,68.85817,27.70447,1400,3104,Sukkur
+way/383558406,Sheikh Zaed Children Hospital,hospital,True,68.20522,27.56285,1570,2320,Qambar Shahdadkot
+way/383558407,Sheikh Zaed Women Hospital,hospital,True,68.20341,27.56235,1570,2318,Qambar Shahdadkot
+way/383558408,Larkana Institute of Nuclear Medicine and Radiotherapy,hospital,True,68.20251,27.56076,1572,2317,Qambar Shahdadkot
+way/401478094,Civil Hospital,hospital,True,68.94339,26.04455,3392,3206,Sanghar
+way/404211335,Health Centre,hospital,True,68.8518,25.4934,4053,3096,Tando Allahyar
+way/404213600,Hospital,hospital,True,68.849,25.49021,4057,3093,Tando Allahyar
+way/404249453,Private Clinic,clinic,False,68.23994,24.44349,5313,2362,Thatta
+way/404377564,Private Health Clinic,clinic,False,67.82109,24.60343,5121,1859,Thatta
+way/407027708,,hospital,True,68.61484,25.92841,3531,2812,Sanghar
+way/432347934,Hamdard University Dental Hospital,hospital,False,67.05243,24.94674,4709,937,Karachi
+way/434728517,Tabba Heart Institute,hospital,True,67.06362,24.91851,4743,950,Karachi
+way/435137045,PIA Hospital Complex,hospital,True,67.12017,24.91467,4747,1018,Karachi
+way/435278556,,clinic,False,67.04799,24.94175,4715,932,Karachi
+way/450602223,CAA Medical Centre,hospital,True,67.15735,24.88979,4777,1063,Karachi
+way/452138426,,hospital,True,67.47378,25.04885,4586,1443,Jamshoro
+way/491615106,Aga Khan Maternal & Child Care Centre,hospital,True,68.35446,25.41253,4150,2499,Hyderabad
+way/524053786,dr tariq zahid khan,hospital,True,67.0847,24.90941,4754,976,Karachi
+way/537965358,Mamji Hospital,hospital,True,67.07787,24.93898,4718,967,Karachi
+way/542015793,Vision Medical Centre,clinic,False,67.05855,24.94129,4715,944,Karachi
+way/545678974,100 بیڈ ہسپتال,hospital,True,67.34234,24.86096,4812,1285,Karachi
+way/551416859,PNS Rahat Hospital,hospital,True,67.09306,24.8817,4787,986,Karachi
+way/552937340,Bhitai Hospital,hospital,True,69.02229,25.52902,4010,3301,Mirpurkhas
+way/552937341,Al Noor Hospital,hospital,True,69.01775,25.52648,4013,3295,Mirpurkhas
+way/590740566,Urban KMC Dispensary,hospital,False,67.07824,24.85017,4825,968,Karachi
+way/590757648,,hospital,True,67.07764,24.84974,4825,967,Karachi
+way/591268523,,hospital,True,67.07875,24.84888,4826,969,Karachi
+way/593787096,مرشد ہسپتال,hospital,True,66.94595,24.92696,4733,809,Karachi
+way/628018803,Dr. Noording Clinic,clinic,False,67.06787,24.84743,4828,955,Karachi
+way/630830682,MALC Treatment Centre For Leprosy TB And Blindness,clinic,False,67.06865,24.84676,4829,956,Karachi
+way/639034815,Health House,clinic,False,67.06971,24.84638,4829,958,Karachi
+way/641815046,Fatima Jinan Dental Hospital,hospital,False,67.07081,24.8433,4833,959,Karachi
+way/674402847,Al-Shifa Welfate Medical Centre,clinic,False,67.07506,24.84891,4826,964,Karachi
+way/681548018,Civil Hospital,hospital,True,67.01032,24.85936,4814,886,Karachi
+way/681765790,,hospital,True,67.00826,24.8587,4815,884,Karachi
+way/681766132,Dr Ruth Pfau Civil Hospital Karachi,hospital,True,67.01167,24.8602,4813,888,Karachi
+way/681766195,Sindh Institute of Medical Sciences (SIUT),hospital,True,67.01231,24.86074,4812,889,Karachi
+way/681771652,Spencer Eye Hospital,hospital,True,67.00238,24.86277,4810,877,Karachi
+way/682306646,Aga Khan Maternity Home,hospital,True,66.99599,24.85486,4819,869,Karachi
+way/682306648,Kharadar General Hospital,hospital,True,66.99501,24.85404,4820,868,Karachi
+way/682317055,Lyari General Hospital,hospital,True,66.9939,24.87126,4799,867,Karachi
+way/687246886,Holy Family Hospital,hospital,True,67.02786,24.87212,4798,907,Karachi
+way/687467568,KMC Maternity Hospital,hospital,True,67.00274,24.8725,4798,877,Karachi
+way/687681647,SIUT Drig Road Dialysis Unit,hospital,True,67.12585,24.88416,4784,1025,Karachi
+way/687763114,Azam Town General Hospital,clinic,False,67.07103,24.84311,4833,959,Karachi
+way/687763116,Dr. Ahmad Dental Clinic,clinic,False,67.07164,24.84397,4832,960,Karachi
+way/687763120,Muzzamil CLinic & Medical Store,clinic,False,67.07454,24.84789,4828,963,Karachi
+way/687764265,Top City Child Clinic,clinic,False,67.07609,24.8494,4826,965,Karachi
+way/687764269,Top City Medical Centre,clinic,False,67.0765,24.84973,4825,966,Karachi
+way/688520368,Aga Khan Diagnostic Centre,clinic,False,66.99652,24.85331,4821,870,Karachi
+way/689008498,Qatar Hospital,hospital,True,67.00946,24.94547,4710,885,Karachi
+way/689008536,Qatar Hospital - Cardiology,hospital,True,67.01268,24.94394,4712,889,Karachi
+way/689239049,Navy Shifa Hospital,hospital,True,67.04986,24.83758,4840,934,Karachi
+way/689884533,Marie Adelaide Leprosy Centre,hospital,True,67.02399,24.85924,4814,903,Karachi
+way/691899226,BHU,hospital,False,67.27173,25.06526,4567,1200,Karachi
+way/692355446,BHU,hospital,False,67.23517,25.12816,4491,1156,Karachi
+way/692953155,,clinic,False,67.06689,24.90418,4760,954,Karachi
+way/692953157,,clinic,False,67.06686,24.90415,4760,954,Karachi
+way/692953160,,clinic,False,67.06672,24.90408,4760,954,Karachi
+way/692953162,,clinic,False,67.0666,24.90386,4760,954,Karachi
+way/692953164,,clinic,False,67.06621,24.90317,4761,953,Karachi
+way/692953168,,clinic,False,67.0677,24.90378,4760,955,Karachi
+way/692953170,,clinic,False,67.06739,24.90328,4761,955,Karachi
+way/692953174,,clinic,False,67.06762,24.90294,4761,955,Karachi
+way/692953176,,clinic,False,67.06758,24.90277,4762,955,Karachi
+way/692953179,,clinic,False,67.06724,24.90227,4762,955,Karachi
+way/696885946,,clinic,False,67.01781,24.84191,4835,895,Karachi
+way/698682162,Sana Medical Store,clinic,False,67.01933,24.83947,4838,897,Karachi
+way/698682163,Hifsa Medical Store,clinic,False,67.01928,24.83951,4838,897,Karachi
+way/699028301,Govt Despincery,clinic,False,67.01619,24.84247,4834,893,Karachi
+way/699028706,Pak Clinic,clinic,False,67.01786,24.8414,4835,895,Karachi
+way/699029073,AKU PHC,clinic,False,67.01956,24.84199,4835,897,Karachi
+way/699318661,Sabz Sitara Alshifa Meternity Home,clinic,False,67.01777,24.84207,4835,895,Karachi
+way/699318663,Asma Medical Clinic,clinic,False,67.01835,24.84262,4834,896,Karachi
+way/700454069,,clinic,False,67.02029,24.84313,4833,898,Karachi
+way/700454071,Saddiqi Clinic,clinic,False,67.02035,24.84384,4832,898,Karachi
+way/712203644,Sindh Government Hospital New Karachi,hospital,True,67.07046,24.9731,4677,959,Karachi
+way/721099915,Benazir Shaheed ANF MATRC,hospital,True,66.98274,24.86794,4803,853,Karachi
+way/721305323,Sindh Services Hospital,hospital,True,67.01264,24.85816,4815,889,Karachi
+way/721520710,Eid Gah Maternity Home,hospital,True,67.01525,24.8605,4812,892,Karachi
+way/721520722,ISM Hospital,hospital,True,67.02386,24.86659,4805,903,Karachi
+way/721765588,Karachi Port Trust Hospital,hospital,True,66.98123,24.82683,4853,851,Karachi
+way/721765589,Karwan-e-Hayat Hospital,hospital,True,66.98248,24.82703,4853,853,Karachi
+way/721765590,Ziauddin Hospital - Keamari,hospital,True,66.98255,24.82581,4854,853,Karachi
+way/723892937,National Institute of Cardiovascular Diseases,hospital,True,67.04005,24.85266,4822,922,Karachi
+way/723893980,Cantonment General Hospital,hospital,True,67.04089,24.86103,4812,923,Karachi
+way/723897308,7th Day Adventist Hospital,hospital,True,67.02762,24.86617,4806,907,Karachi
+way/723899548,P.I.D.C. Medical Centre,clinic,False,67.02682,24.86407,4808,906,Karachi
+way/724176534,Parsi General Hospital,hospital,True,67.02854,24.86359,4809,908,Karachi
+way/732849330,Anklesaria Eye Hospital,hospital,True,67.0311,24.87261,4798,911,Karachi
+way/733437358,Zia Dental Care & Aesthetics,hospital,False,67.03213,24.83994,4837,913,Karachi
+way/734613339,Kamal Hospital,hospital,True,67.03321,24.85284,4822,914,Karachi
+way/734617514,Rafique Shaheed Hospital,hospital,True,67.00855,24.85151,4823,884,Karachi
+way/734623782,Skin Hospital,hospital,True,67.02472,24.86119,4812,904,Karachi
+way/734635651,South City Hospital,hospital,True,67.02239,24.81413,4868,901,Karachi
+way/740037015,Naval Central Surgery,hospital,True,67.03014,24.84637,4829,910,Karachi
+way/740039366,Karachi Police Hospital,hospital,True,67.01904,24.8668,4805,897,Karachi
+way/740128375,OMI Hospital,hospital,True,67.02628,24.86768,4804,906,Karachi
+way/758335388,Hope Hospital,hospital,True,67.03973,24.88058,4788,922,Karachi
+way/766673049,Parking Area,hospital,True,70.31614,28.419,542,4853,
+way/771280050,dr aijaz,hospital,True,67.06338,24.84912,4826,950,Karachi
+way/774899027,Bakht Bhari Hospital,hospital,True,67.07319,24.84372,4833,962,Karachi
+way/792355429,Gujrat Medical Centre,hospital,True,66.96761,24.90502,4759,835,Karachi
+way/792435384,Rashid Minhas Dispensery,hospital,True,67.00347,24.9327,4726,878,Karachi
+way/792435388,Al-Khidmat Hospital Orangi 5,hospital,True,67.00501,24.93804,4719,880,Karachi
+way/792435409,New Faiz Rehman Hospital,hospital,True,66.99619,24.92077,4740,869,Karachi
+way/797257211,Sobraj Maternity Hospital,hospital,True,67.01641,24.85802,4815,894,Karachi
+way/835694252,Aga Khan Maternity Center,hospital,True,67.03519,24.8834,4785,916,Karachi
+way/844084994,KMC Gizri Hospital,hospital,True,67.04731,24.81529,4867,931,Karachi
+way/874930240,Karachi Institute of Radiotherapy and Nuclear Medicine,hospital,True,67.14361,24.94792,4707,1046,Karachi
+way/874930241,Memon Medical Institute,hospital,True,67.14655,24.94512,4711,1050,Karachi
+way/880818361,Imam Zain-ul-Abedeen Hospital,hospital,True,67.02905,24.8997,4765,909,Karachi
+way/885333780,KMC Hospital,hospital,True,67.06193,24.85131,4823,948,Karachi
+way/895072671,Razia Omar Hospital,hospital,True,67.07368,24.92676,4733,962,Karachi
+way/895072672,Nazeer Hussain Medical Complex,hospital,True,67.07091,24.92818,4731,959,Karachi
+way/895072679,Trimax Hospital & Maternity Home,hospital,True,67.07186,24.9209,4740,960,Karachi
+way/895818327,Naimat Begum Hamdard University Hospital,hospital,True,67.02879,24.91247,4750,909,Karachi
+way/895818330,Abbasi Shaheed Hospital,hospital,True,67.02978,24.92053,4740,910,Karachi
+way/897731266,Sindh Government Hospital,hospital,True,68.38426,25.4037,4161,2535,Hyderabad
+way/897732848,Sindh Institute of Ophthalmology,hospital,True,68.36434,25.41235,4150,2511,Hyderabad
+way/897761171,Lady Dufferin Hospital,hospital,True,68.36898,25.38874,4179,2517,Hyderabad
+way/906766429,Dr Khalida Clinic,clinic,False,67.25098,24.91762,4744,1175,Karachi
+way/925596786,,hospital,True,68.63547,25.74669,3749,2837,Sanghar
+way/951733258,Consultant's Clinic,clinic,False,67.13485,24.92942,4730,1036,Karachi
+way/993569855,Ziauddin Hospital,hospital,True,67.00742,24.81756,4864,883,Karachi
+way/995214134,Defence Health Care Clinic DHC,hospital,True,67.08101,24.83868,4839,971,Karachi
+way/995452167,Imam Clinic,hospital,True,67.04723,24.94358,4713,931,Karachi
+way/1030324092,Government Hospital Sakrand,hospital,True,68.27797,26.13849,3279,2408,Nawabshah
+way/1118562789,bhitai dental,hospital,False,68.99953,25.50492,4039,3273,Mirpurkhas
+way/1128129427,Tehsil Head Quarter Hospital KhanPur,hospital,True,70.66138,28.64788,268,5268,
+way/1131472648,"Rescue 1122, Khanpur",hospital,True,70.66341,28.64682,269,5270,
+way/1137819003,,hospital,True,67.06556,24.77938,4910,953,
+way/1138284255,,clinic,False,67.07292,24.83156,4847,962,Karachi
+way/1144160044,,hospital,True,67.10734,24.82299,4857,1003,Karachi
+way/1144173764,Indus Hospital,hospital,True,67.11139,24.81659,4865,1008,Karachi
+way/1179894849,Isolation Hospital Airport Karachi,hospital,True,67.152,24.9141,4748,1056,Karachi
+way/1180384239,Government Hospital Qasimabad,hospital,True,68.33996,25.40952,4154,2482,Hyderabad
+way/1259326329,Amal Wasan BHU,hospital,False,68.42437,26.0439,3392,2583,Nawabshah
+relation/17336275,Liaquat National Hospital,hospital,True,67.06845,24.89312,4773,956,Karachi
+relation/17336276,Aga Khan University Hospital,hospital,True,67.07407,24.89278,4774,963,Karachi
+way/1278985319,Sindh Govt. hospital Rahi Goth,hospital,True,67.22602,24.81689,4865,1145,Karachi
+way/1286169266,Marine Academy Medical Centre,clinic,False,66.93113,24.86145,4811,791,Karachi
+way/1291911258,Umm-ul-Shifa Hospital,hospital,True,67.08229,24.85752,4816,973,Karachi
+way/1341823932,,hospital,True,68.64325,28.15476,859,2846,Jacobabad
+way/1342055612,,clinic,False,68.63723,28.15589,858,2839,Jacobabad
+way/1342370344,,hospital,True,68.64302,28.15547,858,2846,Jacobabad
+way/1354920243,"Civil Hospital, DMJ",hospital,True,68.20984,28.54281,394,2326,
+way/1385139474,Civil Hospital D A Yar,hospital,True,68.35036,28.37287,598,2494,
+way/1416765148,City Hospital Khairpur,hospital,True,68.75872,27.52686,1613,2984,Khairpur
+way/1444403254,Engro Hospital Daharki,clinic,False,69.68355,28.03787,1000,4094,Ghotki
+way/1481695070,,hospital,True,68.39051,26.2567,3137,2543,Nawabshah
+way/1481695674,Norin Cancer Hospital,hospital,True,68.34696,26.22105,3180,2490,Nawabshah
+way/1514661424,,hospital,True,70.41884,28.354,620,4977,
+way/1541547732,PHHI sarjan wari,hospital,False,67.61494,24.09018,5737,1612,Thatta
+way/1587229515,Baqai Hospital,hospital,True,67.09053,25.03049,4608,983,Karachi
+,Dadu,assumed,True,67.7805,26.72748,2572,1811,Dadu
+,Badin,assumed,True,68.84015,24.65517,5059,3082,Badin
+,Thul,assumed,True,68.77616,28.23653,761,3005,Jacobabad
+,Daharki,assumed,True,69.70306,28.05216,982,4118,Ghotki
+,Mirpur Mathelo,assumed,True,69.55216,28.02247,1018,3937,Ghotki
+,Moro,assumed,True,68.00244,26.66362,2649,2077,Naushehro Feroze
+,Shahdadkot,assumed,True,67.90812,27.8468,1229,1964,Qambar Shahdadkot
+,Kandhkot,assumed,True,69.18142,28.2449,751,3492,Kashmore
+,Mehar Taluka,assumed,True,67.82276,27.17974,2029,1861,Dadu
+,Ghotki,assumed,True,69.3151,28.00666,1037,3652,Ghotki
+,Mehrabpur,assumed,True,68.41713,27.10187,2123,2575,Khairpur
+,Pano Akil,assumed,True,69.11275,27.85582,1218,3409,Sukkur
+,Kot Diji,assumed,True,68.70936,27.34309,1833,2925,Khairpur
+,Matli,assumed,True,68.65894,25.04416,4592,2865,Badin
+,Sehwan,assumed,True,67.86256,26.4256,2934,1909,Jamshoro
+,Ratodero,assumed,True,68.28842,27.80072,1284,2420,Qambar Shahdadkot
+,Tando Jam,assumed,True,68.52962,25.42453,4136,2710,Hyderabad
+,Hussain Jam Unar,assumed,True,68.19187,26.25563,3138,2304,Nawabshah
+,Hala,assumed,True,68.42592,25.81587,3666,2585,Matiari
+,Johi,assumed,True,67.61142,26.69107,2616,1608,Dadu
+,Khanpur,assumed,True,68.72848,28.00031,1045,2948,Shikarpur
+,Tharu Shah,assumed,True,68.11885,26.9422,2314,2217,Naushehro Feroze
+,Jhudo,assumed,True,69.29678,24.96399,4688,3630,Mirpurkhas
+,Naushahro Feroze,town,True,68.11883,26.84005,2437,2217,Naushehro Feroze
+,Naudero,assumed,True,68.36003,27.66472,1447,2506,Qambar Shahdadkot
+,Samaro,assumed,True,69.39568,25.28374,4305,3749,Umerkot
+,Kashmore,assumed,True,69.58148,28.43229,526,3972,Kashmore
+,Thari Mirwah,town,True,68.61303,27.0697,2161,2810,Khairpur
+,Pir jo Goth,town,True,68.61841,27.59131,1535,2816,Khairpur
+,Madeji,town,True,68.45216,27.75454,1340,2617,Shikarpur
+,Badah,assumed,True,68.0135,27.33325,1845,2090,Qambar Shahdadkot
+,Naukot,town,True,69.40081,24.85808,4815,3755,Mirpurkhas
+,Bhit Shah,assumed,True,68.49416,25.80417,3680,2667,Matiari
+,Radhan,assumed,True,67.95121,27.17754,2032,2015,Dadu
+,Dokri,assumed,True,68.09676,27.37435,1796,2190,Qambar Shahdadkot
+,Mirpur Bathoro,assumed,True,68.258,24.72791,4972,2384,Thatta
+,Khairpur Nathan Shah,town,True,67.73479,27.09084,2136,1756,Dadu
+,Daulatpur,town,True,67.97278,26.50145,2843,2041,Naushehro Feroze
+,Khanpur Mahar,assumed,True,69.41199,27.84112,1236,3768,Ghotki
+,Garhi Yasin,town,True,68.51149,27.90588,1158,2688,Shikarpur
+,Tando Jan Muhammad,town,True,69.21487,25.07247,4558,3532,Mirpurkhas
+,Bhiria,town,True,68.19487,26.91034,2353,2308,Naushehro Feroze
+,Khangarh,town,True,69.4191,27.8689,1202,3777,Ghotki
+,Sujawal,assumed,True,68.0789,24.60338,5121,2169,Thatta
+,Sita Road,town,True,67.8467,27.04002,2197,1890,Dadu
+,Shaheed Fazil Rahu,assumed,True,68.53327,24.65037,5065,2714,Badin
+,Pacca Chang,town,True,68.36337,26.86891,2402,2510,Naushehro Feroze
+,Bhan,town,True,67.72167,26.55649,2777,1740,Dadu
+,Ubauro,town,True,69.72993,28.16461,847,4150,Ghotki
+,Chamber,town,True,68.81199,25.29283,4294,3048,Tando Allahyar
+,Daur,town,True,68.31817,26.45603,2898,2456,Nawabshah
+,Chelhar,assumed,True,69.9215,24.97676,4673,4380,Tharparkar
+,Karoondi,town,True,68.40806,26.89771,2368,2564,Naushehro Feroze
+,Behlani,town,True,68.34189,27.09682,2129,2484,Naushehro Feroze
+,Bandhi,town,True,68.29926,26.58691,2741,2433,Naushehro Feroze
+,Thari Mirwah,town,True,69.05073,25.30831,4275,3335,Mirpurkhas
+,PNWHS,town,True,67.44334,24.80986,4873,1406,Karachi
+,Chuhar Jamali,town,True,67.99321,24.39491,5371,2066,Thatta
+,Warah,town,True,67.79869,27.44877,1706,1832,Qambar Shahdadkot
+,Bozdar Wada,town,True,68.63621,27.18327,2025,2837,Khairpur
+,Bangul Dero,town,True,68.28019,27.72559,1374,2410,Qambar Shahdadkot
+,Kaloi,assumed,True,69.29407,24.6585,5055,3627,Tharparkar
+,Mirokhan,town,True,68.09054,27.76178,1331,2183,Qambar Shahdadkot
+,Shadi Palli,assumed,True,69.23304,25.52017,4021,3554,Sanghar
+,Halani,town,True,68.31397,27.08597,2142,2451,Naushehro Feroze
+,Hingorja,town,True,68.41546,27.20996,1993,2573,Khairpur
+,Bucheri,town,True,68.36378,26.35358,3021,2511,Nawabshah
+,Bakrani,town,True,68.18494,27.44681,1709,2296,Qambar Shahdadkot
+,Sobho Dero,town,True,68.39779,27.30515,1879,2551,Khairpur
+,Nooriabad,assumed,True,67.80814,25.16322,4449,1844,Jamshoro
+,Tando Qaiser,assumed,True,68.51606,25.38091,4188,2693,Hyderabad
+,Saeedabad,assumed,True,68.37348,25.96534,3487,2522,Matiari
+,Naserpur,assumed,True,68.61706,25.51874,4023,2814,Hyderabad
+,Pithoro,assumed,True,69.38742,25.50464,4039,3739,Umerkot
+,Tando Mir Ali,town,True,68.49517,27.08783,2140,2668,Khairpur
+,Chak,town,True,68.83321,27.8588,1214,3074,Shikarpur
+,Kumb,town,True,68.6142,27.30091,1884,2811,Khairpur
+,Dhamrah,town,True,68.25063,27.6528,1462,2375,Qambar Shahdadkot
+,Setharja,town,True,68.48022,27.20184,2003,2650,Khairpur
+,Bhiria Road,town,True,68.28034,26.88925,2378,2410,Naushehro Feroze
+,Phulji Station,town,True,67.78745,26.86168,2411,1819,Dadu
+,Wikia Sangi,town,True,68.22156,27.66773,1444,2340,Qambar Shahdadkot
+,Tando Ghulam Hyder,town,True,68.67702,24.96723,4684,2886,Badin
+,Sinjhoro,town,True,68.80777,26.03256,3406,3043,Sanghar
+,Bakhshapur,town,True,69.36518,28.37812,591,3712,Kashmore
+,Mithiani,town,True,67.98045,26.86972,2401,2051,Naushehro Feroze
+,Landhi,town,True,69.15198,25.31277,4270,3456,Mirpurkhas
+,Salehpat,assumed,True,69.04493,27.5201,1621,3328,Sukkur
+,Salehpat,town,True,69.04493,27.5201,1621,3328,Sukkur
+,Gaji Khuhawar,town,True,67.8074,27.36072,1812,1843,Qambar Shahdadkot
+,Jati,town,True,68.26781,24.35335,5421,2395,Thatta
+,Nabisar Road,assumed,True,69.5195,25.03839,4599,3897,Umerkot
+,Nagarparkar,town,True,70.7551,24.35792,5415,5380,Tharparkar
+,Tangwani,town,True,68.99839,28.2786,711,3272,Kashmore
+,Jam Nawaz Ali,town,True,68.85782,25.78526,3703,3103,Sanghar
+,Phul,town,True,68.1643,26.74366,2553,2271,Naushehro Feroze
+,Jhol,town,True,68.8887,25.95929,3494,3140,Sanghar
+,Diplo,town,True,69.58717,24.46615,5286,3979,Tharparkar
+,Khan Wahan,town,True,68.29245,27.17744,2032,2425,Khairpur
+,Ahmed Pur,town,True,68.55284,27.55797,1575,2737,Khairpur
+,Berani,town,True,68.8063,25.78663,3701,3042,Sanghar
+,Jarwar,town,True,69.52061,27.91554,1146,3899,Ghotki
+,Sann,town,True,68.13356,26.03753,3400,2234,Nawabshah
+,Jam Sahib,town,True,68.63095,26.29618,3090,2831,Nawabshah
+,Piyari Lund,town,True,68.79984,25.55374,3981,3034,Tando Allahyar
+,Bulri Shah Karim,town,True,68.3308,24.8637,4809,2471,Tando Muhammad Khan
+,Choondiko,town,True,68.95974,27.16259,2050,3226,Khairpur
+,Thana Bulla Khan,assumed,True,67.83567,25.36126,4211,1877,Jamshoro
+,Manjhand,town,True,68.23695,25.90859,3555,2358,Jamshoro
+,Dando,town,True,68.76294,24.9737,4677,2990,Badin
+,,town,True,68.68488,25.87452,3596,2896,Sanghar
+,Khadro,town,True,68.71723,26.14806,3267,2935,Sanghar
+,Rahu Abad,town,True,69.38935,25.34981,4225,3741,Umerkot
+,Dabhri,town,True,69.56211,24.5462,5190,3949,Tharparkar
+,68 موری,town,True,68.53581,26.33003,3049,2717,Nawabshah
+,Keti Bandar,town,True,67.4511,24.14388,5672,1415,Thatta
+,Dahli,town,True,70.51222,25.47127,4079,5089,Tharparkar
+,Wahi Pandhi,town,True,67.37125,26.66285,2650,1320,Dadu

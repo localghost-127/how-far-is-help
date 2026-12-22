@@ -1,0 +1,1891 @@
+site,cell,type,name,lon,lat,district
+0,29977135,clinic,Tania Clinic,67.0567,24.895,Karachi
+1,8805570,clinic,,68.8442,27.7033,Sukkur
+2,15282477,clinic,Agha Khan Medical Laboratory,68.1225,26.8442,Naushehro Feroze
+3,30014904,clinic,PAF Hospital Faisal,67.1158,24.89,Karachi
+4,30511162,clinic,Dr. Asad,67.0333,24.8242,Karachi
+5,9747935,clinic,,68.7733,27.5783,Khairpur
+6,17336265,clinic,,67.495,26.5717,Dadu
+7,30555131,clinic,BMI Physio,67.0233,24.8183,Karachi
+8,29995953,clinic,Wazeer Patti Wala,67.0308,24.8925,Karachi
+9,29794897,clinic,Karachi X-ray,67.0308,24.9192,Karachi
+10,30065245,clinic,Dr Mehdi A Manji Laboratory,67.18,24.8833,Karachi
+11,29725788,clinic,Lab Test Clinical Laboratory,67.0342,24.9283,Karachi
+12,29631561,clinic,Dr Essa Laboratory & Diagnostic Centre,67.0492,24.9408,Karachi
+13,30165982,clinic,Saima Clinic,67.3542,24.87,Karachi
+14,30178548,clinic,City Medical Centre,67.3542,24.8683,Karachi
+15,30159721,clinic,Alkhidmat Fareeda Yaqoob,67.3725,24.8708,Karachi
+16,29694445,clinic,Ahmed AttariMedical Store,67.0942,24.9325,Karachi
+17,29443088,clinic,A To Z Clinic,67.0633,24.9658,Karachi
+18,29625277,clinic,Florence Medical Centre,67.0483,24.9417,Karachi
+19,28984509,clinic,Maymar Dental Care Center,67.13,25.0267,Karachi
+20,30605388,clinic,Ali Clinic,67.0175,24.8117,Karachi
+21,29870384,clinic,Ali Clinic,67.1067,24.9092,Karachi
+22,29870385,clinic,Mahtab Clinic,67.1075,24.9092,Karachi
+23,29876668,clinic,Madina Medical Store,67.1075,24.9083,Karachi
+24,29876669,clinic,Naveed Hijama Clinic,67.1083,24.9083,Karachi
+25,30573978,clinic,Al-Hayat Clinic,67.0217,24.8158,Karachi
+26,29876647,clinic,Bilal Hijama Clinic,67.09,24.9083,Karachi
+27,29908051,clinic,Rameez Clinic,67.0808,24.9042,Karachi
+28,29964738,clinic,Imam Clinic,67.1975,24.8967,Karachi
+29,29983585,clinic,Ain-Dental Clinic,67.1958,24.8942,Karachi
+30,30008719,clinic,Shahid Clinic,67.1975,24.8908,Karachi
+31,30077827,clinic,Rashid Clinic,67.1933,24.8817,Karachi
+32,30077770,clinic,Al-Mansoor Clininc,67.1458,24.8817,Karachi
+33,30404472,clinic,Orionomni Car Clinic,67.1342,24.8383,Karachi
+34,30241112,clinic,Star Charitable Clinic,67.1325,24.86,Karachi
+35,30259967,clinic,Star Charitable Clinic,67.1375,24.8575,Karachi
+36,30643139,clinic,Agha Khan Laboratory,67.0617,24.8067,Karachi
+37,30586602,clinic,Chughtai Laboratory,67.07,24.8142,Karachi
+38,30140507,clinic,Najum Clinic,67.0683,24.8733,Karachi
+39,29801301,clinic,Cure Clinic,67.1317,24.9183,Karachi
+40,30385536,clinic,Agha Khan Collection Services,67.0617,24.8408,Karachi
+41,30083955,clinic,Neuro Care,67.0642,24.8808,Karachi
+42,30555151,clinic,Medical Health Care Services- Zamzama,67.04,24.8183,Karachi
+43,30109087,clinic,Sindhlab,67.0642,24.8775,Karachi
+44,30027407,clinic,The Dow Clinical & Research Laboratory,67.0633,24.8883,Karachi
+45,30014842,clinic,Kara Medical Clinic,67.0642,24.89,Karachi
+46,30592807,clinic,National Aids Centre,67.005,24.8133,Karachi
+47,30071410,clinic,Tahir Medical Centre,67.0817,24.8825,Karachi
+48,30127961,clinic,Foot Comfort Service,67.085,24.875,Karachi
+49,30071420,clinic,Dr. Pirzada Vet Clinic (Animal Centre),67.09,24.8825,Karachi
+50,30479768,clinic,Dr Taj Medical & Diagnostic Centre,67.0508,24.8283,Karachi
+51,30423245,clinic,Life Care Consultant Clinics,67.0708,24.8358,Karachi
+52,30460939,clinic,Sunset Poly Clinic,67.0675,24.8308,Karachi
+53,30197002,clinic,OSP Karachi,67.025,24.8658,Karachi
+54,30178161,clinic,Advanced Radiology Clinic,67.0317,24.8683,Karachi
+55,30058812,clinic,HIJAMA CLINIC,67.055,24.8842,Karachi
+56,30636830,clinic,Medi Life Clinics,67.04,24.8075,Karachi
+57,30630546,clinic,Healing Hands,67.0392,24.8083,Karachi
+58,30555152,clinic,The Psychiatric Clinic- Zamzama,67.0408,24.8183,Karachi
+59,30574003,clinic,The Skin Tronic Clinic- Zamzama,67.0425,24.8158,Karachi
+60,26441316,clinic,Awami Clinic And Maternity Home,68.315,25.3642,Jamshoro
+61,25681558,clinic,Abdul Rafay Clinic,68.7192,25.465,Tando Allahyar
+62,25756957,clinic,Dr Rano Mal Clinic,68.7217,25.455,Tando Allahyar
+63,25744389,clinic,Hafeez Medical Center,68.72,25.4567,Tando Allahyar
+64,25719256,clinic,Sawera Clinic,68.7192,25.46,Tando Allahyar
+65,25706694,clinic,Haris Clinic,68.7225,25.4617,Tando Allahyar
+66,28263654,clinic,Habib Clinic & Maternity Home,68.5383,25.1225,Hyderabad
+67,28257375,clinic,Shafia Clinic And Maternity Home,68.5417,25.1233,Hyderabad
+68,28301349,clinic,Bismillah Clinic & Maternity Home,68.5358,25.1175,Hyderabad
+69,28238523,clinic,Najeeb Clinic And Maternity Home,68.5392,25.1258,Hyderabad
+70,28232238,clinic,Fahad Jabbar Ultrasound and Clinic,68.5375,25.1267,Hyderabad
+71,28213394,clinic,Sadat Clinic And Maternity Home,68.5417,25.1292,Hyderabad
+72,25348917,clinic,Ali clinic Dr. Zafar Shaikh,69.0175,25.5092,Mirpurkhas
+73,25323785,clinic,Khan clinic,69.0175,25.5125,Mirpurkhas
+74,25273516,clinic,Dr. Shoaib Anwar,69.0133,25.5192,Mirpurkhas
+75,25273515,clinic,Dr. Bahadur,69.0125,25.5192,Mirpurkhas
+76,25304936,clinic,M.M Medical Center Dr. Rana C. Rathore,69.0175,25.515,Mirpurkhas
+77,30335266,clinic,Basic Health Unit,67.0567,24.8475,Karachi
+78,30172065,clinic,baji house,67.1875,24.8692,Karachi
+79,29286015,clinic,Agha Khan Laboratory Collection Point,67.065,24.9867,Karachi
+80,29059903,clinic,AKU Laboratory,67.1283,25.0167,Karachi
+81,29480786,clinic,Qureshi Health Center,67.0633,24.9608,Karachi
+82,30096521,clinic,EYELAND Eye clinic,67.0642,24.8792,Karachi
+83,29807570,clinic,Dr. Khalid Bhatti Eye and Consulting Clinic,67.12,24.9175,Karachi
+84,29600123,clinic,Nashad Medical Centre,67.03,24.945,Karachi
+85,29637805,clinic,Faraz Homeopathic Store,67.0167,24.94,Karachi
+86,29631516,clinic,Marie Stopes Society Clinic,67.0117,24.9408,Karachi
+87,29625222,clinic,Ansari Medical Center,67.0025,24.9417,Karachi
+88,29543543,clinic,Tawakel Medical Cenyer,67.0025,24.9525,Karachi
+89,29386451,clinic,Inayat Medical Center,66.9883,24.9733,Karachi
+90,29574936,clinic,Hajama Center,66.9842,24.9483,Karachi
+91,30404559,clinic,The New Revival Kainat Clinic Maternity Home,67.2067,24.8383,Karachi
+92,30410854,clinic,Nawab Medical Complex,67.2167,24.8375,Karachi
+93,30423445,clinic,Bilqees Sultan Medical Centre,67.2375,24.8358,Karachi
+94,29631598,clinic,Al-Murtaza Homeopathic,67.08,24.9408,Karachi
+95,29725824,clinic,Hakim Saeed Dawa Khana,67.0642,24.9283,Karachi
+96,29832680,clinic,Mufeed e Aam Dawakhana,67.1017,24.9142,Karachi
+97,29845158,clinic,Hamdard Foundation Pakistan,67.0283,24.9125,Karachi
+98,30228421,clinic,Dr Anthony Clinic,67.0283,24.8617,Karachi
+99,29725825,clinic,Dow Lab,67.065,24.9283,Karachi
+100,29763516,clinic,Shamim Clinic Maternity Home,67.0592,24.9233,Karachi
+101,29788614,clinic,Dr. Ehsanullah Lab,67.0308,24.92,Karachi
+102,29876565,clinic,Shahroon Homes Clinic,67.0217,24.9083,Karachi
+103,30580262,clinic,Galaxy Pharma,67.0225,24.815,Karachi
+104,29876574,clinic,Subhan Medical Clinic,67.0292,24.9083,Karachi
+105,29549895,clinic,Ameen Medical & Dental Center,67.06,24.9517,Karachi
+106,29952051,clinic,Dr.Saeed Diabetes Clinic & Foot Care Center,67.0967,24.8983,Karachi
+107,29575033,clinic,Hammad Dental Care,67.065,24.9483,Karachi
+108,30435766,clinic,Agha Khan Laboratory,67.0333,24.8342,Karachi
+109,30058783,clinic,Aziz Medicare,67.0308,24.8842,Karachi
+110,30586546,clinic,Infinity Eye Care Centre,67.0233,24.8142,Karachi
+111,30586545,clinic,Husaini Blood Bank,67.0225,24.8142,Karachi
+112,30014905,clinic,EYE SPECIALIST DR ARSALAN FAROOQ,67.1167,24.89,Karachi
+113,29706944,clinic,Burhani Blood Bank,67.0383,24.9308,Karachi
+114,29908049,clinic,Shahzad Eye Hospital,67.0792,24.9042,Karachi
+115,29908048,clinic,Ahmed Eye Clinic,67.0783,24.9042,Karachi
+116,30121615,clinic,Abbas Clinic,67.0325,24.8758,Karachi
+117,29612831,clinic,Poly Clinic /  Abdali Poly Clinic;Poly Clinic,67.1483,24.9433,Karachi
+118,29750955,clinic,Adeel Welfare Clinic,67.0633,24.925,Karachi
+119,29744674,clinic,Dr. Essa Laboratory,67.065,24.9258,Karachi
+120,30429525,clinic,AORC - Advance Orthopedic & Reconstructive Clinic,67.0683,24.835,Karachi
+121,30731106,clinic,"Aesthetic Life Clinics (Dental, Dermal & Cosmetic)",67.0658,24.795,Karachi
+122,29750988,clinic,Afroz Medical Centre,67.0908,24.925,Karachi
+123,29059905,clinic,Husaini Blood Bank,67.13,25.0167,Karachi
+124,29914338,clinic,Agha Herbal Clinic,67.0842,24.9033,Karachi
+125,29820032,clinic,Ahmed Dental Clinic,67.0333,24.9158,Karachi
+126,29832525,clinic,Al Noor Homeo Clinic And Store,66.9725,24.9142,Karachi
+127,29838842,clinic,Ahsan Clinic,67.0008,24.9133,Karachi
+128,30272380,clinic,Al Basit Optical,67.01,24.8558,Karachi
+129,30065131,clinic,Al Fatima Clinic & Maternity Home,67.085,24.8833,Karachi
+130,29882921,clinic,DOW Lab Test.,67.0825,24.9075,Karachi
+131,29593896,clinic,Ansari Homeopathic Clinic,67.0767,24.9458,Karachi
+132,29600179,clinic,Imran Homeopathic Store,67.0767,24.945,Karachi
+133,29813820,clinic,Azra Clinic,67.0925,24.9167,Karachi
+134,29744708,clinic,Ali Clinic,67.0933,24.9258,Karachi
+135,29732002,clinic,Ali Clinic,66.9767,24.9275,Karachi
+136,29618955,clinic,Ali Clinic,67.0158,24.9425,Karachi
+137,30071344,clinic,Piyar Ali Momin Clinic,67.0267,24.8825,Karachi
+138,30115316,clinic,"Ali Clinic, Dr. Ahmed",67.0192,24.8767,Karachi
+139,30492310,clinic,Jivani Clinic,67.0308,24.8267,Karachi
+140,30479761,clinic,Ali Clinic,67.045,24.8283,Karachi
+141,30454664,clinic,Alkhairy's Hospital,67.0742,24.8317,Karachi
+142,30555229,clinic,Umeed Maternity Home,67.105,24.8183,Karachi
+143,30134177,clinic,Momin Medical Centre & Maternity Home,67.0292,24.8742,Karachi
+144,30159307,clinic,Leo Medicos,67.0275,24.8708,Karachi
+145,30071531,clinic,Dow Lab Collection Center,67.1825,24.8825,Karachi
+146,30159261,clinic,Al Noor Clinic,66.9892,24.8708,Karachi
+147,29801097,clinic,Al Shahfa Optical Centre,66.9617,24.9183,Karachi
+148,29675648,clinic,Al Shifa Medical and Welfare Clinic,67.1375,24.935,Karachi
+149,29267205,clinic,Al Shifa Maternity Home,67.0975,24.9892,Karachi
+150,30530056,clinic,Alshifa Clinic,67.0708,24.8217,Karachi
+151,30592886,clinic,Dar Al Shifa Medical & Dental Center,67.0708,24.8133,Karachi
+152,30297496,clinic,Al-Shifa Poly Clinic & Ultrasound Center,66.9967,24.8525,Karachi
+153,29600091,clinic,Al Shifa Medical Center,67.0033,24.945,Karachi
+154,29970860,clinic,Al Shifa Clinic,67.0633,24.8958,Karachi
+155,30366673,clinic,DSRA Medical Centre,67.05,24.8433,Karachi
+156,30643138,clinic,Alvi Dental Hospital DHA,67.0608,24.8067,Karachi
+157,29386546,clinic,Ansari Eye Hospital,67.0675,24.9733,Karachi
+158,29386547,clinic,Sunny Medical Haroon Palaza,67.0683,24.9733,Karachi
+159,29537349,clinic,Anwar Homeo Clinic,67.0767,24.9533,Karachi
+160,30184406,clinic,Kanza Anwar Clinic,67.0,24.8675,Karachi
+161,30580295,clinic,Dr Anwar Clinic,67.05,24.815,Karachi
+162,30128016,clinic,Anwar Clinic & Hospital,67.1308,24.875,Karachi
+163,29744633,clinic,Aziz Medical Centre,67.0308,24.9258,Karachi
+164,30083962,clinic,Asif Eye Hospital,67.07,24.8808,Karachi
+165,29135240,clinic,Ayesha Clinic,67.0792,25.0067,Karachi
+166,30303886,clinic,Azam Medical Centre,67.0858,24.8517,Karachi
+167,30266320,clinic,Aziz Medical Centre,67.1958,24.8567,Karachi
+168,30517578,clinic,Sindh Lab,67.1442,24.8233,Karachi
+169,30517575,clinic,Kashaf Dental Clinic,67.1417,24.8233,Karachi
+170,30109116,clinic,Dr. Salman's Orthodontic & Dental Implantology Centre,67.0883,24.8775,Karachi
+171,30668275,clinic,Aesthetic Shape,67.065,24.8033,Karachi
+172,30699667,clinic,Dar-ul-Shifa,67.0458,24.7992,Karachi
+173,30492317,clinic,Dental Care Centre,67.0367,24.8267,Karachi
+174,29914333,clinic,Dr. Hilal Akhtar Mahpuri,67.08,24.9033,Karachi
+175,30555150,clinic,Dr. Mitha's Dental Practice,67.0392,24.8183,Karachi
+176,29914329,clinic,Dr. Mudassir Dental Clinic,67.0767,24.9033,Karachi
+177,30561434,clinic,Dr. Rafiq Tareen Skin Clinic,67.04,24.8175,Karachi
+178,29619052,clinic,Dr. Shouket Dental Clinic,67.0967,24.9425,Karachi
+179,30322735,clinic,Essa Laboratory & Diagnostic Centre,67.0858,24.8492,Karachi
+180,30071487,clinic,Essa Laboratory & Diagnostic Centre,67.1458,24.8825,Karachi
+181,30065204,clinic,Essa Laboratory & Diagnostic Centre,67.1458,24.8833,Karachi
+182,29851556,clinic,Essa Laboratory & Diagnostic Centre,67.1242,24.9117,Karachi
+183,30077669,clinic,Essa Laboratory & Diagnostic Centre,67.0617,24.8817,Karachi
+184,30090239,clinic,Eye Watch,67.065,24.88,Karachi
+185,29650473,clinic,Dr. Essa Laboratory & Diagnostic Centre,67.1017,24.9383,Karachi
+186,29788692,clinic,Hafeez Clinic & Dental Surgery,67.0958,24.92,Karachi
+187,30661952,clinic,R5 Aesthetics & Healthcare,67.0317,24.8042,Karachi
+188,29757255,clinic,Ilyas Clinic,67.0775,24.9242,Karachi
+189,29939403,clinic,Masomeen Medical,67.0283,24.9,Karachi
+190,29763440,clinic,IMTIAZ EYE CARE,66.9958,24.9233,Karachi
+191,29763532,clinic,Dr. Javed Homeo Clinic,67.0725,24.9233,Karachi
+192,29493351,clinic,Junaid Clinic & Medical Store,67.0625,24.9592,Karachi
+193,29499633,clinic,Dr.Arsalan Siddiqi,67.0617,24.9583,Karachi
+194,29838993,clinic,Kashif Dental Clinic,67.1267,24.9133,Karachi
+195,29813749,clinic,Khalid Eye Clinic,67.0333,24.9167,Karachi
+196,30517479,clinic,Khizar Eye Clinic And Optic,67.0617,24.8233,Karachi
+197,30178099,clinic,MSF Clinic,66.98,24.8683,Karachi
+198,30586544,clinic,Laser Inn Aesthetic Hair Transplant Karachi,67.0217,24.8142,Karachi
+199,30498595,clinic,Laser Vision Centre,67.0325,24.8258,Karachi
+200,30517447,clinic,Laserline Cosmoderma Clinic,67.035,24.8233,Karachi
+201,29009655,clinic,Dr. Sameer Qureshi & Associates,67.1417,25.0233,Karachi
+202,29707086,clinic,"Hijama Clinic, Abdul Rafay Qureshi, A-251, Architect Engineers Society, Gulistan E Jouhar",67.1567,24.9308,Karachi
+203,30649388,clinic,Mahar Medical Center,67.0333,24.8058,Karachi
+204,30561414,clinic,Manzoor Hair Transplant,67.0233,24.8175,Karachi
+205,29889237,clinic,Maqsood Eye Hospital,67.11,24.9067,Karachi
+206,30040087,clinic,Matab Hamdard,67.1583,24.8867,Karachi
+207,30530013,clinic,Medilink,67.035,24.8217,Karachi
+208,30203277,clinic,Mehrun Nisa Eye Clinic,67.0183,24.865,Karachi
+209,29788685,clinic,Messiah Clinic,67.09,24.92,Karachi
+210,29989671,clinic,Mother Child Care,67.0317,24.8933,Karachi
+211,29688133,clinic,Dr Muslim Eye Care Hospital,67.07,24.9333,Karachi
+212,30291268,clinic,National Institute of Child Health (NICH),67.0425,24.8533,Karachi
+213,30592824,clinic,Dr. Jehangir Shah,67.0192,24.8133,Karachi
+214,30555135,clinic,Park View Clinic,67.0267,24.8183,Karachi
+215,29650450,clinic,Mansoora Homeopathic Clinic,67.0825,24.9383,Karachi
+216,29738394,clinic,Sana Clinic,67.0675,24.9267,Karachi
+217,30391933,clinic,Sarwat Clinic,67.1567,24.84,Karachi
+218,30228480,clinic,Dr Shahid Raza,67.0775,24.8617,Karachi
+219,30272601,clinic,Shahid Clinic,67.1942,24.8558,Karachi
+220,30228414,clinic,Shahrukh Clinic,67.0225,24.8617,Karachi
+221,30511167,clinic,Lasersoft-the Skin Clinic,67.0375,24.8242,Karachi
+222,29738389,clinic,Skin Care Centre,67.0633,24.9267,Karachi
+223,29807511,clinic,Dr. Javed Clinic,67.0708,24.9175,Karachi
+224,30699670,clinic,Smile Point Dentistry,67.0483,24.7992,Karachi
+225,30454656,clinic,The Dental Art & Surgery,67.0675,24.8317,Karachi
+226,29700687,clinic,Taj Eye Hospital,67.06,24.9317,Karachi
+227,30580255,clinic,Transform,67.0167,24.815,Karachi
+228,29311168,clinic,Zehra Clinic,67.0825,24.9833,Karachi
+229,30065271,clinic,Al Zehra Clinic,67.2017,24.8833,Karachi
+230,30404530,clinic,Fouzia Clinic,67.1825,24.8383,Karachi
+231,30429656,clinic,Landhi Polyclinic,67.1775,24.835,Karachi
+232,30429655,clinic,Dr Mrs.Hameeda,67.1767,24.835,Karachi
+233,30442221,clinic,doctor ansari clicnic,67.1767,24.8333,Karachi
+234,30454781,clinic,Abbasi Clinic,67.1717,24.8317,Karachi
+235,30473479,clinic,Dr. Rajesh Clinic,67.0458,24.8292,Karachi
+236,30473478,clinic,Dr.Naval And Dr.Shahnaz Clinic,67.045,24.8292,Karachi
+237,30505050,clinic,Rais Clinic Dr Toqeer Ahmed,67.1758,24.825,Karachi
+238,30410821,clinic,Landhi 3 Dispensary Landhi Town,67.1892,24.8375,Karachi
+239,29663041,clinic,Fahad Poly Clinic,67.1033,24.9367,Karachi
+240,29656757,clinic,Aga Khan University Hospital Medical Centre,67.1025,24.9375,Karachi
+241,30511295,clinic,Dow Lab Collection Centre,67.1442,24.8242,Karachi
+242,29562469,clinic,Qasmi Dawakhana,67.0667,24.95,Karachi
+243,30014841,clinic,Dilshad Clinc - Chandni Chowk,67.0633,24.89,Karachi
+244,29568724,clinic,Dr Farida's Clinic,67.0433,24.9492,Karachi
+245,30567717,clinic,Mall Physiotherapy Clinic - Zamzama,67.04,24.8167,Karachi
+246,30165597,clinic,SSGC City Clinic,67.0333,24.87,Karachi
+247,30171884,clinic,Dr Liaqat Rana Clinic,67.0367,24.8692,Karachi
+248,30153044,clinic,Aga Khan Laboratory,67.0442,24.8717,Karachi
+249,29367702,clinic,J.O Clinic,67.0717,24.9758,Karachi
+250,30165610,clinic,Dr Sabri Clinic,67.0442,24.87,Karachi
+251,29675574,clinic,Aga Khan Dispensary Salimabad,67.0758,24.935,Karachi
+252,30058824,clinic,Dr Shamnam Cassim,67.065,24.8842,Karachi
+253,30083954,clinic,Elegance Plastic Surgery Clinic,67.0633,24.8808,Karachi
+254,30077671,clinic,Elegance Hair Transplant Karachi,67.0633,24.8817,Karachi
+255,30052541,clinic,Hamdard Matab Clinic,67.065,24.885,Karachi
+256,29625237,clinic,Dr. Zahid Pharmacy,67.015,24.9417,Karachi
+257,29631518,clinic,Sajid Clinic,67.0133,24.9408,Karachi
+258,29926879,clinic,Sina Old Sabzi Mandi Clinic,67.0633,24.9017,Karachi
+259,30109086,clinic,The Aga Khan University Hospital Laboratory,67.0633,24.8775,Karachi
+260,29870325,clinic,CDGK Clinic,67.0575,24.9092,Karachi
+261,30153221,clinic,Faizan Homeo Clinic,67.1917,24.8717,Karachi
+262,29656707,clinic,Dr.Jay's Remedy,67.0608,24.9375,Karachi
+263,29543541,clinic,Khawaja Garib Nawz Dispensary,67.0008,24.9525,Karachi
+264,29562453,clinic,Agha Khan Laboratory,67.0533,24.95,Karachi
+265,29625315,clinic,KAMAL DENTAL SURGERY,67.08,24.9417,Karachi
+266,31121497,clinic,Gujjo Dispensary,67.77,24.7433,Thatta
+267,30153005,clinic,Ghusia Clinic,67.0117,24.8717,Karachi
+268,29505898,clinic,Noor Clinic,67.0467,24.9575,Karachi
+269,26812067,clinic,Shabnam Clinic,68.36,25.315,Hyderabad
+270,8786715,clinic,Dawood Clinic,68.8392,27.7058,Sukkur
+271,26347147,clinic,Hali Clinic,68.3783,25.3767,Hyderabad
+272,8830705,clinic,Al Rehman Maternity Home,68.8467,27.7,Sukkur
+273,26221436,clinic,Agha Khan Laboratory Collection Unit,68.3358,25.3933,Hyderabad
+274,29706909,clinic,,67.0092,24.9308,Karachi
+275,17305425,clinic,Rural health center,67.9742,26.5758,Naushehro Feroze
+276,26278037,clinic,Seeja Clinic,68.3808,25.3858,Hyderabad
+277,26278020,clinic,Homeopathic Clinic,68.3667,25.3858,Hyderabad
+278,26221469,clinic,Cosmetic Laser Centre,68.3633,25.3933,Hyderabad
+279,26171210,clinic,Liaquat University Hospital,68.3675,25.4,Hyderabad
+280,26120948,clinic,Shakeel Dental,68.3692,25.4067,Hyderabad
+281,11984360,clinic,JAVED MEDICAL CENTER,68.5042,27.2817,Khairpur
+282,8950174,clinic,Aliwahan Rohri,68.9233,27.6842,Sukkur
+283,30442095,clinic,Hamdard Dawakhana,67.0717,24.8333,Karachi
+284,29945879,clinic,Ajmeri Herbal Cancer Dawakhana & Research Centre,67.1892,24.8992,Karachi
+285,30102903,clinic,Asim Clinic & Maternity Home,67.1467,24.8783,Karachi
+286,26234047,clinic,Abbas Clinic And Maternity Home,68.3733,25.3917,Hyderabad
+287,30115506,clinic,Zia Clinic,67.1775,24.8767,Karachi
+288,29832705,clinic,Sana Medical Centre,67.1225,24.9142,Karachi
+289,29876682,clinic,Al-Madina Medical Center,67.1192,24.9083,Karachi
+290,29813788,clinic,Al Haq Clinic,67.0658,24.9167,Karachi
+291,29820062,clinic,Suriya Medical Center,67.0583,24.9158,Karachi
+292,26491627,clinic,Bilal Clinic,68.3542,25.3575,Hyderabad
+293,29732063,clinic,Shahan Dawakhana,67.0275,24.9275,Karachi
+294,29870328,clinic,Aga Khan University Hospital Medical Centre Garibabad Karachi,67.06,24.9092,Karachi
+295,29945681,clinic,Feroza Clinic,67.0242,24.8992,Karachi
+296,29637856,clinic,Huda Homeo Clinic 3.0·2 reviews,67.0592,24.94,Karachi
+297,25191814,clinic,Dr. Iqbal Pathan,68.9942,25.53,Mirpurkhas
+298,27039321,clinic,Al Hamza Clinic,69.2483,25.285,Mirpurkhas
+299,25191834,clinic,Dr. Suleman Jinji,69.0108,25.53,Mirpurkhas
+300,25216971,clinic,Dr. Capt. Aijaz Laghari,69.015,25.5267,Mirpurkhas
+301,27026754,clinic,Dr. Nazim Paracha,69.2475,25.2867,Mirpurkhas
+302,29995981,clinic,Aga Khan Laboratory PIB Collection Point,67.0542,24.8925,Karachi
+303,30121656,clinic,Karachi Laboratory,67.0667,24.8758,Karachi
+304,25198130,clinic,Dr. Zia ul Baaqi Ansari,69.0217,25.5292,Mirpurkhas
+305,25198128,clinic,Dr. M. Faisal Khan;Dr. Yasmeen Aziz,69.02,25.5292,Mirpurkhas
+306,25173003,clinic,,69.0258,25.5325,Mirpurkhas
+307,25216950,clinic,Dr. Mohan Lal,68.9975,25.5267,Mirpurkhas
+308,25323786,clinic,Dr. Tabinda Ashraf,69.0183,25.5125,Mirpurkhas
+309,25179284,clinic,Dr. Hameer Chand,69.0242,25.5317,Mirpurkhas
+310,25223254,clinic,Dr. Rafia Manthar,69.015,25.5258,Mirpurkhas
+311,25172991,clinic,Dr. Naheed Naz,69.0158,25.5325,Mirpurkhas
+312,25091320,clinic,,69.0225,25.5433,Mirpurkhas
+313,25223253,clinic,Dr. Mohammad Khan Panhwar,69.0142,25.5258,Mirpurkhas
+314,25273514,clinic,Dr. Imran Khan Shirani,69.0117,25.5192,Mirpurkhas
+315,25179275,clinic,Dr. Masoom Clinic,69.0167,25.5317,Mirpurkhas
+316,25298642,clinic,Dr. M. A. Khan,69.0083,25.5158,Mirpurkhas
+317,25317494,clinic,Naveen Clinic Dr. Balchand Motiani,69.0108,25.5133,Mirpurkhas
+318,25198129,clinic,Dr. Lata Kamal,69.0208,25.5292,Mirpurkhas
+319,25179265,clinic,Raheela Soomro,69.0083,25.5317,Mirpurkhas
+320,30247257,clinic,Dental store feroze,67.0175,24.8592,Karachi
+321,22955526,clinic,Dr. Mohan lal,69.3775,25.8267,Sanghar
+322,25914385,clinic,Dr. GangaRam,69.0158,25.4342,Mirpurkhas
+323,25914384,clinic,PPHI,69.015,25.4342,Mirpurkhas
+324,22955527,clinic,Dr. Khushi Ram,69.3783,25.8267,Sanghar
+325,22949244,clinic,Dr. Gori Amar,69.3783,25.8275,Sanghar
+326,25248390,clinic,Dr. Zakaria Rao,69.0183,25.5225,Mirpurkhas
+327,22949245,clinic,Dilip bachani,69.3792,25.8275,Sanghar
+328,22949237,clinic,Dr. Ameen Bhayo,69.3725,25.8275,Sanghar
+329,28025586,clinic,Dr. Rafiq Khara,69.11,25.1542,Mirpurkhas
+330,28013022,clinic,Dr. Sarfaraaz Ahmad,69.1117,25.1558,Mirpurkhas
+331,28013021,clinic,Mushtaque,69.1108,25.1558,Mirpurkhas
+332,28013017,clinic,Dr. Narain Das Lohana,69.1075,25.1558,Mirpurkhas
+333,28019303,clinic,Dr Ahmad Nawaz,69.11,25.155,Mirpurkhas
+334,28025587,clinic,Dr. Parveen Tariq,69.1108,25.1542,Mirpurkhas
+335,28025585,clinic,Dr. Saeeda Rehman,69.1092,25.1542,Mirpurkhas
+336,28013018,clinic,Dr. Chandar Prakash Soni,69.1083,25.1558,Mirpurkhas
+337,30341561,clinic,Health House,67.0667,24.8467,Karachi
+338,30341562,clinic,Health House,67.0675,24.8467,Karachi
+339,30209572,clinic,Dr Abdusattar Mohammad Hashim,67.0283,24.8642,Karachi
+340,30354129,clinic,Halte House,67.0683,24.845,Karachi
+341,30328984,clinic,DOW Dental Hospital,67.0575,24.8483,Karachi
+342,30360415,clinic,Modern Clinic,67.0708,24.8442,Karachi
+343,30347847,clinic,Muhammadi Welfare Clinic,67.0692,24.8458,Karachi
+344,30567826,clinic,Maria Medical Centre,67.1308,24.8167,Karachi
+345,10739477,clinic,Al Badar Clinic,67.7967,27.4467,Qambar Shahdadkot
+346,30222128,clinic,Sindh Electro X-Ray Institute,67.02,24.8625,Karachi
+347,30372915,clinic,Govt Despincery,67.0158,24.8425,Karachi
+348,30360354,clinic,Siddiqui Clinic,67.02,24.8442,Karachi
+349,30366637,clinic,Saima Medical & Maternity Home,67.02,24.8433,Karachi
+350,30372918,clinic,Asma Medical Clinic,67.0183,24.8425,Karachi
+351,30379201,clinic,Health House,67.0183,24.8417,Karachi
+352,30379202,clinic,AKU PHC,67.0192,24.8417,Karachi
+353,30379200,clinic,Sabz Sitara Alshifa Meternity Home,67.0175,24.8417,Karachi
+354,30385483,clinic,Meher Medical Centre,67.0175,24.8408,Karachi
+355,29325858,clinic,MIR BHUTTO HOUSE Rajokhanani,68.8525,24.9817,Badin
+356,30341565,clinic,Health House,67.07,24.8467,Karachi
+357,30341568,clinic,Health House,67.0725,24.8467,Karachi
+358,30335286,clinic,Health House,67.0733,24.8475,Karachi
+359,30366699,clinic,Health House,67.0717,24.8433,Karachi
+360,30372985,clinic,Health House,67.0742,24.8425,Karachi
+361,30322724,clinic,Health House,67.0767,24.8492,Karachi
+362,25963749,clinic,Dr Ghulam Zuhra Channa,68.2658,25.4275,Jamshoro
+363,30127955,clinic,Al Hamra Medical Centre,67.08,24.875,Karachi
+364,30228428,clinic,Al Khidmat Homeopathic Clinic,67.0342,24.8617,Karachi
+365,29826427,clinic,Dar us Sehat Clinic,67.1267,24.915,Karachi
+366,30297555,clinic,Jinnah Post Graduate Medical Centre,67.0458,24.8525,Karachi
+367,30536292,clinic,Pinjani Limb Care,67.0317,24.8208,Karachi
+368,29405434,clinic,Insaaf Medical Centre and nursing school,67.1,24.9708,Karachi
+369,30109115,clinic,Dr. Tahira's Clinic,67.0875,24.8775,Karachi
+370,26956847,clinic,Basic Health Unit Village Qaim Babar,68.5858,25.2958,Hyderabad
+371,27723425,clinic,DCD Saiendad Wassan Jo Goth,68.6292,25.1942,Hyderabad
+372,8616407,clinic,RHC Bangul Dero,68.2833,27.7283,Qambar Shahdadkot
+373,17820409,clinic,Rural Health Centre - Lal Khan Lashari,67.7892,26.5075,Jamshoro
+374,17650794,clinic,Rural Health Centre - Talti,67.8108,26.53,Jamshoro
+375,17738641,clinic,Sayed Abdullah Shah Bunyadi Sehat Markaz,67.715,26.5183,Jamshoro
+376,16796099,clinic,Basic Health Center Kamal Khan,67.6383,26.6433,Dadu
+377,16073891,clinic,Basic Health Unit - Puran,67.9192,26.7392,Naushehro Feroze
+378,16815145,clinic,Basic Health Unit Aminani,67.8025,26.6408,Dadu
+379,9620920,clinic,BHU Ghaibi Dero,67.6442,27.595,Qambar Shahdadkot
+380,8301483,clinic,BHU Mir Pur Buriro,67.6383,27.77,Qambar Shahdadkot
+381,6511595,clinic,MCHC Muhammadpur Odho,68.2775,28.0075,Jacobabad
+382,29424284,clinic,Maira medical clinic,67.1008,24.9683,Karachi
+383,30303673,clinic,Basic health,66.9083,24.8517,Karachi
+384,30259870,clinic,Lala's Health Center,67.0567,24.8575,Karachi
+385,29952072,clinic,Family Care Clinic & Ultrasound Center,67.1142,24.8983,Karachi
+386,29813794,clinic,Mukhzan Homoeo Clinic Dr. Afshan,67.0708,24.9167,Karachi
+387,29556187,clinic,Naheed Medical Center,67.0675,24.9508,Karachi
+388,29531057,clinic,Naqshbandi Keem Remedies,67.0692,24.9542,Karachi
+389,29531056,clinic,Al Majeed Heart Clinic,67.0683,24.9542,Karachi
+390,29769810,clinic,Life Health Care,67.0683,24.9225,Karachi
+391,29769811,clinic,Al-Moin Homeo Clinic,67.0692,24.9225,Karachi
+392,30102894,clinic,Aasma consultant welfare clinic,67.1392,24.8783,Karachi
+393,30536405,clinic,Aziz Hospital,67.1258,24.8208,Karachi
+394,30146780,clinic,MATIN CLINIC,67.06,24.8725,Karachi
+395,29820070,clinic,Sarwat Homoeo Clinic,67.065,24.9158,Karachi
+396,30077777,clinic,Specialist Clinic,67.1517,24.8817,Karachi
+397,29499647,clinic,Meds Health,67.0733,24.9583,Karachi
+398,29531042,clinic,Al-Khidmat Medical Center,67.0567,24.9542,Karachi
+399,29600145,clinic,Nizami Dawakhana Karachi,67.0483,24.945,Karachi
+400,29606427,clinic,,67.0475,24.9442,Karachi
+401,29826351,clinic,Dr Muhammad Younas Clinic,67.0633,24.915,Karachi
+402,29832634,clinic,Family Health Clinic (Dr. Rubina Faisal),67.0633,24.9142,Karachi
+403,30065212,clinic,Arham Clinic,67.1525,24.8833,Karachi
+404,29838915,clinic,Nofil Trader,67.0617,24.9133,Karachi
+405,29568753,clinic,Generations Health Services,67.0675,24.9492,Karachi
+406,29826353,clinic,HEALTH CARE HOMEOPATHIC CLINIC,67.065,24.915,Karachi
+407,30052649,clinic,Mustafa Family Clinic,67.155,24.885,Karachi
+408,30052648,clinic,Anamta homeopathic clicinc,67.1542,24.885,Karachi
+409,29562467,clinic,Bilal Clinic,67.065,24.95,Karachi
+410,29845220,clinic,Dua homeopathic clinic & store,67.08,24.9125,Karachi
+411,29776098,clinic,Muhammad's Dental Clinic,67.0725,24.9217,Karachi
+412,29750971,clinic,Dr. Faraz Asim Medical Center,67.0767,24.925,Karachi
+413,29738407,clinic,Mustafa medical complex formerly Abbasi Medical Centre. Karachi pakistan.,67.0783,24.9267,Karachi
+414,29807523,clinic,Fatima Clinic,67.0808,24.9175,Karachi
+415,30077769,clinic,Al-Shifa Clinic,67.145,24.8817,Karachi
+416,29518488,clinic,Care And cure Clinic,67.0667,24.9558,Karachi
+417,29713281,clinic,Homoe Health Clinic,67.0833,24.93,Karachi
+418,29537335,clinic,Al Rehman Clinic,67.065,24.9533,Karachi
+419,30127945,clinic,Dr Aimen Dental Clinic in Karachi - Best Dental Doctor,67.0717,24.875,Karachi
+420,29725844,clinic,Taseer Clinic,67.0808,24.9283,Karachi
+421,30077767,clinic,Alvi Homeopathic Clinic,67.1433,24.8817,Karachi
+422,29769819,clinic,Roshan Homeo Clinic,67.0758,24.9225,Karachi
+423,30084049,clinic,ABDUL REHMAN ZUBAIDI HOUSE,67.1425,24.8808,Karachi
+424,29857780,clinic,Health homoeopathic clinic,67.075,24.9108,Karachi
+425,29864062,clinic,Mona's Physiotherapy Home Visit ( females only ),67.0742,24.91,Karachi
+426,29794951,clinic,NK consultant clinic,67.0758,24.9192,Karachi
+427,29788669,clinic,Hijama/Cupping,67.0767,24.92,Karachi
+428,30140446,clinic,Central Surgery Medical Centre,67.0175,24.8733,Karachi
+429,29807517,clinic,One Health Laboratory-Gulshan e Shamim,67.0758,24.9175,Karachi
+430,29813801,clinic,The public health and medical care clinic,67.0767,24.9167,Karachi
+431,29813800,clinic,Medi Clinic,67.0758,24.9167,Karachi
+432,30146729,clinic,Al farooqi dawakhana and pansar store international,67.0175,24.8725,Karachi
+433,29487070,clinic,Matab Naeemi & Hijama Centre,67.0642,24.96,Karachi
+434,30134163,clinic,Bawany Clinic,67.0175,24.8742,Karachi
+435,30134161,clinic,M.H Lakhani Clinic,67.0158,24.8742,Karachi
+436,30134160,clinic,Ansar,67.015,24.8742,Karachi
+437,29820061,clinic,The Okhai Memon Poly Clinic,67.0575,24.9158,Karachi
+438,30423370,clinic,AISHA ABEDIN CLINIC & MATERNITY HOME,67.175,24.8358,Karachi
+439,30498703,clinic,Mubarak Optical,67.1225,24.8258,Karachi
+440,30134159,clinic,Zubair Medical Center,67.0142,24.8742,Karachi
+441,30115312,clinic,Shahbaz Family Care Clinic,67.0158,24.8767,Karachi
+442,30109030,clinic,CARE MAMA CONSULTANT CLINIC,67.0167,24.8775,Karachi
+443,29562445,clinic,Owaisi Homeo Clinic,67.0467,24.95,Karachi
+444,30310146,clinic,Zainab Khatoon Clinic and Pharmacy,67.0667,24.8508,Karachi
+445,29593873,clinic,Hasan Homeo Clinic (Dr Shoaib),67.0575,24.9458,Karachi
+446,30297585,clinic,Asif Dental Clinic,67.0708,24.8525,Karachi
+447,30134158,clinic,Kamran Clinic,67.0133,24.8742,Karachi
+448,30291303,clinic,Ajmeri Herbal Cancer Dawakhana,67.0717,24.8533,Karachi
+449,30146722,clinic,Specialist Homeopathic Clinic,67.0117,24.8725,Karachi
+450,30140436,clinic,Faiz Sain Ghani (Homeopathic Clinic),67.0092,24.8733,Karachi
+451,29776082,clinic,,67.0592,24.9217,Karachi
+452,30492435,clinic,Dastagir Welfare Medical Centre,67.135,24.8267,Karachi
+453,30617977,clinic,Shams Clinic,67.0367,24.81,Karachi
+454,30454728,clinic,Al Janat Welfare Association Karachi,67.1275,24.8317,Karachi
+455,29933167,clinic,Dr.Ayub Khan Clinic,67.0675,24.9008,Karachi
+456,30102750,clinic,ZEMAL CLINIC,67.0192,24.8783,Karachi
+457,29945715,clinic,Khayyam Hospital,67.0525,24.8992,Karachi
+458,29801217,clinic,DR HAIDER MEDICAL CLINIC,67.0617,24.9183,Karachi
+459,30140457,clinic,Faiz general and skin care walfare clinic,67.0267,24.8733,Karachi
+460,29750956,clinic,Noorani Clinic,67.0642,24.925,Karachi
+461,29581302,clinic,Fazal Clinic Dr. Syed Haroon Rashid,67.0533,24.9475,Karachi
+462,30423324,clinic,Hajra medicao and skin care center,67.1367,24.8358,Karachi
+463,29945704,clinic,Niazi Dental Clinic,67.0433,24.8992,Karachi
+464,29951986,clinic,Family Medical Center And Diagnostics Center,67.0425,24.8983,Karachi
+465,29744677,clinic,Faisal Clinic,67.0675,24.9258,Karachi
+466,30297602,clinic,Al Yasir Clinic,67.085,24.8525,Karachi
+467,29939421,clinic,Hakim Qari Syed Faizulhaque,67.0433,24.9,Karachi
+468,30165576,clinic,BAQAI CLINIC (Dr. Khalid Iqbal Baqai),67.0158,24.87,Karachi
+469,29757246,clinic,Nayab Shaftil,67.07,24.9242,Karachi
+470,29606437,clinic,Konsultus,67.0558,24.9442,Karachi
+471,30184424,clinic,Al-Hamd Orthopedic Clinic,67.015,24.8675,Karachi
+472,29933138,clinic,Amir Clinic,67.0433,24.9008,Karachi
+473,29650417,clinic,Alsafa hajama center,67.055,24.9383,Karachi
+474,30511221,clinic,فرزانہ کلینک,67.0825,24.8242,Karachi
+475,29820034,clinic,AHSAS clinic,67.035,24.9158,Karachi
+476,30366679,clinic,#Hash Clinic's,67.055,24.8433,Karachi
+477,29612711,clinic,JDC Nazimabad Free Dialysis Center,67.0483,24.9433,Karachi
+478,29725838,clinic,Doctor mazhar dental surgery clinic,67.0758,24.9283,Karachi
+479,29750969,clinic,The Aesthetic Skin Studio,67.075,24.925,Karachi
+480,29763534,clinic,Meena homeopatic clinic,67.0742,24.9233,Karachi
+481,29725843,clinic,Noman Homoeo Clinic,67.08,24.9283,Karachi
+482,29706992,clinic,Fazal Clinic,67.0783,24.9308,Karachi
+483,29889155,clinic,Ansari Clinic,67.0417,24.9067,Karachi
+484,29882872,clinic,EPI VACCINATION OUTREACH,67.0417,24.9075,Karachi
+485,29644129,clinic,Ahsan clinic,67.0508,24.9392,Karachi
+486,30398120,clinic,Noor Medical Center,67.0767,24.8392,Karachi
+487,29700710,clinic,R691/15f.b area osaka electronics center,67.0792,24.9317,Karachi
+488,29889158,clinic,Dr abdali clinic,67.0442,24.9067,Karachi
+489,29882874,clinic,Sajjad khatna (child),67.0433,24.9075,Karachi
+490,29700709,clinic,Al-Noor Eye clinic,67.0783,24.9317,Karachi
+491,30404399,clinic,Sana Clinic,67.0733,24.8383,Karachi
+492,29738400,clinic,Qayyum Qureshi Homeopathic Clinc,67.0725,24.9267,Karachi
+493,29738401,clinic,Mohamadi clinic,67.0733,24.9267,Karachi
+494,29719548,clinic,Al Zehra Medical Centre,67.07,24.9292,Karachi
+495,29732112,clinic,lakhani clinic,67.0683,24.9275,Karachi
+496,30228411,clinic,Aligarh homeo clinic,67.02,24.8617,Karachi
+497,29876583,clinic,potty postin,67.0367,24.9083,Karachi
+498,29870301,clinic,FAMILY CARE CLINIC,67.0375,24.9092,Karachi
+499,29882868,clinic,Charity,67.0383,24.9075,Karachi
+500,29706985,clinic,Faizan Clinic,67.0725,24.9308,Karachi
+501,29706984,clinic,Hammad Homoeo Clinic,67.0717,24.9308,Karachi
+502,29889143,clinic,DHO Office District Central,67.0317,24.9067,Karachi
+503,29920562,clinic,Specialist,67.035,24.9025,Karachi
+504,30146741,clinic,Dr.Zeba Anwar,67.0275,24.8725,Karachi
+505,30171874,clinic,FAiTh Fight Against Thalassemia,67.0283,24.8692,Karachi
+506,29675577,clinic,Dr. Kishor motiani,67.0783,24.935,Karachi
+507,29681823,clinic,Homoeo-Cure Clinic,67.0475,24.9342,Karachi
+508,29669291,clinic,Patii Wale (Jaweed Bhai),67.0758,24.9358,Karachi
+509,30460945,clinic,HEALTH CARE CLINIC,67.0725,24.8308,Karachi
+510,29732107,clinic,Ibn-e-Sina Dawakhana happy chowrangi,67.0642,24.9275,Karachi
+511,30486143,clinic,Bukhari Arcade,67.1275,24.8275,Karachi
+512,30071345,clinic,Clininc hospital,67.0275,24.8825,Karachi
+513,30454726,clinic,ABBASI HOMOEO CLINIC,67.1258,24.8317,Karachi
+514,29675537,clinic,Zam Zam General And Medicos,67.045,24.935,Karachi
+515,30090197,clinic,Pro-faisal office,67.03,24.88,Karachi
+516,29669286,clinic,Esthetique cosmetic clinic,67.0717,24.9358,Karachi
+517,30498701,clinic,Mubarak Optical,67.1208,24.8258,Karachi
+518,29650434,clinic,Moina Clinic,67.0692,24.9383,Karachi
+519,30234659,clinic,Zainab Clinic,66.9908,24.8608,Karachi
+520,29637868,clinic,Imam Manzil,67.0692,24.94,Karachi
+521,29958249,clinic,Muzammil Homeopathic Store And Clinic,67.0258,24.8975,Karachi
+522,30115330,clinic,Tabrez Ortho Centre,67.0308,24.8767,Karachi
+523,30008507,clinic,AL HAYAT MEDICAL CENTER,67.0208,24.8908,Karachi
+524,29876602,clinic,Saleem khokhar,67.0525,24.9083,Karachi
+525,30058788,clinic,RO Clinic,67.035,24.8842,Karachi
+526,29851468,clinic,Cardiac emergency center,67.0508,24.9117,Karachi
+527,30140479,clinic,Dr Rajput Clinic,67.045,24.8733,Karachi
+528,29631578,clinic,Health Care Homeopathic Clinic,67.0633,24.9408,Karachi
+529,29612734,clinic,Kamran Clinic,67.0675,24.9433,Karachi
+530,29794907,clinic,خانقاہ چھنگے شاہ ثانی ۔ قیصر شفی اللہ,67.0392,24.9192,Karachi
+531,29801190,clinic,Nazimabad Physiotherapy And Rehabilitation Centre,67.0392,24.9183,Karachi
+532,29656685,clinic,Hirani ENT Clinic,67.0425,24.9375,Karachi
+533,29619032,clinic,AlHuda welfare Clinic,67.08,24.9425,Karachi
+534,29794900,clinic,Dua Dialysis & Kidney Care Centre,67.0333,24.9192,Karachi
+535,29801183,clinic,Centre Optical (Contact Lens and Hearing Care,67.0333,24.9183,Karachi
+536,29744782,clinic,shafiq clanic johar block 8,67.155,24.9258,Karachi
+537,29769911,clinic,Mustafa Child Clinic,67.1525,24.9225,Karachi
+538,29820172,clinic,Eman clinics and Matrnity home,67.15,24.9158,Karachi
+539,30303888,clinic,Lateef Skin Clinic,67.0875,24.8517,Karachi
+540,29612698,clinic,Neuro Psychiatric Clinic,67.0375,24.9433,Karachi
+541,29600135,clinic,Al Shifa Homoeo Clinic,67.04,24.945,Karachi
+542,29568698,clinic,BHU Baloch Goth.,67.0217,24.9492,Karachi
+543,30184435,clinic,Hafeez Orthopedic Surgery & Spine Manipulation Clinic,67.0242,24.8675,Karachi
+544,30190718,clinic,Skin Clinic,67.0242,24.8667,Karachi
+545,30190717,clinic,Dr.Lateef Mian s' Neuro clinic,67.0233,24.8667,Karachi
+546,29838985,clinic,Bashir Ahmed Medical and Dental Clinic,67.12,24.9133,Karachi
+547,30178147,clinic,Karachi X-ray Portable Services,67.02,24.8683,Karachi
+548,29851450,clinic,Karachi Rehab Center,67.0358,24.9117,Karachi
+549,29744636,clinic,jazeera medicare,67.0333,24.9258,Karachi
+550,29512125,clinic,KGN DISPENSARY,67.0,24.9567,Karachi
+551,30190706,clinic,Noshahi dental clinic,67.0142,24.8667,Karachi
+552,30184423,clinic,Al Nasir clinic,67.0142,24.8675,Karachi
+553,29776043,clinic,Pegham e shafa dawakhana,67.0267,24.9217,Karachi
+554,29794924,clinic,Karam Nagina Angothy,67.0533,24.9192,Karachi
+555,29776038,clinic,Usmani Health Care,67.0225,24.9217,Karachi
+556,29725783,clinic,Homeopathic Clinic Dr Khursheed,67.03,24.9283,Karachi
+557,29782320,clinic,Roohi Clinic,67.0217,24.9208,Karachi
+558,29788603,clinic,Alkhidmat Clinic,67.0217,24.92,Karachi
+559,29788641,clinic,ZIA UR REHMAN MANZIL,67.0533,24.92,Karachi
+560,29688085,clinic,Ghyas Clinic,67.03,24.9333,Karachi
+561,29681802,clinic,Rajput Clinic,67.03,24.9342,Karachi
+562,29801172,clinic,Shani Clinic,67.0242,24.9183,Karachi
+563,29826244,clinic,SINA Baldia Clinic,66.9742,24.915,Karachi
+564,29820019,clinic,Clinic,67.0225,24.9158,Karachi
+565,30178151,clinic,Best Neurosurgeon Dr Bashir Ahmad Khan,67.0233,24.8683,Karachi
+566,29832587,clinic,Matab Tameer-e-Sehat,67.0242,24.9142,Karachi
+567,29738269,clinic,Ali Clinic,66.9633,24.9267,Karachi
+568,29731987,clinic,Khan medical clinic,66.9642,24.9275,Karachi
+569,29367606,clinic,Raza Homeo Clinic,66.9917,24.9758,Karachi
+570,29373889,clinic,Aftab Clinic,66.9917,24.975,Karachi
+571,30241203,clinic,Ahmad hassan Ishaque,67.2083,24.86,Karachi
+572,30153229,clinic,Faizan Homeopathic clinic & store,67.1983,24.8717,Karachi
+573,30146945,clinic,Zoha Poly And Dental Clinic,67.1975,24.8725,Karachi
+574,29757216,clinic,Prof. Sohail Akhtar,67.045,24.9242,Karachi
+575,29788632,clinic,Dr.Shahid Idrees,67.0458,24.92,Karachi
+576,29575007,clinic,Maqbool Clinic Dr. Shehnaz Zaheer,67.0433,24.9483,Karachi
+577,30184438,clinic,City Medical Centre SSGC,67.0267,24.8675,Karachi
+578,30190721,clinic,COMPANIONS - The Pet Clinic,67.0267,24.8667,Karachi
+579,29826326,clinic,"Raheem Clinic, رحیم کلینک",67.0425,24.915,Karachi
+580,29744777,clinic,Al noor Medical & Dental clinic,67.1508,24.9258,Karachi
+581,29977060,clinic,Dr. Ali Clinic,66.9942,24.895,Karachi
+582,29512186,clinic,Doctor's & Physio Clinic,67.0508,24.9567,Karachi
+583,29537319,clinic,ammi cilinic,67.0517,24.9533,Karachi
+584,29531031,clinic,DARUS SHIFA HOMEO CLINIC,67.0475,24.9542,Karachi
+585,29417872,clinic,Javaria Clinic,66.9933,24.9692,Karachi
+586,29669389,clinic,Wak Eye Hospital,67.1575,24.9358,Karachi
+587,29593894,clinic,JDC Samanabad dialysis center,67.075,24.9458,Karachi
+588,30209567,clinic,Tanveer's Ultrasound Clinic - Saddar,67.0242,24.8642,Karachi
+589,29612741,clinic,Arshi Dawakhana,67.0733,24.9433,Karachi
+590,29600178,clinic,ASGHAR HOMOEOPATHIC CLINIC,67.0758,24.945,Karachi
+591,30065010,clinic,shaikh clinic,66.9842,24.8833,Karachi
+592,29989699,clinic,Asad CLINIC,67.055,24.8933,Karachi
+593,29487083,clinic,Afaque Clinic,67.075,24.96,Karachi
+594,29474513,clinic,The Chohan Diabetes and Foot Care,67.0717,24.9617,Karachi
+595,30002267,clinic,Hakeem Sajjad shah qadri,67.0567,24.8917,Karachi
+596,29185485,clinic,shifai poly clinic,67.0633,25.0,Karachi
+597,29776113,clinic,Family Welfare Health care Center,67.085,24.9217,Karachi
+598,30008541,clinic,Sadaf Homeo Clinic,67.0492,24.8908,Karachi
+599,29738420,clinic,"Dr.Masood (Skin,Nail & Hair) Clinic",67.0892,24.9267,Karachi
+600,30240992,clinic,A.Q. Specialist Clinic,67.0325,24.86,Karachi
+601,30240993,clinic,Green Star Clinic,67.0333,24.86,Karachi
+602,30027384,clinic,Lady Health Clinic,67.0442,24.8883,Karachi
+603,30027382,clinic,Tibb-e-nabvi Matab Aur Dawakhana,67.0425,24.8883,Karachi
+604,29744700,clinic,Al Shifa Hijama Centre,67.0867,24.9258,Karachi
+605,29750982,clinic,ALIM HOMEO CLINIC,67.0858,24.925,Karachi
+606,30253556,clinic,Hassan Clinic,67.0308,24.8583,Karachi
+607,30228423,clinic,Dawakhana Hakeem Ajmal Khan,67.03,24.8617,Karachi
+608,30027314,clinic,Al Qasim Specialist Clinic,66.9858,24.8883,Karachi
+609,30021031,clinic,Khyber Clinic,66.9858,24.8892,Karachi
+610,30071365,clinic,Abuzar Dental Care,67.0442,24.8825,Karachi
+611,30077647,clinic,اسعد فاروقی دواخانہ,67.0433,24.8817,Karachi
+612,30077646,clinic,Azma medical centre,67.0425,24.8817,Karachi
+613,29744703,clinic,AXPulse,67.0892,24.9258,Karachi
+614,29744701,clinic,Tazeen Medical Center,67.0875,24.9258,Karachi
+615,29725854,clinic,Rizwan Clinic,67.0892,24.9283,Karachi
+616,29713292,clinic,Mashwara trust,67.0925,24.93,Karachi
+617,29719576,clinic,Derm MD Care,67.0933,24.9292,Karachi
+618,30102771,clinic,Garden Dental & Medical Centre,67.0367,24.8783,Karachi
+619,30247271,clinic,HAQUE PLANTERS INTERNATIONAL,67.0292,24.8592,Karachi
+620,30083936,clinic,Doct0r aq house,67.0483,24.8808,Karachi
+621,29254600,clinic,Lab Care,67.065,24.9908,Karachi
+622,29732141,clinic,heaven for senior citizens,67.0925,24.9275,Karachi
+623,29260877,clinic,Asfar Clinic,67.06,24.99,Karachi
+624,29725856,clinic,dental care & orthodonticts,67.0908,24.9283,Karachi
+625,29744706,clinic,Liver & Gastro Clinic ( LGC ),67.0917,24.9258,Karachi
+626,29744707,clinic,Tabish Homeopathic Clinic,67.0925,24.9258,Karachi
+627,29719580,clinic,Dr.Azra Clinic,67.0967,24.9292,Karachi
+628,29750840,clinic,Shaheen Clinic,66.9675,24.925,Karachi
+629,30058809,clinic,Khadija Memorial Family Clinic,67.0525,24.8842,Karachi
+630,29267157,clinic,Noori Dawakhana,67.0575,24.9892,Karachi
+631,29273446,clinic,Rehman Medical Centre,67.0625,24.9883,Karachi
+632,29744569,clinic,Faiz Medical Center,66.9775,24.9258,Karachi
+633,29713163,clinic,mian ahsan dental clinic,66.985,24.93,Karachi
+634,30058807,clinic,Ayesha Clinic Doctor Yasmeen Ashraf Gynecologist and Family Physician,67.0508,24.8842,Karachi
+635,29707013,clinic,Al Hameed Homeo Clinic & Store,67.0958,24.9308,Karachi
+636,29719442,clinic,Al Jannat Medical and Dental Care,66.9817,24.9292,Karachi
+637,30058806,clinic,Zubaida/Mithani Clinic,67.05,24.8842,Karachi
+638,29700734,clinic,Radiant 3D X-ray,67.0992,24.9317,Karachi
+639,29574964,clinic,Rangeen Shah Miyan Huzoor,67.0075,24.9483,Karachi
+640,29794817,clinic,Biamillah Homeo Clinic Sec A3 Karachi,66.9642,24.9192,Karachi
+641,29562393,clinic,Hagi Riaz ahmad,67.0033,24.95,Karachi
+642,29556110,clinic,Nazish Poly Clinic & Maternity Home,67.0033,24.9508,Karachi
+643,29807532,clinic,Dr. Zaidi Eye Clinic,67.0883,24.9175,Karachi
+644,30492314,clinic,HSB Aesthetic Laser & Hair Transplant Centre,67.0342,24.8267,Karachi
+645,29845223,clinic,Family care homeoclinic,67.0825,24.9125,Karachi
+646,29675602,clinic,Gulshan Corner,67.0992,24.935,Karachi
+647,29675603,clinic,Faisal Mansha,67.1,24.935,Karachi
+648,29857788,clinic,Hakeem Danish Razi,67.0817,24.9108,Karachi
+649,29650472,clinic,Dr abdul razak nabi clinic,67.1008,24.9383,Karachi
+650,30071381,clinic,Abc,67.0575,24.8825,Karachi
+651,30197016,clinic,Noor clinic,67.0367,24.8658,Karachi
+652,30184450,clinic,Aisha medical centre,67.0367,24.8675,Karachi
+653,30190733,clinic,Rafiq dental clinic,67.0367,24.8667,Karachi
+654,29819949,clinic,Doctor Liaqat Clinic (Child Specialist),66.9642,24.9158,Karachi
+655,30077668,clinic,Perfection Dermatology & Plastic Surgery Centre,67.0608,24.8817,Karachi
+656,30171885,clinic,Rana Clinic,67.0375,24.8692,Karachi
+657,30184441,clinic,Carachi Hearing Aid Center,67.0292,24.8675,Karachi
+658,30178160,clinic,Dr.Aziz-ur-Rehman(Hepatologist)|Best gastroenterologist Doctor in Taj Medical Complex Saddar Karachi,67.0308,24.8683,Karachi
+659,30196989,clinic,Al-Shifa Clinic,67.0142,24.8658,Karachi
+660,29794825,clinic,Karachi Clinic Dr. Ashraf Ghani,66.9708,24.9192,Karachi
+661,29769692,clinic,Farooq Hussain,66.97,24.9225,Karachi
+662,29455646,clinic,Al-Nisa Clinic,67.0567,24.9642,Karachi
+663,30102955,clinic,Dr. Anjum Clinic (Skincare),67.19,24.8783,Karachi
+664,28965876,clinic,Zahra’s Health Clinic,67.31,25.0292,Karachi
+665,29769839,clinic,Shafi Homeopathic Clinic,67.0925,24.9225,Karachi
+666,29813662,clinic,hijama Clinic Honey centre,66.9608,24.9167,Karachi
+667,29788691,clinic,The Next Consultant Gulshan Branch,67.095,24.92,Karachi
+668,30209566,clinic,Bestmed International,67.0233,24.8642,Karachi
+669,29009850,clinic,Traffic Flow,67.3042,25.0233,Karachi
+670,30109075,clinic,Saleem Yazdani Clinic,67.0542,24.8775,Karachi
+671,29612912,clinic,Physiotherapy clinic,67.2158,24.9433,Karachi
+672,30486034,clinic,Clinic5 - For Women and Children,67.0367,24.8275,Karachi
+673,29794968,clinic,Ai Technologies,67.09,24.9192,Karachi
+674,29794969,clinic,Karachi Institute Of Plastic Surgery,67.0908,24.9192,Karachi
+675,29788689,clinic,The Saeeds,67.0933,24.92,Karachi
+676,29782405,clinic,Fizza Eye Care Center,67.0925,24.9208,Karachi
+677,30473469,clinic,Mother Care Maternity Clinic,67.0375,24.8292,Karachi
+678,29933116,clinic,Khidmat clinic pharm,67.025,24.9008,Karachi
+679,29298627,clinic,Al-Hayah Clinic & Ultrasound center,67.1033,24.985,Karachi
+680,29619111,clinic,Abida Homeo Clinic,67.1458,24.9425,Karachi
+681,29782414,clinic,Matab Hakeem Syed Mutti,67.1,24.9208,Karachi
+682,29776131,clinic,Lifestyle Aesthetic Clinic Gulshan,67.1,24.9217,Karachi
+683,6287094,clinic,Free Snake Bite Treatment By Engro,69.6833,28.0375,Ghotki
+684,29857810,clinic,Al-Mustafa Clinic,67.1,24.9108,Karachi
+685,29870382,clinic,Kalam Medical Center,67.105,24.9092,Karachi
+686,26127254,clinic,Maa Clinic,68.3883,25.4058,Hyderabad
+687,27039329,clinic,The Modern Clinic Kot Ghulam Mohammad,69.255,25.285,Mirpurkhas
+688,29656745,clinic,The Modern Clinic Quaid-e-Azam Colony,67.0925,24.9375,Karachi
+689,29681730,clinic,The Modern Clinic Gulshan-e-Ghazi,66.97,24.9342,Karachi
+690,29807514,clinic,The Modern Clinic Gulberg,67.0733,24.9175,Karachi
+691,29807598,clinic,The Modern Clinic Pehlwan Goth,67.1433,24.9175,Karachi
+692,29549976,clinic,The Modern Clinic Sachal Goth,67.1275,24.9517,Karachi
+693,29122678,clinic,The Modern Clinic Surjani Town,67.0825,25.0083,Karachi
+694,30536241,clinic,The Modern Clinic Kemari,66.9892,24.8208,Karachi
+695,29562332,clinic,The Modern Clinic Qaim Khani,66.9525,24.95,Karachi
+696,29323619,clinic,The Modern Clinic Gulshan-e-Zia,66.9867,24.9817,Karachi
+697,29958270,clinic,The Modern Clinic Liaquatabad,67.0433,24.8975,Karachi
+698,29198167,clinic,The Modern Clinic Iftikhar,67.16,24.9983,Karachi
+699,29172929,clinic,Amir Shaheed Dispensary,67.0717,25.0017,Karachi
+700,29248329,clinic,Pakistan Welfare Medical Center,67.075,24.9917,Karachi
+701,30127903,clinic,Karachi X-Ray,67.0367,24.875,Karachi
+702,33383941,clinic,Private Clinic,68.24,24.4433,Thatta
+703,32177102,clinic,Private Health Clinic,67.8208,24.6033,Thatta
+704,29625289,clinic,Vision Medical Centre,67.0583,24.9417,Karachi
+705,30335279,clinic,Dr. Noording Clinic,67.0675,24.8475,Karachi
+706,30341563,clinic,MALC Treatment Centre For Leprosy TB And Blindness,67.0683,24.8467,Karachi
+707,30322722,clinic,Al-Shifa Welfate Medical Centre,67.075,24.8492,Karachi
+708,30366698,clinic,Azam Town General Hospital,67.0708,24.8433,Karachi
+709,30360416,clinic,Dr. Ahmad Dental Clinic,67.0717,24.8442,Karachi
+710,30335287,clinic,Muzzamil CLinic & Medical Store,67.0742,24.8475,Karachi
+711,30322723,clinic,Top City Child Clinic,67.0758,24.8492,Karachi
+712,30316441,clinic,Top City Medical Centre,67.0767,24.85,Karachi
+713,30291213,clinic,Aga Khan Diagnostic Centre,66.9967,24.8533,Karachi
+714,29908034,clinic,,67.0667,24.9042,Karachi
+715,29914316,clinic,,67.0658,24.9033,Karachi
+716,29908035,clinic,,67.0675,24.9042,Karachi
+717,29914318,clinic,,67.0675,24.9033,Karachi
+718,29920601,clinic,,67.0675,24.9025,Karachi
+719,30398051,clinic,Sana Medical Store,67.0192,24.8392,Karachi
+720,30209570,clinic,P.I.D.C. Medical Centre,67.0267,24.8642,Karachi
+721,29807727,clinic,Dr Khalida Clinic,67.2508,24.9175,Karachi
+722,29719626,clinic,Consultant's Clinic,67.135,24.9292,Karachi
+723,30454663,clinic,,67.0733,24.8317,Karachi
+724,30228304,clinic,Marine Academy Medical Centre,66.9308,24.8617,Karachi
+725,5393653,clinic,,68.6375,28.1558,Jacobabad
+726,3747488,grid,,68.6217,28.3742,Jacobabad
+727,3716203,grid,,68.73,28.3783,Jacobabad
+728,3684897,grid,,68.8208,28.3825,Jacobabad
+729,3666176,grid,,68.9275,28.385,Jacobabad
+730,3572061,grid,,69.0358,28.3975,Kashmore
+731,3591009,grid,,69.1183,28.395,Kashmore
+732,3553433,grid,,69.22,28.4,Kashmore
+733,3584976,grid,,69.3267,28.3958,Kashmore
+734,3390317,grid,,69.4217,28.4217,Kashmore
+735,3365302,grid,,69.5192,28.425,Kashmore
+736,3384277,grid,,69.6242,28.4225,Kashmore
+737,3428374,grid,,69.7208,28.4167,Kashmore
+738,3698625,grid,,69.7892,28.3808,Kashmore
+739,4174551,grid,,68.4708,28.3175,Jacobabad
+740,4149486,grid,,68.5267,28.3208,Jacobabad
+741,4162167,grid,,68.6225,28.3192,Jacobabad
+742,4124588,grid,,68.7217,28.3242,Jacobabad
+743,4212670,grid,,68.8217,28.3125,Jacobabad
+744,4149970,grid,,68.93,28.3208,Jacobabad
+745,4112365,grid,,69.0075,28.3258,Kashmore
+746,4106219,grid,,69.1217,28.3267,Kashmore
+747,4206867,grid,,69.2217,28.3133,Kashmore
+748,4200713,grid,,69.3292,28.3142,Kashmore
+749,4144274,grid,,69.4192,28.3217,Kashmore
+750,4150680,grid,,69.5217,28.3208,Kashmore
+751,3893166,grid,,69.5958,28.355,Kashmore
+752,4282870,grid,,69.7275,28.3033,Kashmore
+753,4176150,grid,,69.8033,28.3175,Kashmore
+754,5054004,grid,,68.3317,28.2008,Jacobabad
+755,5022694,grid,,68.4192,28.205,Jacobabad
+756,4941140,grid,,68.5233,28.2158,Jacobabad
+757,4884711,grid,,68.6217,28.2233,Jacobabad
+758,4909963,grid,,68.7217,28.22,Jacobabad
+759,4972918,grid,,68.8258,28.2117,Jacobabad
+760,4847373,grid,,68.9217,28.2283,Jacobabad
+761,4897758,grid,,69.0225,28.2217,Kashmore
+762,4879033,grid,,69.1258,28.2242,Kashmore
+763,4904276,grid,,69.2183,28.2208,Kashmore
+764,4891839,grid,,69.3258,28.2225,Kashmore
+765,4646884,grid,,69.3942,28.255,Kashmore
+766,4954943,grid,,69.5542,28.2142,Kashmore
+767,5049274,grid,,69.6258,28.2017,Kashmore
+768,4923726,grid,,69.7192,28.2183,Kashmore
+769,4898716,grid,,69.8208,28.2217,Ghotki
+770,5933409,grid,,68.1525,28.0842,Jacobabad
+771,5663320,grid,,68.2192,28.12,Jacobabad
+772,5669729,grid,,68.3242,28.1192,Jacobabad
+773,5657277,grid,,68.4192,28.1208,Jacobabad
+774,5638546,grid,,68.5175,28.1233,Jacobabad
+775,5651237,grid,,68.6217,28.1217,Jacobabad
+776,5651358,grid,,68.7225,28.1217,Jacobabad
+777,5651477,grid,,68.8217,28.1217,Jacobabad
+778,5670446,grid,,68.9217,28.1192,Jacobabad
+779,5657998,grid,,69.02,28.1208,Kashmore
+780,5658125,grid,,69.1258,28.1208,Kashmore
+781,5601692,grid,,69.2208,28.1283,Kashmore
+782,5784014,grid,,69.3167,28.1042,Kashmore
+783,5828136,grid,,69.4342,28.0983,Ghotki
+784,5652316,grid,,69.5208,28.1217,Ghotki
+785,5627305,grid,,69.6217,28.125,Ghotki
+786,5658840,grid,,69.7217,28.1208,Ghotki
+787,5671529,grid,,69.8242,28.1192,Ghotki
+788,6574129,grid,,68.0308,27.9992,Jacobabad
+789,6354333,grid,,68.1217,28.0283,Jacobabad
+790,6392129,grid,,68.2033,28.0233,Jacobabad
+791,6398554,grid,,68.3217,28.0225,Jacobabad
+792,6549471,grid,,68.4258,28.0025,Shikarpur
+793,6386231,grid,,68.5242,28.0242,Shikarpur
+794,6411480,grid,,68.6217,28.0208,Shikarpur
+795,6424166,grid,,68.7217,28.0192,Shikarpur
+796,6405437,grid,,68.8217,28.0217,Shikarpur
+797,6392990,grid,,68.9208,28.0233,Shikarpur
+798,6411960,grid,,69.0217,28.0208,Shikarpur
+799,6399515,grid,,69.1225,28.0225,Kashmore
+800,6405917,grid,,69.2217,28.0217,Kashmore
+801,6412318,grid,,69.32,28.0208,Ghotki
+802,6412435,grid,,69.4175,28.0208,Ghotki
+803,6462827,grid,,69.5242,28.0142,Ghotki
+804,6393831,grid,,69.6217,28.0233,Ghotki
+805,6437927,grid,,69.7175,28.0175,Ghotki
+806,6400337,grid,,69.8075,28.0225,Ghotki
+807,6425595,grid,,69.9125,28.0192,Ghotki
+808,7265061,grid,,67.8658,27.9075,Qambar Shahdadkot
+809,7196028,grid,,67.9325,27.9167,Jacobabad
+810,7127020,grid,,68.02,27.9258,Jacobabad
+811,7164840,grid,,68.1217,27.9208,Jacobabad
+812,7158677,grid,,68.2217,27.9217,Jacobabad
+813,7177644,grid,,68.32,27.9192,Jacobabad
+814,7171484,grid,,68.4225,27.92,Shikarpur
+815,7165319,grid,,68.5208,27.9208,Shikarpur
+816,7152874,grid,,68.6217,27.9225,Shikarpur
+817,7146706,grid,,68.7175,27.9233,Shikarpur
+818,7159397,grid,,68.8217,27.9217,Shikarpur
+819,7134388,grid,,68.9242,27.925,Shikarpur
+820,7134513,grid,,69.0283,27.925,Shikarpur
+821,7166040,grid,,69.1217,27.9208,Sukkur
+822,7153591,grid,,69.2192,27.9225,Ghotki
+823,7166280,grid,,69.3217,27.9208,Ghotki
+824,7147555,grid,,69.425,27.9233,Ghotki
+825,7166519,grid,,69.5208,27.9208,Ghotki
+826,7047263,grid,,69.6217,27.9367,Ghotki
+827,7198177,grid,,69.7233,27.9167,Ghotki
+828,7097771,grid,,69.825,27.93,Ghotki
+829,7179564,grid,,69.92,27.9192,Ghotki
+830,7437308,grid,,70.0375,27.885,Ghotki
+831,7880378,grid,,67.5183,27.8258,Qambar Shahdadkot
+832,7943321,grid,,67.6125,27.8175,Qambar Shahdadkot
+833,7943413,grid,,67.6892,27.8175,Qambar Shahdadkot
+834,7843045,grid,,67.8225,27.8308,Qambar Shahdadkot
+835,7918560,grid,,67.9217,27.8208,Qambar Shahdadkot
+836,7918681,grid,,68.0225,27.8208,Qambar Shahdadkot
+837,7937652,grid,,68.1242,27.8183,Qambar Shahdadkot
+838,7925203,grid,,68.2217,27.82,Qambar Shahdadkot
+839,7900194,grid,,68.3242,27.8233,Shikarpur
+840,7906591,grid,,68.4192,27.8225,Shikarpur
+841,7919283,grid,,68.5242,27.8208,Shikarpur
+842,7906834,grid,,68.6217,27.8225,Shikarpur
+843,7925805,grid,,68.7233,27.82,Shikarpur
+844,7907072,grid,,68.82,27.8225,Shikarpur
+845,7812933,grid,,68.9083,27.835,Shikarpur
+846,7913596,grid,,69.0208,27.8217,Sukkur
+847,7920000,grid,,69.1217,27.8208,Sukkur
+848,7920120,grid,,69.2217,27.8208,Sukkur
+849,7920239,grid,,69.3208,27.8208,Ghotki
+850,7920360,grid,,69.4217,27.8208,Ghotki
+851,7920480,grid,,69.5217,27.8208,Ghotki
+852,7864040,grid,,69.6108,27.8283,Ghotki
+853,7883015,grid,,69.7158,27.8258,Ghotki
+854,7901985,grid,,69.8167,27.8233,Ghotki
+855,8285318,grid,,69.875,27.7725,Ghotki
+856,7833104,grid,,70.01,27.8325,Ghotki
+857,7914894,grid,,70.1025,27.8217,Ghotki
+858,8841569,grid,,67.4283,27.6983,Qambar Shahdadkot
+859,8609204,grid,,67.5167,27.7292,Qambar Shahdadkot
+860,8477418,grid,,67.6475,27.7467,Qambar Shahdadkot
+861,8653442,grid,,67.7308,27.7233,Qambar Shahdadkot
+862,8716387,grid,,67.8267,27.715,Qambar Shahdadkot
+863,8754206,grid,,67.9275,27.71,Qambar Shahdadkot
+864,8672640,grid,,68.0217,27.7208,Qambar Shahdadkot
+865,8672760,grid,,68.1217,27.7208,Qambar Shahdadkot
+866,8654035,grid,,68.225,27.7233,Qambar Shahdadkot
+867,8679283,grid,,68.3217,27.72,Qambar Shahdadkot
+868,8673120,grid,,68.4217,27.7208,Shikarpur
+869,8660674,grid,,68.5217,27.7225,Shikarpur
+870,8660794,grid,,68.6217,27.7225,Shikarpur
+871,8654634,grid,,68.7242,27.7233,Sukkur
+872,8673600,grid,,68.8217,27.7208,Sukkur
+873,8673724,grid,,68.925,27.7208,Sukkur
+874,8667557,grid,,69.0217,27.7217,Sukkur
+875,8673959,grid,,69.1208,27.7208,Sukkur
+876,8667797,grid,,69.2217,27.7217,Sukkur
+877,8674200,grid,,69.3217,27.7208,Ghotki
+878,8661754,grid,,69.4217,27.7225,Ghotki
+879,8668157,grid,,69.5217,27.7217,Ghotki
+880,8687111,grid,,69.6092,27.7192,Ghotki
+881,8712371,grid,,69.7158,27.7158,Ghotki
+882,8404636,grid,,69.8258,27.7567,Ghotki
+883,8442429,grid,,69.905,27.7517,Ghotki
+884,9306640,grid,,67.5358,27.6367,Qambar Shahdadkot
+885,9413555,grid,,67.6225,27.6225,Qambar Shahdadkot
+886,9489097,grid,,67.7442,27.6125,Qambar Shahdadkot
+887,9464065,grid,,67.8275,27.6158,Qambar Shahdadkot
+888,9401347,grid,,67.9208,27.6242,Qambar Shahdadkot
+889,9426600,grid,,68.0217,27.6208,Qambar Shahdadkot
+890,9363894,grid,,68.125,27.6292,Qambar Shahdadkot
+891,9420558,grid,,68.2225,27.6217,Qambar Shahdadkot
+892,9414393,grid,,68.3208,27.6225,Qambar Shahdadkot
+893,9427077,grid,,68.4192,27.6208,Qambar Shahdadkot
+894,9420917,grid,,68.5217,27.6217,Khairpur
+895,9427320,grid,,68.6217,27.6208,Khairpur
+896,9427441,grid,,68.7225,27.6208,Khairpur
+897,9414994,grid,,68.8217,27.6225,Khairpur
+898,9415113,grid,,68.9208,27.6225,Sukkur
+899,9427800,grid,,69.0217,27.6208,Sukkur
+900,9440487,grid,,69.1225,27.6192,Sukkur
+901,9421757,grid,,69.2217,27.6217,Sukkur
+902,9428158,grid,,69.32,27.6208,Ghotki
+903,9434563,grid,,69.4217,27.62,Ghotki
+904,9440966,grid,,69.5217,27.6192,Ghotki
+905,9315409,grid,,69.6075,27.6358,Ghotki
+906,9416077,grid,,69.7242,27.6225,Ghotki
+907,10179962,grid,,67.5233,27.5208,Qambar Shahdadkot
+908,10186413,grid,,67.6633,27.52,Qambar Shahdadkot
+909,10104802,grid,,67.72,27.5308,Qambar Shahdadkot
+910,10167752,grid,,67.82,27.5225,Qambar Shahdadkot
+911,10142758,grid,,67.935,27.5258,Qambar Shahdadkot
+912,10193127,grid,,68.0225,27.5192,Qambar Shahdadkot
+913,10180680,grid,,68.1217,27.5208,Qambar Shahdadkot
+914,10180800,grid,,68.2217,27.5208,Qambar Shahdadkot
+915,10143225,grid,,68.3242,27.5258,Qambar Shahdadkot
+916,10181040,grid,,68.4217,27.5208,Khairpur
+917,10193724,grid,,68.52,27.5192,Khairpur
+918,10174997,grid,,68.6217,27.5217,Khairpur
+919,10181399,grid,,68.7208,27.5208,Khairpur
+920,10187803,grid,,68.8217,27.52,Khairpur
+921,10181639,grid,,68.9208,27.5208,Sukkur
+922,10188043,grid,,69.0217,27.52,Sukkur
+923,10175596,grid,,69.1208,27.5217,Sukkur
+924,10163148,grid,,69.2192,27.5233,Sukkur
+925,10188400,grid,,69.3192,27.52,Sukkur
+926,10201076,grid,,69.4108,27.5183,Ghotki
+927,9937314,grid,,69.5142,27.5533,Ghotki
+928,10132209,grid,,69.6158,27.5275,Ghotki
+929,9830781,grid,,69.7458,27.5675,Ghotki
+930,10119895,grid,,69.8258,27.5292,Ghotki
+931,10371297,grid,,69.8942,27.4958,Ghotki
+932,10921354,grid,,67.5217,27.4225,Qambar Shahdadkot
+933,11172792,grid,,67.62,27.3892,Qambar Shahdadkot
+934,10934157,grid,,67.7192,27.4208,Qambar Shahdadkot
+935,11009677,grid,,67.8225,27.4108,Qambar Shahdadkot
+936,10909268,grid,,67.9217,27.4242,Qambar Shahdadkot
+937,10934513,grid,,68.0158,27.4208,Qambar Shahdadkot
+938,10928357,grid,,68.1217,27.4217,Qambar Shahdadkot
+939,10922194,grid,,68.2217,27.4225,Qambar Shahdadkot
+940,10934880,grid,,68.3217,27.4208,Khairpur
+941,10935000,grid,,68.4217,27.4208,Khairpur
+942,10928837,grid,,68.5217,27.4217,Khairpur
+943,10935240,grid,,68.6217,27.4208,Khairpur
+944,10929077,grid,,68.7217,27.4217,Khairpur
+945,10922913,grid,,68.8208,27.4225,Khairpur
+946,10935600,grid,,68.9217,27.4208,Sukkur
+947,10935720,grid,,69.0217,27.4208,Sukkur
+948,10923274,grid,,69.1217,27.4225,Sukkur
+949,10923392,grid,,69.22,27.4225,Sukkur
+950,10942359,grid,,69.3183,27.42,Sukkur
+951,10986584,grid,,69.5217,27.4142,Sukkur
+952,10936427,grid,,69.6108,27.4208,Ghotki
+953,10836032,grid,,69.7217,27.4342,Ghotki
+954,10836121,grid,,69.7958,27.4342,Ghotki
+955,11681596,grid,,67.5208,27.3217,Qambar Shahdadkot
+956,11687992,grid,,67.615,27.3208,Qambar Shahdadkot
+957,11688121,grid,,67.7225,27.3208,Qambar Shahdadkot
+958,11782485,grid,,67.8217,27.3083,Qambar Shahdadkot
+959,11669506,grid,,67.9175,27.3233,Qambar Shahdadkot
+960,11675912,grid,,68.02,27.3225,Qambar Shahdadkot
+961,11650908,grid,,68.1267,27.3258,Qambar Shahdadkot
+962,11688720,grid,,68.2217,27.3208,Qambar Shahdadkot
+963,11688839,grid,,68.3208,27.3208,Qambar Shahdadkot
+964,11688961,grid,,68.4225,27.3208,Khairpur
+965,11682797,grid,,68.5217,27.3217,Khairpur
+966,11689200,grid,,68.6217,27.3208,Khairpur
+967,11683037,grid,,68.7217,27.3217,Khairpur
+968,11683157,grid,,68.8217,27.3217,Khairpur
+969,11689560,grid,,68.9217,27.3208,Sukkur
+970,11683397,grid,,69.0217,27.3217,Sukkur
+971,11620687,grid,,69.1217,27.33,Sukkur
+972,11941259,grid,,69.2375,27.2875,Sukkur
+973,11576933,grid,,69.3108,27.3358,Sukkur
+974,11388966,grid,,69.7467,27.3608,Ghotki
+975,12473374,grid,,67.6208,27.2167,Dadu
+976,12448367,grid,,67.725,27.22,Dadu
+977,12448480,grid,,67.8192,27.22,Dadu
+978,12454889,grid,,67.9242,27.2192,Dadu
+979,12448724,grid,,68.0225,27.22,Qambar Shahdadkot
+980,12442575,grid,,68.1342,27.2208,Qambar Shahdadkot
+981,12461528,grid,,68.2208,27.2183,Qambar Shahdadkot
+982,12442801,grid,,68.3225,27.2208,Khairpur
+983,12442920,grid,,68.4217,27.2208,Khairpur
+984,12443042,grid,,68.5233,27.2208,Khairpur
+985,12436877,grid,,68.6217,27.2217,Khairpur
+986,12443280,grid,,68.7217,27.2208,Khairpur
+987,12437117,grid,,68.8217,27.2217,Khairpur
+988,12462359,grid,,68.9133,27.2183,Sukkur
+989,12437358,grid,,69.0225,27.2217,Sukkur
+990,12387206,grid,,69.1158,27.2283,Sukkur
+991,12456453,grid,,69.2275,27.2192,Sukkur
+992,12450284,grid,,69.3225,27.22,Sukkur
+993,13359205,grid,,67.5608,27.0992,Dadu
+994,13246180,grid,,67.6183,27.1142,Dadu
+995,13214884,grid,,67.7175,27.1183,Dadu
+996,13196160,grid,,67.8217,27.1208,Dadu
+997,13183712,grid,,67.92,27.1225,Dadu
+998,13177551,grid,,68.0217,27.1233,Qambar Shahdadkot
+999,13196521,grid,,68.1225,27.1208,Qambar Shahdadkot
+1000,13196640,grid,,68.2217,27.1208,Naushehro Feroze
+1001,13196760,grid,,68.3217,27.1208,Naushehro Feroze
+1002,13184314,grid,,68.4217,27.1225,Khairpur
+1003,13196993,grid,,68.5158,27.1208,Khairpur
+1004,13146863,grid,,68.6275,27.1275,Khairpur
+1005,12964712,grid,,68.6742,27.1517,Khairpur
+1006,13197313,grid,,68.7825,27.1208,Khairpur
+1007,13228920,grid,,68.9425,27.1167,Khairpur
+1008,13210170,grid,,69.025,27.1192,Khairpur
+1009,13335896,grid,,69.08,27.1025,Khairpur
+1010,13116166,grid,,69.2258,27.1317,Khairpur
+1011,13197964,grid,,69.325,27.1208,Sukkur
+1012,13229495,grid,,69.4217,27.1167,Sukkur
+1013,13204465,grid,,69.5067,27.12,Sukkur
+1014,13999843,grid,,67.3708,27.0142,Dadu
+1015,13886753,grid,,67.3742,27.0292,Dadu
+1016,14087990,grid,,67.525,27.0025,Dadu
+1017,13949880,grid,,67.6217,27.0208,Dadu
+1018,13993981,grid,,67.7217,27.015,Dadu
+1019,13937553,grid,,67.8208,27.0225,Dadu
+1020,13931390,grid,,67.9208,27.0233,Dadu
+1021,13981757,grid,,68.0067,27.0167,Dadu
+1022,13956762,grid,,68.1208,27.02,Naushehro Feroze
+1023,13963169,grid,,68.2242,27.0192,Naushehro Feroze
+1024,13957004,grid,,68.3225,27.02,Naushehro Feroze
+1025,13950837,grid,,68.4192,27.0208,Naushehro Feroze
+1026,13950960,grid,,68.5217,27.0208,Khairpur
+1027,13938508,grid,,68.6167,27.0225,Khairpur
+1028,13951200,grid,,68.7217,27.0208,Khairpur
+1029,14102112,grid,,68.8217,27.0008,Khairpur
+1030,13945157,grid,,68.9217,27.0217,Khairpur
+1031,14039485,grid,,68.9908,27.0092,Khairpur
+1032,14115038,grid,,69.1217,26.9992,Khairpur
+1033,14115158,grid,,69.2217,26.9992,Khairpur
+1034,13945637,grid,,69.3217,27.0217,Khairpur
+1035,14027442,grid,,69.4267,27.0108,Khairpur
+1036,13839024,grid,,69.4867,27.0358,Khairpur
+1037,14785189,grid,,67.3467,26.91,Dadu
+1038,14898369,grid,,67.4183,26.895,Dadu
+1039,14741421,grid,,67.5242,26.9158,Dadu
+1040,14641042,grid,,67.6483,26.9292,Dadu
+1041,14703960,grid,,67.7217,26.9208,Dadu
+1042,14691514,grid,,67.8217,26.9225,Dadu
+1043,14547076,grid,,67.8808,26.9417,Dadu
+1044,14704321,grid,,68.0225,26.9208,Naushehro Feroze
+1045,14704440,grid,,68.1217,26.9208,Naushehro Feroze
+1046,14698277,grid,,68.2217,26.9217,Naushehro Feroze
+1047,14698397,grid,,68.3217,26.9217,Naushehro Feroze
+1048,14704799,grid,,68.4208,26.9208,Naushehro Feroze
+1049,14704920,grid,,68.5217,26.9208,Khairpur
+1050,14403398,grid,,68.5733,26.9608,Khairpur
+1051,14774321,grid,,68.7617,26.9117,Khairpur
+1052,14667598,grid,,68.835,26.9258,Khairpur
+1053,14749388,grid,,68.9275,26.915,Khairpur
+1054,14705481,grid,,68.9892,26.9208,Khairpur
+1055,14649127,grid,,69.15,26.9283,Khairpur
+1056,14680628,grid,,69.2217,26.9242,Khairpur
+1057,14705879,grid,,69.3208,26.9208,Khairpur
+1058,14731133,grid,,69.4225,26.9175,Khairpur
+1059,15306518,grid,,67.2133,26.8408,Dadu
+1060,15457467,grid,,67.3442,26.8208,Dadu
+1061,15394732,grid,,67.4233,26.8292,Dadu
+1062,15577024,grid,,67.4942,26.805,Dadu
+1063,15476648,grid,,67.6208,26.8183,Dadu
+1064,15470487,grid,,67.7225,26.8192,Dadu
+1065,15458032,grid,,67.815,26.8208,Dadu
+1066,15464466,grid,,67.9408,26.82,Naushehro Feroze
+1067,15458280,grid,,68.0217,26.8208,Naushehro Feroze
+1068,15433276,grid,,68.1283,26.8242,Naushehro Feroze
+1069,15458515,grid,,68.2175,26.8208,Naushehro Feroze
+1070,15464923,grid,,68.3217,26.82,Naushehro Feroze
+1071,15433620,grid,,68.415,26.8242,Khairpur
+1072,15546816,grid,,68.5,26.8092,Khairpur
+1073,15440296,grid,,68.7425,26.8233,Khairpur
+1074,15427953,grid,,68.9283,26.825,Khairpur
+1075,15346399,grid,,69.0325,26.8358,Khairpur
+1076,15283676,grid,,69.1217,26.8442,Khairpur
+1077,15484852,grid,,69.2217,26.8175,Khairpur
+1078,15384440,grid,,69.3183,26.8308,Khairpur
+1079,15428530,grid,,69.4092,26.825,Khairpur
+1080,16211414,grid,,67.3333,26.7208,Dadu
+1081,15935067,grid,,67.4208,26.7575,Dadu
+1082,16123681,grid,,67.5242,26.7325,Dadu
+1083,16255737,grid,,67.6183,26.715,Dadu
+1084,16224449,grid,,67.7242,26.7192,Dadu
+1085,16155453,grid,,67.8217,26.7283,Dadu
+1086,16212121,grid,,67.9225,26.7208,Naushehro Feroze
+1087,16205958,grid,,68.0225,26.7217,Naushehro Feroze
+1088,16155806,grid,,68.1158,26.7283,Naushehro Feroze
+1089,16225046,grid,,68.2217,26.7192,Naushehro Feroze
+1090,16212601,grid,,68.3225,26.7208,Naushehro Feroze
+1091,16225288,grid,,68.4233,26.7192,Khairpur
+1092,16219092,grid,,68.4958,26.72,Khairpur
+1093,16043441,grid,,68.7233,26.7433,Khairpur
+1094,16320028,grid,,68.8358,26.7067,Khairpur
+1095,16213320,grid,,68.9217,26.7208,Khairpur
+1096,16470992,grid,,68.9792,26.6867,Khairpur
+1097,16238698,grid,,69.1267,26.7175,Khairpur
+1098,16263968,grid,,69.2417,26.7142,Khairpur
+1099,16188662,grid,,69.3167,26.7242,Khairpur
+1100,16188791,grid,,69.4242,26.7242,Khairpur
+1101,17078376,grid,,67.2567,26.6058,Dadu
+1102,16688932,grid,,67.3417,26.6575,Dadu
+1103,16946632,grid,,67.4225,26.6233,Dadu
+1104,17053582,grid,,67.5383,26.6092,Dadu
+1105,16965725,grid,,67.6258,26.6208,Dadu
+1106,16984689,grid,,67.7217,26.6183,Dadu
+1107,16928260,grid,,67.82,26.6258,Dadu
+1108,17098019,grid,,67.9183,26.6033,Naushehro Feroze
+1109,16934792,grid,,68.0275,26.625,Naushehro Feroze
+1110,16916055,grid,,68.1208,26.6275,Naushehro Feroze
+1111,16953874,grid,,68.2217,26.6225,Naushehro Feroze
+1112,16991699,grid,,68.3275,26.6175,Khairpur
+1113,16903826,grid,,68.4017,26.6292,Khairpur
+1114,17061458,grid,,68.8658,26.6083,Khairpur
+1115,16973565,grid,,68.9233,26.62,Khairpur
+1116,17023996,grid,,69.0625,26.6133,Khairpur
+1117,16735013,grid,,69.0917,26.6517,Khairpur
+1118,16961349,grid,,69.215,26.6217,Khairpur
+1119,16816936,grid,,69.295,26.6408,Khairpur
+1120,16597222,grid,,69.4542,26.67,Khairpur
+1121,16880041,grid,,69.5242,26.6325,Khairpur
+1122,17188007,grid,,69.6067,26.5917,Khairpur
+1123,17094249,grid,,70.0125,26.6042,Khairpur
+1124,17687909,grid,,67.325,26.525,Dadu
+1125,17807404,grid,,67.4233,26.5092,Dadu
+1126,17719561,grid,,67.5225,26.5208,Dadu
+1127,17776223,grid,,67.6183,26.5133,Dadu
+1128,17713517,grid,,67.7217,26.5217,Jamshoro
+1129,17713638,grid,,67.8225,26.5217,Jamshoro
+1130,17519006,grid,,67.94,26.5475,Naushehro Feroze
+1131,17713876,grid,,68.0208,26.5217,Nawabshah
+1132,17682582,grid,,68.1217,26.5258,Naushehro Feroze
+1133,17720400,grid,,68.2217,26.5208,Nawabshah
+1134,17720513,grid,,68.3158,26.5208,Nawabshah
+1135,17733203,grid,,68.4192,26.5192,Nawabshah
+1136,17821278,grid,,68.5133,26.5075,Nawabshah
+1137,17721150,grid,,68.8467,26.5208,Khairpur
+1138,17721244,grid,,68.925,26.5208,Khairpur
+1139,17721369,grid,,69.0292,26.5208,Khairpur
+1140,17652466,grid,,69.2042,26.53,Khairpur
+1141,17765647,grid,,69.2767,26.515,Khairpur
+1142,17508515,grid,,69.6692,26.5492,Khairpur
+1143,17803846,grid,,69.6942,26.51,Khairpur
+1144,17810431,grid,,69.9458,26.5092,Khairpur
+1145,17452340,grid,,69.9792,26.5567,Khairpur
+1146,18749853,grid,,67.4225,26.3842,Dadu
+1147,18435816,grid,,67.5167,26.4258,Dadu
+1148,18649540,grid,,67.6017,26.3975,Dadu
+1149,18379529,grid,,67.7333,26.4333,Jamshoro
+1150,18486446,grid,,67.8217,26.4192,Jamshoro
+1151,18348393,grid,,67.9658,26.4375,Nawabshah
+1152,18467837,grid,,68.0217,26.4217,Nawabshah
+1153,18461662,grid,,68.1117,26.4225,Nawabshah
+1154,18474364,grid,,68.225,26.4208,Nawabshah
+1155,18474468,grid,,68.3117,26.4208,Nawabshah
+1156,18474599,grid,,68.4208,26.4208,Nawabshah
+1157,18474721,grid,,68.5225,26.4208,Nawabshah
+1158,18481123,grid,,68.6217,26.42,Nawabshah
+1159,18537790,grid,,68.7217,26.4125,Nawabshah
+1160,18487646,grid,,68.8217,26.4192,Nawabshah
+1161,18475197,grid,,68.9192,26.4208,Khairpur
+1162,18475325,grid,,69.0258,26.4208,Khairpur
+1163,18550994,grid,,69.2533,26.4108,Khairpur
+1164,18123772,grid,,69.2717,26.4675,Khairpur
+1165,18136902,grid,,69.7417,26.4658,Khairpur
+1166,18306648,grid,,69.8292,26.4433,Khairpur
+1167,18526663,grid,,69.9208,26.4142,Khairpur
+1168,18652451,grid,,70.0275,26.3975,Khairpur
+1169,18420087,grid,,70.1167,26.4283,Khairpur
+1170,19189689,grid,,67.4442,26.3258,Dadu
+1171,19246326,grid,,67.5192,26.3183,Dadu
+1172,19252731,grid,,67.6208,26.3175,Dadu
+1173,19215160,grid,,67.7267,26.3225,Jamshoro
+1174,19139860,grid,,67.8067,26.3325,Jamshoro
+1175,19133744,grid,,67.9458,26.3333,Nawabshah
+1176,19228080,grid,,68.0217,26.3208,Nawabshah
+1177,19278469,grid,,68.1258,26.3142,Nawabshah
+1178,19228319,grid,,68.2208,26.3208,Nawabshah
+1179,19222158,grid,,68.3225,26.3217,Nawabshah
+1180,19203424,grid,,68.4183,26.3242,Nawabshah
+1181,19247525,grid,,68.5183,26.3183,Nawabshah
+1182,19209949,grid,,68.62,26.3233,Nawabshah
+1183,19228920,grid,,68.7217,26.3208,Nawabshah
+1184,19254163,grid,,68.8142,26.3175,Nawabshah
+1185,19204040,grid,,68.9317,26.3242,Sanghar
+1186,19141319,grid,,69.0225,26.3325,Khairpur
+1187,19273431,grid,,69.1633,26.315,Khairpur
+1188,19235807,grid,,69.225,26.32,Khairpur
+1189,19450204,grid,,69.8708,26.2917,Khairpur
+1190,19217742,grid,,69.8783,26.3225,Khairpur
+1191,19981327,grid,,67.4275,26.2208,Dadu
+1192,19994004,grid,,67.52,26.2192,Dadu
+1193,19987826,grid,,67.6075,26.22,Jamshoro
+1194,19994238,grid,,67.715,26.2192,Jamshoro
+1195,20327305,grid,,67.7717,26.175,Jamshoro
+1196,20019612,grid,,67.9167,26.2158,Jamshoro
+1197,19799852,grid,,68.0375,26.245,Nawabshah
+1198,19982160,grid,,68.1217,26.2208,Nawabshah
+1199,19988561,grid,,68.22,26.22,Nawabshah
+1200,19963551,grid,,68.3217,26.2233,Nawabshah
+1201,19982520,grid,,68.4217,26.2208,Nawabshah
+1202,20051750,grid,,68.5192,26.2117,Nawabshah
+1203,19963911,grid,,68.6217,26.2233,Nawabshah
+1204,20014312,grid,,68.7358,26.2167,Sanghar
+1205,19982998,grid,,68.82,26.2208,Sanghar
+1206,19983129,grid,,68.9292,26.2208,Sanghar
+1207,19939259,grid,,69.0217,26.2267,Sanghar
+1208,19895440,grid,,69.1567,26.2325,Khairpur
+1209,20027448,grid,,69.2108,26.215,Khairpur
+1210,20078466,grid,,69.8392,26.2083,Khairpur
+1211,20735275,grid,,67.4175,26.1208,Dadu
+1212,20666302,grid,,67.5342,26.13,Jamshoro
+1213,20666441,grid,,67.65,26.13,Jamshoro
+1214,20760819,grid,,67.7608,26.1175,Jamshoro
+1215,20534644,grid,,67.7717,26.1475,Jamshoro
+1216,20547381,grid,,67.9142,26.1458,Jamshoro
+1217,20742283,grid,,68.0217,26.12,Jamshoro
+1218,20667028,grid,,68.1392,26.13,Nawabshah
+1219,20723677,grid,,68.2242,26.1225,Nawabshah
+1220,20704947,grid,,68.3233,26.125,Nawabshah
+1221,20692499,grid,,68.4217,26.1267,Nawabshah
+1222,20730317,grid,,68.5217,26.1217,Sanghar
+1223,20730437,grid,,68.6217,26.1217,Sanghar
+1224,20730557,grid,,68.7217,26.1217,Sanghar
+1225,20724394,grid,,68.8217,26.1225,Sanghar
+1226,20730797,grid,,68.9217,26.1217,Sanghar
+1227,20737190,grid,,69.0133,26.1208,Sanghar
+1228,20881856,grid,,69.1442,26.1017,Sanghar
+1229,20737440,grid,,69.2217,26.1208,Sanghar
+1230,20945407,grid,,69.745,26.0933,Sanghar
+1231,20480527,grid,,69.7967,26.155,Sanghar
+1232,21112673,grid,,67.7658,26.0708,Jamshoro
+1233,21345185,grid,,67.8,26.04,Jamshoro
+1234,21779025,grid,,68.0608,25.9825,Jamshoro
+1235,21439820,grid,,68.125,26.0275,Nawabshah
+1236,21270294,grid,,68.2208,26.05,Nawabshah
+1237,21496604,grid,,68.3225,26.02,Nawabshah
+1238,21484157,grid,,68.4217,26.0217,Matiari
+1239,21484277,grid,,68.5217,26.0217,Sanghar
+1240,21471832,grid,,68.6225,26.0233,Sanghar
+1241,21453093,grid,,68.7142,26.0258,Sanghar
+1242,21516051,grid,,68.8208,26.0175,Sanghar
+1243,21472193,grid,,68.9233,26.0233,Sanghar
+1244,21509996,grid,,69.0108,26.0183,Sanghar
+1245,21484989,grid,,69.115,26.0217,Sanghar
+1246,21566784,grid,,69.2117,26.0108,Sanghar
+1247,21378446,grid,,69.3383,26.0358,Sanghar
+1248,21667819,grid,,69.6342,25.9975,Sanghar
+1249,21246944,grid,,69.7058,26.0533,Sanghar
+1250,22243247,grid,,67.4608,25.9208,Jamshoro
+1251,22054806,grid,,67.5017,25.9458,Jamshoro
+1252,22237349,grid,,67.7817,25.9217,Jamshoro
+1253,22425984,grid,,67.9025,25.8967,Jamshoro
+1254,22225066,grid,,68.0175,25.9233,Jamshoro
+1255,22489100,grid,,68.1408,25.8883,Jamshoro
+1256,22237877,grid,,68.2217,25.9217,Jamshoro
+1257,22219176,grid,,68.345,25.9242,Matiari
+1258,22244398,grid,,68.42,25.9208,Matiari
+1259,22269651,grid,,68.5208,25.9175,Sanghar
+1260,22244640,grid,,68.6217,25.9208,Sanghar
+1261,22238477,grid,,68.7217,25.9217,Sanghar
+1262,22219735,grid,,68.8108,25.9242,Sanghar
+1263,22219871,grid,,68.9242,25.9242,Sanghar
+1264,22307939,grid,,69.0125,25.9125,Sanghar
+1265,22232680,grid,,69.1267,25.9225,Sanghar
+1266,22257926,grid,,69.2217,25.9192,Sanghar
+1267,22245486,grid,,69.3267,25.9208,Sanghar
+1268,22402676,grid,,69.4225,25.9,Sanghar
+1269,22252006,grid,,69.5242,25.92,Sanghar
+1270,21887681,grid,,69.5983,25.9683,Sanghar
+1271,22902952,grid,,67.4525,25.8333,Jamshoro
+1272,22959597,grid,,67.5342,25.8258,Jamshoro
+1273,23085509,grid,,67.7442,25.8092,Jamshoro
+1274,22639449,grid,,67.7717,25.8683,Jamshoro
+1275,23330839,grid,,67.9883,25.7767,Jamshoro
+1276,22903744,grid,,68.1125,25.8333,Jamshoro
+1277,23123800,grid,,68.2383,25.8042,Jamshoro
+1278,23211823,grid,,68.2892,25.7925,Jamshoro
+1279,22992077,grid,,68.4217,25.8217,Matiari
+1280,22967065,grid,,68.5217,25.825,Sanghar
+1281,22998600,grid,,68.6217,25.8208,Sanghar
+1282,22979874,grid,,68.7242,25.8233,Sanghar
+1283,23030245,grid,,68.8133,25.8167,Sanghar
+1284,22998959,grid,,68.9208,25.8208,Sanghar
+1285,22992797,grid,,69.0217,25.8217,Sanghar
+1286,22999202,grid,,69.1233,25.8208,Sanghar
+1287,22854807,grid,,69.2183,25.84,Sanghar
+1288,22986868,grid,,69.3167,25.8225,Sanghar
+1289,23005843,grid,,69.4217,25.82,Sanghar
+1290,23043669,grid,,69.5283,25.815,Sanghar
+1291,22943234,grid,,69.6058,25.8283,Sanghar
+1292,23006450,grid,,69.9275,25.82,Sanghar
+1293,23157505,grid,,70.1467,25.8,Sanghar
+1294,23358640,grid,,70.2125,25.7733,Sanghar
+1295,23745013,grid,,67.5683,25.7217,Jamshoro
+1296,23964926,grid,,67.575,25.6925,Jamshoro
+1297,23650997,grid,,67.7592,25.7342,Jamshoro
+1298,23965204,grid,,67.8067,25.6925,Jamshoro
+1299,24091008,grid,,67.9267,25.6758,Jamshoro
+1300,23582158,grid,,67.9875,25.7433,Jamshoro
+1301,23733115,grid,,68.125,25.7233,Jamshoro
+1302,23840047,grid,,68.2258,25.7092,Jamshoro
+1303,23777322,grid,,68.3133,25.7175,Jamshoro
+1304,23645512,grid,,68.4242,25.735,Matiari
+1305,23758723,grid,,68.5217,25.72,Hyderabad
+1306,23746278,grid,,68.6225,25.7217,Sanghar
+1307,23771532,grid,,68.7242,25.7183,Sanghar
+1308,23752799,grid,,68.8208,25.7208,Sanghar
+1309,23740354,grid,,68.9217,25.7225,Sanghar
+1310,23891255,grid,,69.0125,25.7025,Sanghar
+1311,23765724,grid,,69.12,25.7192,Sanghar
+1312,23772125,grid,,69.2183,25.7183,Sanghar
+1313,23740839,grid,,69.3258,25.7225,Sanghar
+1314,23703256,grid,,69.4217,25.7275,Sanghar
+1315,23753636,grid,,69.5183,25.7208,Sanghar
+1316,23973964,grid,,69.8708,25.6917,Sanghar
+1317,23684972,grid,,69.8925,25.73,Sanghar
+1318,23754394,grid,,70.15,25.7208,Umerkot
+1319,23748197,grid,,70.2217,25.7217,Umerkot
+1320,23987078,grid,,70.3275,25.69,Tharparkar
+1321,24006024,grid,,70.4083,25.6875,Tharparkar
+1322,24031290,grid,,70.52,25.6842,Tharparkar
+1323,23899464,grid,,70.6175,25.7017,Tharparkar
+1324,24586774,grid,,67.4342,25.61,Jamshoro
+1325,24323080,grid,,67.5942,25.645,Jamshoro
+1326,24505562,grid,,67.8233,25.6208,Jamshoro
+1327,24241786,grid,,67.915,25.6558,Jamshoro
+1328,24386400,grid,,68.0025,25.6367,Jamshoro
+1329,24537359,grid,,68.1417,25.6167,Jamshoro
+1330,24361525,grid,,68.2167,25.64,Jamshoro
+1331,24493594,grid,,68.3217,25.6225,Jamshoro
+1332,24531412,grid,,68.4217,25.6175,Jamshoro
+1333,24506400,grid,,68.5217,25.6208,Hyderabad
+1334,24512803,grid,,68.6217,25.62,Hyderabad
+1335,24494075,grid,,68.7225,25.6225,Tando Allahyar
+1336,24506760,grid,,68.8217,25.6208,Tando Allahyar
+1337,24418931,grid,,68.9325,25.6325,Mirpurkhas
+1338,24500717,grid,,69.0217,25.6217,Mirpurkhas
+1339,24500837,grid,,69.1217,25.6217,Mirpurkhas
+1340,24507233,grid,,69.2158,25.6208,Sanghar
+1341,24557607,grid,,69.3075,25.6142,Sanghar
+1342,24476065,grid,,69.4217,25.625,Sanghar
+1343,24451046,grid,,69.5158,25.6283,Sanghar
+1344,24671096,grid,,69.6367,25.5992,Sanghar
+1345,24533112,grid,,69.8383,25.6175,Umerkot
+1346,24508082,grid,,69.9233,25.6208,Umerkot
+1347,24508200,grid,,70.0217,25.6208,Umerkot
+1348,24533457,grid,,70.1258,25.6175,Umerkot
+1349,24458172,grid,,70.2183,25.6275,Tharparkar
+1350,24508555,grid,,70.3175,25.6208,Tharparkar
+1351,24533816,grid,,70.425,25.6175,Tharparkar
+1352,24496235,grid,,70.5225,25.6225,Tharparkar
+1353,24508919,grid,,70.6208,25.6208,Tharparkar
+1354,25535304,grid,,67.265,25.4842,Karachi
+1355,25083035,grid,,67.3542,25.5442,Karachi
+1356,25259078,grid,,67.4533,25.5208,Jamshoro
+1357,25321939,grid,,67.4792,25.5125,Jamshoro
+1358,25227878,grid,,67.6325,25.525,Jamshoro
+1359,25586057,grid,,67.6725,25.4775,Jamshoro
+1360,25253238,grid,,67.8225,25.5217,Jamshoro
+1361,25077492,grid,,67.9708,25.545,Jamshoro
+1362,25014727,grid,,68.025,25.5533,Jamshoro
+1363,25454690,grid,,68.1525,25.495,Jamshoro
+1364,25530157,grid,,68.2117,25.485,Jamshoro
+1365,25260120,grid,,68.3217,25.5208,Jamshoro
+1366,25266525,grid,,68.4233,25.52,Hyderabad
+1367,25272926,grid,,68.5217,25.5192,Hyderabad
+1368,25273048,grid,,68.6233,25.5192,Hyderabad
+1369,25260600,grid,,68.7217,25.5208,Tando Allahyar
+1370,25292135,grid,,68.8217,25.5167,Tando Allahyar
+1371,25260840,grid,,68.9217,25.5208,Mirpurkhas
+1372,25260960,grid,,69.0217,25.5208,Mirpurkhas
+1373,25242236,grid,,69.1258,25.5233,Mirpurkhas
+1374,25248634,grid,,69.2217,25.5225,Sanghar
+1375,25154514,grid,,69.3258,25.535,Sanghar
+1376,25343119,grid,,69.4217,25.51,Umerkot
+1377,25280409,grid,,69.5217,25.5183,Umerkot
+1378,25286797,grid,,69.6092,25.5175,Sanghar
+1379,25324630,grid,,69.7217,25.5125,Sanghar
+1380,25255637,grid,,69.8217,25.5217,Umerkot
+1381,25236908,grid,,69.9217,25.5242,Umerkot
+1382,25324977,grid,,70.0108,25.5125,Umerkot
+1383,25331421,grid,,70.145,25.5117,Umerkot
+1384,25256117,grid,,70.2217,25.5217,Umerkot
+1385,25319077,grid,,70.33,25.5133,Tharparkar
+1386,25268922,grid,,70.4208,25.52,Tharparkar
+1387,25262748,grid,,70.5117,25.5208,Tharparkar
+1388,25281727,grid,,70.62,25.5183,Tharparkar
+1389,26006477,grid,,67.2217,25.4217,Karachi
+1390,26182560,grid,,67.3542,25.3983,Karachi
+1391,25969066,grid,,67.4608,25.4267,Jamshoro
+1392,26220448,grid,,67.5125,25.3933,Jamshoro
+1393,26126436,grid,,67.7067,25.4058,Jamshoro
+1394,25975765,grid,,67.8075,25.4258,Jamshoro
+1395,26107868,grid,,67.9408,25.4083,Jamshoro
+1396,26258723,grid,,67.9933,25.3883,Jamshoro
+1397,26227466,grid,,68.125,25.3925,Jamshoro
+1398,25894606,grid,,68.2408,25.4367,Jamshoro
+1399,26014080,grid,,68.3217,25.4208,Jamshoro
+1400,26007917,grid,,68.4217,25.4217,Hyderabad
+1401,26014319,grid,,68.5208,25.4208,Hyderabad
+1402,26020727,grid,,68.625,25.42,Tando Allahyar
+1403,26014560,grid,,68.7217,25.4208,Tando Allahyar
+1404,26014678,grid,,68.82,25.4208,Tando Allahyar
+1405,26002239,grid,,68.9258,25.4225,Tando Allahyar
+1406,26002356,grid,,69.0233,25.4225,Mirpurkhas
+1407,26071583,grid,,69.1183,25.4133,Mirpurkhas
+1408,26015160,grid,,69.2217,25.4208,Umerkot
+1409,26015273,grid,,69.3158,25.4208,Umerkot
+1410,26002838,grid,,69.425,25.4225,Umerkot
+1411,26015520,grid,,69.5217,25.4208,Umerkot
+1412,26003074,grid,,69.6217,25.4225,Umerkot
+1413,26015761,grid,,69.7225,25.4208,Umerkot
+1414,25971874,grid,,69.8008,25.4267,Umerkot
+1415,26223339,grid,,69.9217,25.3933,Umerkot
+1416,26135497,grid,,70.0217,25.405,Umerkot
+1417,26154471,grid,,70.1258,25.4025,Umerkot
+1418,26010076,grid,,70.2208,25.4217,Umerkot
+1419,26035333,grid,,70.325,25.4183,Tharparkar
+1420,26004033,grid,,70.4208,25.4225,Tharparkar
+1421,25953894,grid,,70.525,25.4292,Tharparkar
+1422,26029417,grid,,70.6308,25.4192,Tharparkar
+1423,27024254,grid,,67.1642,25.2867,Karachi
+1424,26898673,grid,,67.23,25.3033,Karachi
+1425,26641174,grid,,67.3167,25.3375,Karachi
+1426,26798391,grid,,67.435,25.3167,Jamshoro
+1427,26760853,grid,,67.5683,25.3217,Jamshoro
+1428,26936794,grid,,67.5825,25.2983,Jamshoro
+1429,26924428,grid,,67.7492,25.3,Jamshoro
+1430,26767440,grid,,67.8217,25.3208,Jamshoro
+1431,26698462,grid,,67.9342,25.33,Jamshoro
+1432,26535204,grid,,68.0175,25.3517,Thatta
+1433,26755234,grid,,68.1217,25.3225,Thatta
+1434,26793052,grid,,68.2217,25.3175,Jamshoro
+1435,26755474,grid,,68.3217,25.3225,Hyderabad
+1436,26768160,grid,,68.4217,25.3208,Hyderabad
+1437,26768278,grid,,68.52,25.3208,Hyderabad
+1438,26755834,grid,,68.6217,25.3225,Hyderabad
+1439,26787369,grid,,68.7217,25.3183,Tando Allahyar
+1440,26768639,grid,,68.8208,25.3208,Tando Allahyar
+1441,26775043,grid,,68.9217,25.32,Tando Allahyar
+1442,26756316,grid,,69.0233,25.3225,Mirpurkhas
+1443,26781570,grid,,69.125,25.3192,Mirpurkhas
+1444,26769118,grid,,69.22,25.3208,Mirpurkhas
+1445,26775523,grid,,69.3217,25.32,Umerkot
+1446,26844753,grid,,69.4192,25.3108,Umerkot
+1447,26819742,grid,,69.52,25.3142,Umerkot
+1448,26700480,grid,,69.6158,25.33,Umerkot
+1449,26738308,grid,,69.7242,25.325,Umerkot
+1450,26813824,grid,,69.8242,25.315,Umerkot
+1451,26820228,grid,,69.925,25.3142,Umerkot
+1452,26770080,grid,,70.0217,25.3208,Umerkot
+1453,26675971,grid,,70.135,25.3333,Umerkot
+1454,26770320,grid,,70.2217,25.3208,Umerkot
+1455,26757872,grid,,70.32,25.3225,Tharparkar
+1456,26827117,grid,,70.43,25.3133,Tharparkar
+1457,26745550,grid,,70.5233,25.3242,Tharparkar
+1458,26720546,grid,,70.63,25.3275,Tharparkar
+1459,26827456,grid,,70.7125,25.3133,Tharparkar
+1460,27520574,grid,,67.1333,25.2208,Karachi
+1461,27520678,grid,,67.22,25.2208,Karachi
+1462,27545945,grid,,67.3325,25.2175,Karachi
+1463,27370143,grid,,67.4342,25.2408,Jamshoro
+1464,27514757,grid,,67.5217,25.2217,Jamshoro
+1465,27527443,grid,,67.6217,25.22,Jamshoro
+1466,27609271,grid,,67.7458,25.2092,Jamshoro
+1467,27471114,grid,,67.8033,25.2275,Jamshoro
+1468,27496385,grid,,67.9192,25.2242,Jamshoro
+1469,27534204,grid,,68.02,25.2192,Thatta
+1470,27521883,grid,,68.2242,25.2208,Thatta
+1471,27390012,grid,,68.2842,25.2383,Jamshoro
+1472,27503268,grid,,68.4192,25.2233,Hyderabad
+1473,27515957,grid,,68.5217,25.2217,Hyderabad
+1474,27516077,grid,,68.6217,25.2217,Hyderabad
+1475,27509914,grid,,68.7217,25.2225,Tando Allahyar
+1476,27510033,grid,,68.8208,25.2225,Tando Allahyar
+1477,27522721,grid,,68.9225,25.2208,Tando Allahyar
+1478,27510275,grid,,69.0225,25.2225,Mirpurkhas
+1479,27529243,grid,,69.1217,25.22,Mirpurkhas
+1480,27485379,grid,,69.2192,25.2258,Mirpurkhas
+1481,27516916,grid,,69.3208,25.2217,Mirpurkhas
+1482,27567292,grid,,69.4142,25.215,Mirpurkhas
+1483,27517157,grid,,69.5217,25.2217,Umerkot
+1484,27529841,grid,,69.62,25.22,Umerkot
+1485,27511113,grid,,69.7208,25.2225,Umerkot
+1486,27398135,grid,,69.8175,25.2375,Umerkot
+1487,27523920,grid,,69.9217,25.2208,Umerkot
+1488,27492615,grid,,70.0133,25.225,Umerkot
+1489,27455047,grid,,70.1217,25.23,Umerkot
+1490,27568268,grid,,70.2275,25.215,Tharparkar
+1491,27637496,grid,,70.3233,25.2058,Tharparkar
+1492,27599917,grid,,70.4225,25.2108,Tharparkar
+1493,27436671,grid,,70.5158,25.2325,Tharparkar
+1494,27524759,grid,,70.6208,25.2208,Tharparkar
+1495,27675660,grid,,70.7117,25.2008,Tharparkar
+1496,27713472,grid,,70.8067,25.1958,Tharparkar
+1497,28286973,grid,,67.0275,25.1192,Karachi
+1498,28356193,grid,,67.1167,25.11,Karachi
+1499,28262072,grid,,67.22,25.1225,Karachi
+1500,28274760,grid,,67.3217,25.1208,Jamshoro
+1501,28274882,grid,,67.4233,25.1208,Jamshoro
+1502,28275000,grid,,67.5217,25.1208,Jamshoro
+1503,28268837,grid,,67.6217,25.1217,Jamshoro
+1504,28124460,grid,,67.7317,25.1408,Jamshoro
+1505,28281645,grid,,67.8233,25.12,Jamshoro
+1506,28275479,grid,,67.9208,25.1208,Thatta
+1507,28206469,grid,,68.0067,25.13,Thatta
+1508,28325960,grid,,68.1017,25.1142,Thatta
+1509,28282125,grid,,68.2233,25.12,Thatta
+1510,28282243,grid,,68.3217,25.12,Hyderabad
+1511,28313775,grid,,68.4192,25.1158,Hyderabad
+1512,28263632,grid,,68.52,25.1225,Hyderabad
+1513,28276318,grid,,68.62,25.1208,Hyderabad
+1514,28276436,grid,,68.7183,25.1208,Badin
+1515,28276553,grid,,68.8158,25.1208,Badin
+1516,28289246,grid,,68.9217,25.1192,Badin
+1517,28245380,grid,,69.0175,25.125,Mirpurkhas
+1518,28232936,grid,,69.1192,25.1267,Mirpurkhas
+1519,28277046,grid,,69.2267,25.1208,Mirpurkhas
+1520,28226906,grid,,69.33,25.1275,Mirpurkhas
+1521,28314977,grid,,69.4208,25.1158,Umerkot
+1522,28321380,grid,,69.5208,25.115,Umerkot
+1523,28271237,grid,,69.6217,25.1217,Umerkot
+1524,28258793,grid,,69.7233,25.1233,Umerkot
+1525,28265192,grid,,69.82,25.1225,Tharparkar
+1526,28271591,grid,,69.9167,25.1217,Tharparkar
+1527,28227719,grid,,70.0075,25.1275,Tharparkar
+1528,28340941,grid,,70.1142,25.1125,Tharparkar
+1529,28240544,grid,,70.2233,25.1258,Tharparkar
+1530,28240666,grid,,70.325,25.1258,Tharparkar
+1531,28278480,grid,,70.4217,25.1208,Tharparkar
+1532,28266033,grid,,70.5208,25.1225,Tharparkar
+1533,28241023,grid,,70.6225,25.1258,Tharparkar
+1534,28278836,grid,,70.7183,25.1208,Tharparkar
+1535,28316691,grid,,70.8492,25.1158,Tharparkar
+1536,28417264,grid,,70.8867,25.1025,Tharparkar
+1537,29342317,grid,,66.8608,24.9792,Karachi
+1538,29254429,grid,,66.9225,24.9908,Karachi
+1539,29028360,grid,,67.0217,25.0208,Karachi
+1540,29028480,grid,,67.1217,25.0208,Karachi
+1541,29028601,grid,,67.2225,25.0208,Karachi
+1542,29028720,grid,,67.3217,25.0208,Karachi
+1543,29022557,grid,,67.4217,25.0217,Karachi
+1544,29035245,grid,,67.5233,25.02,Jamshoro
+1545,28978774,grid,,67.5867,25.0275,Jamshoro
+1546,29029200,grid,,67.7217,25.0208,Jamshoro
+1547,28941373,grid,,67.8342,25.0325,Jamshoro
+1548,29142548,grid,,67.9333,25.0058,Thatta
+1549,28998142,grid,,68.0192,25.025,Thatta
+1550,29067388,grid,,68.13,25.0158,Thatta
+1551,28966964,grid,,68.2167,25.0292,Thatta
+1552,29011071,grid,,68.3217,25.0233,Tando Muhammad Khan
+1553,29011192,grid,,68.4225,25.0233,Tando Muhammad Khan
+1554,29030158,grid,,68.52,25.0208,Tando Muhammad Khan
+1555,29030280,grid,,68.6217,25.0208,Badin
+1556,28998985,grid,,68.7217,25.025,Badin
+1557,29017959,grid,,68.8258,25.0225,Badin
+1558,29030634,grid,,68.9167,25.0208,Badin
+1559,29030759,grid,,69.0208,25.0208,Badin
+1560,29005749,grid,,69.1225,25.0242,Mirpurkhas
+1561,29030999,grid,,69.2208,25.0208,Mirpurkhas
+1562,29024834,grid,,69.3192,25.0217,Mirpurkhas
+1563,29031234,grid,,69.4167,25.0208,Mirpurkhas
+1564,29012511,grid,,69.5217,25.0233,Umerkot
+1565,28981237,grid,,69.6392,25.0275,Umerkot
+1566,29075587,grid,,69.7267,25.015,Umerkot
+1567,29031727,grid,,69.8275,25.0208,Tharparkar
+1568,29031836,grid,,69.9183,25.0208,Tharparkar
+1569,28987977,grid,,70.02,25.0267,Tharparkar
+1570,28969244,grid,,70.1167,25.0292,Tharparkar
+1571,29082466,grid,,70.2233,25.0142,Tharparkar
+1572,29007170,grid,,70.3067,25.0242,Tharparkar
+1573,29032440,grid,,70.4217,25.0208,Tharparkar
+1574,29051414,grid,,70.5258,25.0183,Tharparkar
+1575,29032679,grid,,70.6208,25.0208,Tharparkar
+1576,29114479,grid,,70.7217,25.01,Tharparkar
+1577,29007788,grid,,70.8217,25.0242,Tharparkar
+1578,29108408,grid,,70.8983,25.0108,Tharparkar
+1579,29851061,grid,,66.7117,24.9117,Karachi
+1580,29788348,grid,,66.8092,24.92,Karachi
+1581,29775917,grid,,66.9217,24.9217,Karachi
+1582,29782440,grid,,67.1217,24.9208,Karachi
+1583,29782560,grid,,67.2217,24.9208,Karachi
+1584,29782680,grid,,67.3217,24.9208,Karachi
+1585,29807943,grid,,67.4308,24.9175,Karachi
+1586,29782921,grid,,67.5225,24.9208,Karachi
+1587,29801879,grid,,67.6133,24.9183,Jamshoro
+1588,29902530,grid,,67.7158,24.905,Thatta
+1589,29695333,grid,,67.8342,24.9325,Thatta
+1590,29852525,grid,,67.9317,24.9117,Thatta
+1591,29802375,grid,,68.0267,24.9183,Thatta
+1592,29827603,grid,,68.1067,24.915,Thatta
+1593,29790041,grid,,68.22,24.92,Thatta
+1594,29783880,grid,,68.3217,24.9208,Tando Muhammad Khan
+1595,29790284,grid,,68.4225,24.92,Tando Muhammad Khan
+1596,29790402,grid,,68.5208,24.92,Tando Muhammad Khan
+1597,29790523,grid,,68.6217,24.92,Tando Muhammad Khan
+1598,29778077,grid,,68.7217,24.9217,Tando Muhammad Khan
+1599,29784480,grid,,68.8217,24.9208,Badin
+1600,29784600,grid,,68.9217,24.9208,Badin
+1601,29778438,grid,,69.0225,24.9217,Badin
+1602,29797405,grid,,69.1208,24.9192,Badin
+1603,29847780,grid,,69.2133,24.9125,Badin
+1604,29785080,grid,,69.3217,24.9208,Mirpurkhas
+1605,29810335,grid,,69.4242,24.9175,Mirpurkhas
+1606,29779036,grid,,69.5208,24.9217,Umerkot
+1607,29722629,grid,,69.6375,24.9292,Tharparkar
+1608,29653627,grid,,69.73,24.9383,Tharparkar
+1609,29666297,grid,,69.8167,24.9367,Tharparkar
+1610,29810931,grid,,69.9208,24.9175,Tharparkar
+1611,29779637,grid,,70.0217,24.9217,Tharparkar
+1612,29767192,grid,,70.1225,24.9233,Tharparkar
+1613,29779876,grid,,70.2208,24.9217,Tharparkar
+1614,29811397,grid,,70.3092,24.9175,Tharparkar
+1615,29880634,grid,,70.4125,24.9083,Tharparkar
+1616,29830498,grid,,70.5192,24.915,Tharparkar
+1617,29736368,grid,,70.615,24.9275,Tharparkar
+1618,29912418,grid,,70.72,24.9042,Tharparkar
+1619,29761754,grid,,70.8267,24.9242,Tharparkar
+1620,29843549,grid,,70.9233,24.9133,Tharparkar
+1621,30416549,grid,,66.7267,24.8367,Karachi
+1622,30391531,grid,,66.8217,24.84,Karachi
+1623,30473338,grid,,66.9283,24.8292,Karachi
+1624,30536281,grid,,67.0225,24.8208,Karachi
+1625,30536400,grid,,67.1217,24.8208,Karachi
+1626,30530238,grid,,67.2225,24.8217,Karachi
+1627,30498942,grid,,67.3217,24.8258,Karachi
+1628,30536760,grid,,67.4217,24.8208,Karachi
+1629,30543163,grid,,67.5217,24.82,Karachi
+1630,30826047,grid,,67.6458,24.7825,Thatta
+1631,30392617,grid,,67.7267,24.84,Thatta
+1632,30505830,grid,,67.8258,24.825,Thatta
+1633,30593902,grid,,67.9175,24.8133,Thatta
+1634,30524908,grid,,68.0167,24.8225,Thatta
+1635,30499902,grid,,68.1217,24.8258,Thatta
+1636,30531437,grid,,68.2217,24.8217,Thatta
+1637,30537841,grid,,68.3225,24.8208,Tando Muhammad Khan
+1638,30519103,grid,,68.415,24.8233,Tando Muhammad Khan
+1639,30519233,grid,,68.5233,24.8233,Badin
+1640,30506786,grid,,68.6225,24.825,Tando Muhammad Khan
+1641,30525759,grid,,68.7258,24.8225,Badin
+1642,30519593,grid,,68.8233,24.8233,Badin
+1643,30626522,grid,,68.9217,24.8092,Badin
+1644,30482125,grid,,69.015,24.8283,Badin
+1645,30519950,grid,,69.1208,24.8233,Badin
+1646,30538921,grid,,69.2225,24.8208,Badin
+1647,30557889,grid,,69.3217,24.8183,Mirpurkhas
+1648,30520308,grid,,69.4192,24.8233,Mirpurkhas
+1649,30564399,grid,,69.5108,24.8175,Tharparkar
+1650,30551963,grid,,69.6192,24.8192,Tharparkar
+1651,30464112,grid,,69.7117,24.8308,Tharparkar
+1652,30539641,grid,,69.8225,24.8208,Tharparkar
+1653,30546043,grid,,69.9217,24.82,Tharparkar
+1654,30464478,grid,,70.0167,24.8308,Tharparkar
+1655,30615396,grid,,70.1217,24.8108,Tharparkar
+1656,30703478,grid,,70.2217,24.7992,Tharparkar
+1657,30508825,grid,,70.3217,24.825,Tharparkar
+1658,30464954,grid,,70.4133,24.8308,Tharparkar
+1659,30578178,grid,,70.5217,24.8158,Tharparkar
+1660,30553145,grid,,70.6042,24.8192,Tharparkar
+1661,30597259,grid,,70.715,24.8133,Tharparkar
+1662,30603664,grid,,70.8167,24.8125,Tharparkar
+1663,30572380,grid,,70.9258,24.8167,Tharparkar
+1664,30767259,grid,,71.0142,24.7908,Tharparkar
+1665,31001318,grid,,67.1017,24.7592,Karachi
+1666,30945039,grid,,67.325,24.7667,Karachi
+1667,31416432,grid,,67.465,24.7042,Thatta
+1668,31290854,grid,,67.5333,24.7208,Karachi
+1669,31265830,grid,,67.6233,24.7242,Thatta
+1670,31316220,grid,,67.7283,24.7175,Thatta
+1671,31284917,grid,,67.8217,24.7217,Thatta
+1672,31291320,grid,,67.9217,24.7208,Thatta
+1673,31373141,grid,,68.04,24.71,Thatta
+1674,31285283,grid,,68.1267,24.7217,Thatta
+1675,31304244,grid,,68.22,24.7192,Thatta
+1676,31291796,grid,,68.3183,24.7208,Thatta
+1677,31354748,grid,,68.42,24.7125,Badin
+1678,31292045,grid,,68.5258,24.7208,Badin
+1679,31248181,grid,,68.6233,24.7267,Badin
+1680,31329990,grid,,68.7317,24.7158,Badin
+1681,31311245,grid,,68.8183,24.7183,Badin
+1682,31279952,grid,,68.92,24.7225,Badin
+1683,31292640,grid,,69.0217,24.7208,Badin
+1684,31305322,grid,,69.1183,24.7192,Badin
+1685,31267750,grid,,69.2233,24.7242,Badin
+1686,31293000,grid,,69.3217,24.7208,Tharparkar
+1687,31362233,grid,,69.4217,24.7117,Tharparkar
+1688,31305806,grid,,69.5217,24.7192,Tharparkar
+1689,31299643,grid,,69.6217,24.72,Tharparkar
+1690,31236950,grid,,69.7358,24.7283,Tharparkar
+1691,31268464,grid,,69.8183,24.7242,Tharparkar
+1692,31293719,grid,,69.9208,24.7208,Tharparkar
+1693,31325243,grid,,70.0117,24.7167,Tharparkar
+1694,31306526,grid,,70.1217,24.7192,Tharparkar
+1695,31281526,grid,,70.2317,24.7225,Tharparkar
+1696,31281634,grid,,70.3217,24.7225,Tharparkar
+1697,31237782,grid,,70.4292,24.7283,Tharparkar
+1698,31143650,grid,,70.5233,24.7408,Tharparkar
+1699,31344824,grid,,70.6217,24.7142,Tharparkar
+1700,31294681,grid,,70.7225,24.7208,Tharparkar
+1701,31307364,grid,,70.82,24.7192,Tharparkar
+1702,31250936,grid,,70.9192,24.7267,Tharparkar
+1703,31295041,grid,,71.0225,24.7208,Tharparkar
+1704,32050963,grid,,67.4217,24.62,Thatta
+1705,31988253,grid,,67.5217,24.6283,Thatta
+1706,31963246,grid,,67.6258,24.6317,Thatta
+1707,32063886,grid,,67.7192,24.6183,Thatta
+1708,32026315,grid,,67.825,24.6233,Thatta
+1709,32038997,grid,,67.9217,24.6217,Thatta
+1710,32064251,grid,,68.0233,24.6183,Thatta
+1711,31957562,grid,,68.125,24.6325,Thatta
+1712,32039356,grid,,68.2208,24.6217,Thatta
+1713,32039476,grid,,68.3208,24.6217,Thatta
+1714,32033301,grid,,68.4108,24.6225,Badin
+1715,32039713,grid,,68.5183,24.6217,Badin
+1716,32046120,grid,,68.6217,24.6208,Badin
+1717,32039957,grid,,68.7217,24.6217,Badin
+1718,32046358,grid,,68.82,24.6208,Badin
+1719,32040197,grid,,68.9217,24.6217,Badin
+1720,32027754,grid,,69.0242,24.6233,Badin
+1721,32046713,grid,,69.1158,24.6208,Badin
+1722,31996576,grid,,69.2217,24.6275,Badin
+1723,31971557,grid,,69.3158,24.6308,Tharparkar
+1724,32122476,grid,,69.4217,24.6108,Tharparkar
+1725,31996932,grid,,69.5183,24.6275,Tharparkar
+1726,32072456,grid,,69.625,24.6175,Tharparkar
+1727,32066296,grid,,69.7275,24.6183,Tharparkar
+1728,32047564,grid,,69.825,24.6208,Tharparkar
+1729,32047680,grid,,69.9217,24.6208,Tharparkar
+1730,32079218,grid,,70.0242,24.6167,Tharparkar
+1731,32142187,grid,,70.14,24.6083,Tharparkar
+1732,32041757,grid,,70.2217,24.6217,Tharparkar
+1733,32073270,grid,,70.3033,24.6175,Tharparkar
+1734,32042004,grid,,70.4275,24.6217,Tharparkar
+1735,31991848,grid,,70.5175,24.6283,Tharparkar
+1736,32017105,grid,,70.6217,24.625,Tharparkar
+1737,32092625,grid,,70.725,24.615,Tharparkar
+1738,32149313,grid,,70.8425,24.6075,Tharparkar
+1739,32074003,grid,,70.9142,24.6175,Tharparkar
+1740,31986161,grid,,71.0142,24.6292,Tharparkar
+1741,32515947,grid,,67.4567,24.5583,Thatta
+1742,32742215,grid,,67.5233,24.5283,Thatta
+1743,32780026,grid,,67.6175,24.5233,Thatta
+1744,32723582,grid,,67.7033,24.5308,Thatta
+1745,32799119,grid,,67.8208,24.5208,Thatta
+1746,32799245,grid,,67.9258,24.5208,Thatta
+1747,32793067,grid,,68.0133,24.5217,Thatta
+1748,32749212,grid,,68.1183,24.5275,Thatta
+1749,32805866,grid,,68.2075,24.52,Thatta
+1750,32799720,grid,,68.3217,24.5208,Thatta
+1751,32837532,grid,,68.4167,24.5158,Badin
+1752,32818809,grid,,68.5217,24.5183,Badin
+1753,32749823,grid,,68.6275,24.5275,Badin
+1754,32731091,grid,,68.725,24.53,Badin
+1755,32800325,grid,,68.8258,24.5208,Badin
+1756,32750169,grid,,68.9158,24.5275,Badin
+1757,32787993,grid,,69.0208,24.5225,Badin
+1758,32800680,grid,,69.1217,24.5208,Badin
+1759,32656289,grid,,69.22,24.54,Badin
+1760,32807201,grid,,69.32,24.52,Tharparkar
+1761,32851300,grid,,69.4183,24.5142,Tharparkar
+1762,32895403,grid,,69.52,24.5083,Tharparkar
+1763,32788711,grid,,69.6192,24.5225,Tharparkar
+1764,32851669,grid,,69.7258,24.5142,Tharparkar
+1765,32776387,grid,,69.8208,24.5242,Tharparkar
+1766,32745076,grid,,69.9075,24.5283,Tharparkar
+1767,32864592,grid,,70.0233,24.5125,Tharparkar
+1768,32682491,grid,,70.1117,24.5367,Tharparkar
+1769,32770592,grid,,70.2275,24.525,Tharparkar
+1770,32582204,grid,,70.3125,24.55,Tharparkar
+1771,32770830,grid,,70.4258,24.525,Tharparkar
+1772,32752102,grid,,70.5267,24.5275,Tharparkar
+1773,32802482,grid,,70.6233,24.5208,Tharparkar
+1774,32620414,grid,,70.7392,24.545,Tharparkar
+1775,32727320,grid,,70.8183,24.5308,Tharparkar
+1776,32721185,grid,,70.9417,24.5317,Tharparkar
+1777,32809212,grid,,70.9958,24.52,Tharparkar
+1778,33251151,grid,,67.5342,24.4608,Thatta
+1779,33596799,grid,,67.6033,24.415,Thatta
+1780,33508975,grid,,67.7183,24.4267,Thatta
+1781,33553080,grid,,67.8217,24.4208,Thatta
+1782,33597184,grid,,67.9242,24.415,Thatta
+1783,33565884,grid,,68.02,24.4192,Thatta
+1784,33547155,grid,,68.12,24.4217,Thatta
+1785,33484447,grid,,68.2217,24.43,Thatta
+1786,33553681,grid,,68.3225,24.4208,Thatta
+1787,33547510,grid,,68.4158,24.4217,Thatta
+1788,33553921,grid,,68.5225,24.4208,Badin
+1789,33459795,grid,,68.6217,24.4333,Badin
+1790,33497624,grid,,68.7308,24.4283,Badin
+1791,33554280,grid,,68.8217,24.4208,Badin
+1792,33554400,grid,,68.9217,24.4208,Badin
+1793,33548228,grid,,69.0142,24.4217,Badin
+1794,33586056,grid,,69.1225,24.4167,Tharparkar
+1795,33554762,grid,,69.2233,24.4208,Tharparkar
+1796,33580002,grid,,69.3133,24.4175,Tharparkar
+1797,33511015,grid,,69.4183,24.4267,Tharparkar
+1798,33504853,grid,,69.5192,24.4275,Tharparkar
+1799,33523833,grid,,69.6283,24.425,Tharparkar
+1800,33599347,grid,,69.7267,24.415,Tharparkar
+1801,33568061,grid,,69.8342,24.4192,Tharparkar
+1802,33530465,grid,,69.9192,24.4242,Tharparkar
+1803,33920135,grid,,70.0225,24.3725,Tharparkar
+1804,33511851,grid,,70.115,24.4267,Tharparkar
+1805,33555960,grid,,70.2217,24.4208,Tharparkar
+1806,33593795,grid,,70.3358,24.4158,Tharparkar
+1807,33857798,grid,,70.4333,24.3808,Tharparkar
+1808,33675703,grid,,70.5267,24.405,Tharparkar
+1809,33656936,grid,,70.595,24.4075,Tharparkar
+1810,33657079,grid,,70.7142,24.4075,Tharparkar
+1811,33694926,grid,,70.8383,24.4025,Tharparkar
+1812,33575649,grid,,70.9217,24.4183,Tharparkar
+1813,33550629,grid,,71.015,24.4217,Tharparkar
+1814,33651264,grid,,71.1042,24.4083,Tharparkar
+1815,34551768,grid,,67.5642,24.2883,Thatta
+1816,34287946,grid,,67.6175,24.3233,Thatta
+1817,34338335,grid,,67.7217,24.3167,Thatta
+1818,34451503,grid,,67.7833,24.3017,Thatta
+1819,34219199,grid,,67.9225,24.3325,Thatta
+1820,34250746,grid,,68.0325,24.3283,Thatta
+1821,34420495,grid,,68.1225,24.3058,Thatta
+1822,34332655,grid,,68.2242,24.3175,Thatta
+1823,34307640,grid,,68.3217,24.3208,Thatta
+1824,34339156,grid,,68.4058,24.3167,Thatta
+1825,34150836,grid,,68.5475,24.3417,Badin
+1826,34163490,grid,,68.6208,24.34,Badin
+1827,34490364,grid,,68.7525,24.2967,Thatta
+1828,34301957,grid,,68.8217,24.3217,Badin
+1829,34145002,grid,,68.9217,24.3425,Badin
+1830,34258257,grid,,69.0558,24.3275,Badin
+1831,34270914,grid,,69.1317,24.3258,Tharparkar
+1832,34113947,grid,,69.2217,24.3467,Tharparkar
+1833,34308840,grid,,69.3217,24.3208,Tharparkar
+1834,34195837,grid,,69.3975,24.3358,Tharparkar
+1835,34654664,grid,,69.5375,24.275,Tharparkar
+1836,34133246,grid,,69.5967,24.3442,Tharparkar
+1837,34208793,grid,,69.7225,24.3342,Tharparkar
+1838,33963876,grid,,69.8225,24.3667,Tharparkar
+1839,34127364,grid,,69.9308,24.345,Tharparkar
+1840,34196604,grid,,70.0367,24.3358,Tharparkar
+1841,34479444,grid,,70.1242,24.2983,Tharparkar
+1842,34309920,grid,,70.2217,24.3208,Tharparkar
+1843,34108988,grid,,70.325,24.3475,Tharparkar
+1844,34021108,grid,,70.3933,24.3592,Tharparkar
+1845,34285264,grid,,70.6183,24.3242,Tharparkar
+1846,34184886,grid,,70.7433,24.3375,Tharparkar
+1847,34279224,grid,,70.8208,24.325,Tharparkar
+1848,34304476,grid,,70.9208,24.3217,Tharparkar
+1849,34160100,grid,,71.0317,24.3408,Tharparkar
+1850,35085776,grid,,67.525,24.2175,Thatta
+1851,35079604,grid,,67.6175,24.2183,Thatta
+1852,35129991,grid,,67.72,24.2117,Thatta
+1853,35211792,grid,,67.8217,24.2008,Thatta
+1854,35042268,grid,,67.9192,24.2233,Thatta
+1855,35029825,grid,,68.0217,24.225,Thatta
+1856,35061360,grid,,68.1217,24.2208,Thatta
+1857,34910671,grid,,68.2075,24.2408,Thatta
+1858,34942249,grid,,68.3433,24.2367,Thatta
+1859,34753855,grid,,68.4233,24.2617,Thatta
+1860,35125071,grid,,68.8558,24.2125,Badin
+1861,34968037,grid,,68.89,24.2333,Badin
+1862,35024740,grid,,69.02,24.2258,Badin
+1863,34848953,grid,,69.1342,24.2492,Tharparkar
+1864,34918177,grid,,69.2267,24.24,Tharparkar
+1865,34748697,grid,,69.3608,24.2625,Tharparkar
+1866,34830483,grid,,69.45,24.2517,Tharparkar
+1867,34924811,grid,,69.5192,24.2392,Tharparkar
+1868,34862128,grid,,69.6417,24.2475,Tharparkar
+1869,35232894,grid,,69.6992,24.1983,Tharparkar
+1870,35302431,grid,,70.0525,24.1892,Tharparkar
+1871,34931775,grid,,70.0867,24.2383,Tharparkar
+1872,34995251,grid,,70.625,24.23,Tharparkar
+1873,35108462,grid,,70.7225,24.215,Tharparkar
+1874,35045751,grid,,70.8217,24.2233,Tharparkar
+1875,34825934,grid,,70.895,24.2525,Tharparkar
+1876,35707696,grid,,67.4442,24.135,Thatta
+1877,35613559,grid,,67.5342,24.1475,Thatta
+1878,35827285,grid,,67.6208,24.1192,Thatta
+1879,35751994,grid,,67.7083,24.1292,Thatta
+1880,35544886,grid,,67.9008,24.1567,Thatta
+1881,35469663,grid,,68.045,24.1667,Thatta
+1882,35759016,grid,,68.3242,24.1283,Thatta
+1883,35872187,grid,,68.3883,24.1133,Thatta
+1884,35465401,grid,,69.7292,24.1675,Tharparkar
+1885,35540886,grid,,69.8033,24.1575,Tharparkar
+1886,35465624,grid,,69.915,24.1675,Tharparkar
+1887,35465740,grid,,70.0117,24.1675,Tharparkar
+1888,36764814,grid,,68.7558,23.995,Thatta
+1889,36953302,grid,,68.7542,23.97,Thatta
