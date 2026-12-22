@@ -1,0 +1,2301 @@
+set,run,area,within_30,within_60,within_120
+osm,0,Badin,0.95101,0.99957,1.0
+osm,0,Dadu,0.31654,0.94911,0.99512
+osm,0,Ghotki,0.44535,0.97639,0.99898
+osm,0,Hyderabad,0.9894,0.99788,0.99919
+osm,0,Jacobabad,0.72904,0.99751,1.0
+osm,0,Jamshoro,0.86267,0.95978,0.98759
+osm,0,Karachi,0.99933,0.99993,1.0
+osm,0,Kashmore,0.24186,0.9594,0.99932
+osm,0,Khairpur,0.74246,0.95059,0.99202
+osm,0,Matiari,0.97354,0.99586,0.99734
+osm,0,Mirpurkhas,0.89572,1.0,1.0
+osm,0,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,0,Nawabshah,0.87501,0.99448,0.99916
+osm,0,Qambar Shahdadkot,0.90739,0.9781,0.99454
+osm,0,Sanghar,0.94312,0.99542,0.999
+osm,0,Shikarpur,0.95678,0.99835,0.99966
+osm,0,Sukkur,0.75159,0.94851,0.99992
+osm,0,Tando Allahyar,0.97919,1.0,1.0
+osm,0,Tando Muhammad Khan,0.66501,0.9991,1.0
+osm,0,Tharparkar,0.34286,0.64883,0.91953
+osm,0,Thatta,0.57139,0.84015,0.95823
+osm,0,Umerkot,0.95665,1.0,1.0
+osm,0,Sindh,0.83862,0.97321,0.99489
+osm,1,Badin,0.95226,0.99957,1.0
+osm,1,Dadu,0.31654,0.94911,0.99512
+osm,1,Ghotki,0.44535,0.97639,0.99898
+osm,1,Hyderabad,0.9884,0.99788,0.99919
+osm,1,Jacobabad,0.72904,0.9972,1.0
+osm,1,Jamshoro,0.86267,0.95978,0.98759
+osm,1,Karachi,0.99933,0.99993,1.0
+osm,1,Kashmore,0.24186,0.9594,0.99932
+osm,1,Khairpur,0.73919,0.94293,0.99202
+osm,1,Matiari,0.97354,0.99586,0.99734
+osm,1,Mirpurkhas,0.89572,1.0,1.0
+osm,1,Naushehro Feroze,0.41663,0.95553,0.99992
+osm,1,Nawabshah,0.87501,0.99441,0.99916
+osm,1,Qambar Shahdadkot,0.89316,0.97795,0.99454
+osm,1,Sanghar,0.9552,0.99542,0.999
+osm,1,Shikarpur,0.92781,0.99835,0.99966
+osm,1,Sukkur,0.75759,0.94851,0.99992
+osm,1,Tando Allahyar,0.98093,1.0,1.0
+osm,1,Tando Muhammad Khan,0.65735,0.9991,1.0
+osm,1,Tharparkar,0.34251,0.64883,0.91953
+osm,1,Thatta,0.59298,0.83785,0.95823
+osm,1,Umerkot,0.95573,1.0,1.0
+osm,1,Sindh,0.83145,0.97194,0.99489
+osm,2,Badin,0.95188,0.99957,1.0
+osm,2,Dadu,0.31647,0.94911,0.99512
+osm,2,Ghotki,0.03862,0.76625,0.99707
+osm,2,Hyderabad,0.98949,0.99788,0.99919
+osm,2,Jacobabad,0.72904,0.99751,1.0
+osm,2,Jamshoro,0.86267,0.95978,0.98759
+osm,2,Karachi,0.99933,0.99993,1.0
+osm,2,Kashmore,0.21574,0.94779,0.99932
+osm,2,Khairpur,0.72922,0.95059,0.99202
+osm,2,Matiari,0.97354,0.99586,0.99734
+osm,2,Mirpurkhas,0.87809,1.0,1.0
+osm,2,Naushehro Feroze,0.29743,0.97307,0.99992
+osm,2,Nawabshah,0.87501,0.99448,0.99916
+osm,2,Qambar Shahdadkot,0.90066,0.97808,0.99454
+osm,2,Sanghar,0.95535,0.99526,0.999
+osm,2,Shikarpur,0.95658,0.99835,0.99966
+osm,2,Sukkur,0.69315,0.94684,0.99992
+osm,2,Tando Allahyar,0.98093,1.0,1.0
+osm,2,Tando Muhammad Khan,0.66501,0.9991,1.0
+osm,2,Tharparkar,0.34286,0.64883,0.91953
+osm,2,Thatta,0.57024,0.83419,0.95823
+osm,2,Umerkot,0.95057,0.99971,1.0
+osm,2,Sindh,0.81129,0.9663,0.99483
+osm,3,Badin,0.94911,0.99957,1.0
+osm,3,Dadu,0.31654,0.9405,0.99512
+osm,3,Ghotki,0.44535,0.97639,0.99898
+osm,3,Hyderabad,0.98835,0.99611,0.99919
+osm,3,Jacobabad,0.6718,0.98907,1.0
+osm,3,Jamshoro,0.8625,0.95898,0.98759
+osm,3,Karachi,0.99933,0.99993,1.0
+osm,3,Kashmore,0.24186,0.9594,0.99932
+osm,3,Khairpur,0.74246,0.95059,0.99202
+osm,3,Matiari,0.97354,0.99586,0.99734
+osm,3,Mirpurkhas,0.89463,1.0,1.0
+osm,3,Naushehro Feroze,0.55821,0.96504,0.99992
+osm,3,Nawabshah,0.75827,0.98572,0.99916
+osm,3,Qambar Shahdadkot,0.90213,0.97724,0.99247
+osm,3,Sanghar,0.95325,0.99542,0.999
+osm,3,Shikarpur,0.95678,0.99835,0.99966
+osm,3,Sukkur,0.75066,0.94851,0.99992
+osm,3,Tando Allahyar,0.97919,1.0,1.0
+osm,3,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,3,Tharparkar,0.34286,0.64883,0.91953
+osm,3,Thatta,0.55211,0.82471,0.95823
+osm,3,Umerkot,0.95427,1.0,1.0
+osm,3,Sindh,0.8316,0.97127,0.99476
+osm,4,Badin,0.95227,0.99957,1.0
+osm,4,Dadu,0.31654,0.94911,0.99512
+osm,4,Ghotki,0.44535,0.97639,0.99898
+osm,4,Hyderabad,0.98949,0.99788,0.99919
+osm,4,Jacobabad,0.72904,0.99751,1.0
+osm,4,Jamshoro,0.86267,0.95978,0.98759
+osm,4,Karachi,0.99933,0.99993,1.0
+osm,4,Kashmore,0.24186,0.9594,0.99932
+osm,4,Khairpur,0.74359,0.95059,0.99202
+osm,4,Matiari,0.91429,0.99586,0.99734
+osm,4,Mirpurkhas,0.89572,1.0,1.0
+osm,4,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,4,Nawabshah,0.87488,0.99448,0.99916
+osm,4,Qambar Shahdadkot,0.90862,0.9781,0.99454
+osm,4,Sanghar,0.9532,0.99542,0.999
+osm,4,Shikarpur,0.95658,0.99835,0.99966
+osm,4,Sukkur,0.75556,0.93944,0.99992
+osm,4,Tando Allahyar,0.98093,1.0,1.0
+osm,4,Tando Muhammad Khan,0.66142,0.9991,1.0
+osm,4,Tharparkar,0.33295,0.64331,0.91825
+osm,4,Thatta,0.5751,0.83976,0.95823
+osm,4,Umerkot,0.95665,1.0,1.0
+osm,4,Sindh,0.83877,0.97277,0.99486
+osm,5,Badin,0.923,0.99949,1.0
+osm,5,Dadu,0.31654,0.94911,0.99512
+osm,5,Ghotki,0.44535,0.97639,0.99898
+osm,5,Hyderabad,0.98948,0.99788,0.99919
+osm,5,Jacobabad,0.7257,0.99751,1.0
+osm,5,Jamshoro,0.86267,0.95978,0.98759
+osm,5,Karachi,0.99933,0.99993,1.0
+osm,5,Kashmore,0.24186,0.9594,0.99932
+osm,5,Khairpur,0.74359,0.95059,0.99202
+osm,5,Matiari,0.97354,0.99586,0.99734
+osm,5,Mirpurkhas,0.89572,1.0,1.0
+osm,5,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,5,Nawabshah,0.87501,0.99448,0.99916
+osm,5,Qambar Shahdadkot,0.90528,0.9781,0.99454
+osm,5,Sanghar,0.94508,0.99478,0.999
+osm,5,Shikarpur,0.95644,0.99835,0.99966
+osm,5,Sukkur,0.75759,0.94851,0.99992
+osm,5,Tando Allahyar,0.98067,1.0,1.0
+osm,5,Tando Muhammad Khan,0.56298,0.9991,1.0
+osm,5,Tharparkar,0.27273,0.58227,0.91445
+osm,5,Thatta,0.50086,0.81444,0.95788
+osm,5,Umerkot,0.94008,1.0,1.0
+osm,5,Sindh,0.83243,0.97046,0.99474
+osm,6,Badin,0.95242,0.99957,1.0
+osm,6,Dadu,0.31654,0.94911,0.99512
+osm,6,Ghotki,0.40673,0.95831,0.99898
+osm,6,Hyderabad,0.98936,0.99788,0.99919
+osm,6,Jacobabad,0.72904,0.99751,1.0
+osm,6,Jamshoro,0.86263,0.95978,0.98759
+osm,6,Karachi,0.99933,0.99993,1.0
+osm,6,Kashmore,0.03511,0.63616,0.99213
+osm,6,Khairpur,0.74359,0.95059,0.99202
+osm,6,Matiari,0.97354,0.99586,0.99734
+osm,6,Mirpurkhas,0.89572,1.0,1.0
+osm,6,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,6,Nawabshah,0.85618,0.99443,0.99916
+osm,6,Qambar Shahdadkot,0.90853,0.9781,0.99454
+osm,6,Sanghar,0.95444,0.99345,0.999
+osm,6,Shikarpur,0.95678,0.99835,0.99966
+osm,6,Sukkur,0.75759,0.94851,0.99992
+osm,6,Tando Allahyar,0.98093,1.0,1.0
+osm,6,Tando Muhammad Khan,0.66389,0.9991,1.0
+osm,6,Tharparkar,0.27017,0.57832,0.8651
+osm,6,Thatta,0.57463,0.83663,0.95823
+osm,6,Umerkot,0.95613,1.0,1.0
+osm,6,Sindh,0.83135,0.96352,0.99327
+osm,7,Badin,0.94887,0.99957,1.0
+osm,7,Dadu,0.31654,0.94911,0.99512
+osm,7,Ghotki,0.44535,0.97639,0.99898
+osm,7,Hyderabad,0.98927,0.99788,0.99919
+osm,7,Jacobabad,0.72904,0.9972,1.0
+osm,7,Jamshoro,0.86267,0.95978,0.98759
+osm,7,Karachi,0.99905,0.99993,1.0
+osm,7,Kashmore,0.24186,0.9594,0.99932
+osm,7,Khairpur,0.74359,0.95059,0.99202
+osm,7,Matiari,0.97354,0.99586,0.99734
+osm,7,Mirpurkhas,0.87854,1.0,1.0
+osm,7,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,7,Nawabshah,0.87501,0.99448,0.99916
+osm,7,Qambar Shahdadkot,0.90487,0.97802,0.99454
+osm,7,Sanghar,0.95559,0.99542,0.999
+osm,7,Shikarpur,0.95678,0.99835,0.99966
+osm,7,Sukkur,0.75759,0.94851,0.99992
+osm,7,Tando Allahyar,0.98093,1.0,1.0
+osm,7,Tando Muhammad Khan,0.66503,0.9991,1.0
+osm,7,Tharparkar,0.34286,0.64883,0.91953
+osm,7,Thatta,0.56405,0.83344,0.95823
+osm,7,Umerkot,0.95526,1.0,1.0
+osm,7,Sindh,0.83829,0.97296,0.99489
+osm,8,Badin,0.9466,0.99957,1.0
+osm,8,Dadu,0.31654,0.94911,0.99512
+osm,8,Ghotki,0.40673,0.95831,0.99898
+osm,8,Hyderabad,0.98946,0.99788,0.99919
+osm,8,Jacobabad,0.72904,0.99751,1.0
+osm,8,Jamshoro,0.86249,0.95978,0.98759
+osm,8,Karachi,0.99931,0.99989,1.0
+osm,8,Kashmore,0.03511,0.63616,0.99213
+osm,8,Khairpur,0.7294,0.95059,0.99202
+osm,8,Matiari,0.97354,0.99586,0.99734
+osm,8,Mirpurkhas,0.89341,1.0,1.0
+osm,8,Naushehro Feroze,0.522,0.97279,0.99992
+osm,8,Nawabshah,0.8722,0.99427,0.99916
+osm,8,Qambar Shahdadkot,0.90812,0.9781,0.99454
+osm,8,Sanghar,0.95083,0.99494,0.999
+osm,8,Shikarpur,0.95678,0.99835,0.99966
+osm,8,Sukkur,0.75759,0.94851,0.99992
+osm,8,Tando Allahyar,0.97646,1.0,1.0
+osm,8,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,8,Tharparkar,0.34286,0.64807,0.91953
+osm,8,Thatta,0.556,0.82917,0.95786
+osm,8,Umerkot,0.94205,1.0,1.0
+osm,8,Sindh,0.82933,0.96511,0.99472
+osm,9,Badin,0.95119,0.99957,1.0
+osm,9,Dadu,0.31654,0.94911,0.99512
+osm,9,Ghotki,0.44535,0.97639,0.99898
+osm,9,Hyderabad,0.98949,0.99788,0.99919
+osm,9,Jacobabad,0.72904,0.99751,1.0
+osm,9,Jamshoro,0.86267,0.95978,0.98759
+osm,9,Karachi,0.99933,0.99993,1.0
+osm,9,Kashmore,0.24186,0.9594,0.99932
+osm,9,Khairpur,0.71839,0.93543,0.99202
+osm,9,Matiari,0.97354,0.99586,0.99734
+osm,9,Mirpurkhas,0.89548,1.0,1.0
+osm,9,Naushehro Feroze,0.41663,0.95553,0.99992
+osm,9,Nawabshah,0.87501,0.99441,0.99916
+osm,9,Qambar Shahdadkot,0.90734,0.97795,0.99454
+osm,9,Sanghar,0.94959,0.99494,0.999
+osm,9,Shikarpur,0.92108,0.99835,0.99966
+osm,9,Sukkur,0.75556,0.93944,0.99992
+osm,9,Tando Allahyar,0.98093,1.0,1.0
+osm,9,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,9,Tharparkar,0.34193,0.64591,0.91953
+osm,9,Thatta,0.58139,0.83447,0.95823
+osm,9,Umerkot,0.95639,1.0,1.0
+osm,9,Sindh,0.83052,0.97109,0.99489
+osm,10,Badin,0.94736,0.99957,1.0
+osm,10,Dadu,0.31654,0.94911,0.99512
+osm,10,Ghotki,0.40673,0.95831,0.99898
+osm,10,Hyderabad,0.98949,0.99788,0.99919
+osm,10,Jacobabad,0.67625,0.98907,1.0
+osm,10,Jamshoro,0.86255,0.95978,0.98759
+osm,10,Karachi,0.99932,0.99989,1.0
+osm,10,Kashmore,0.03511,0.63616,0.99213
+osm,10,Khairpur,0.74359,0.95059,0.99202
+osm,10,Matiari,0.97354,0.99586,0.99734
+osm,10,Mirpurkhas,0.89369,1.0,1.0
+osm,10,Naushehro Feroze,0.57887,0.97453,0.99992
+osm,10,Nawabshah,0.8722,0.99427,0.99916
+osm,10,Qambar Shahdadkot,0.90809,0.9781,0.99454
+osm,10,Sanghar,0.95559,0.99542,0.999
+osm,10,Shikarpur,0.95678,0.99835,0.99966
+osm,10,Sukkur,0.75759,0.94851,0.99992
+osm,10,Tando Allahyar,0.97646,1.0,1.0
+osm,10,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,10,Tharparkar,0.34286,0.64883,0.91953
+osm,10,Thatta,0.57742,0.83249,0.95786
+osm,10,Umerkot,0.95584,1.0,1.0
+osm,10,Sindh,0.8327,0.96519,0.99472
+osm,11,Badin,0.95025,0.99957,1.0
+osm,11,Dadu,0.31654,0.94911,0.99512
+osm,11,Ghotki,0.44535,0.97639,0.99898
+osm,11,Hyderabad,0.98946,0.99788,0.99919
+osm,11,Jacobabad,0.72904,0.99751,1.0
+osm,11,Jamshoro,0.86267,0.95978,0.98759
+osm,11,Karachi,0.99933,0.99993,1.0
+osm,11,Kashmore,0.24186,0.9594,0.99932
+osm,11,Khairpur,0.73984,0.94293,0.99202
+osm,11,Matiari,0.97354,0.99586,0.99734
+osm,11,Mirpurkhas,0.89479,1.0,1.0
+osm,11,Naushehro Feroze,0.41663,0.95553,0.99992
+osm,11,Nawabshah,0.87488,0.99441,0.99916
+osm,11,Qambar Shahdadkot,0.9089,0.9781,0.99454
+osm,11,Sanghar,0.94853,0.99493,0.999
+osm,11,Shikarpur,0.95678,0.99835,0.99966
+osm,11,Sukkur,0.75759,0.94851,0.99992
+osm,11,Tando Allahyar,0.98093,1.0,1.0
+osm,11,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,11,Tharparkar,0.33295,0.64331,0.91825
+osm,11,Thatta,0.59391,0.84065,0.95823
+osm,11,Umerkot,0.95665,1.0,1.0
+osm,11,Sindh,0.83285,0.97189,0.99486
+osm,12,Badin,0.95117,0.99957,1.0
+osm,12,Dadu,0.21641,0.68084,0.99098
+osm,12,Ghotki,0.44535,0.97639,0.99898
+osm,12,Hyderabad,0.98949,0.99788,0.99919
+osm,12,Jacobabad,0.72904,0.99751,1.0
+osm,12,Jamshoro,0.63044,0.89542,0.98759
+osm,12,Karachi,0.99933,0.99993,1.0
+osm,12,Kashmore,0.24186,0.9594,0.99932
+osm,12,Khairpur,0.74359,0.95059,0.99202
+osm,12,Matiari,0.97354,0.99586,0.99734
+osm,12,Mirpurkhas,0.89572,1.0,1.0
+osm,12,Naushehro Feroze,0.5797,0.97416,0.99903
+osm,12,Nawabshah,0.87501,0.99448,0.99916
+osm,12,Qambar Shahdadkot,0.89532,0.97721,0.99247
+osm,12,Sanghar,0.95347,0.99527,0.999
+osm,12,Shikarpur,0.95658,0.99835,0.99966
+osm,12,Sukkur,0.75759,0.94851,0.99992
+osm,12,Tando Allahyar,0.97919,1.0,1.0
+osm,12,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,12,Tharparkar,0.27017,0.57832,0.8651
+osm,12,Thatta,0.57942,0.83339,0.95823
+osm,12,Umerkot,0.95488,1.0,1.0
+osm,12,Sindh,0.8273,0.95944,0.9931
+osm,13,Badin,0.95211,0.99957,1.0
+osm,13,Dadu,0.31654,0.94911,0.99512
+osm,13,Ghotki,0.44535,0.97639,0.99898
+osm,13,Hyderabad,0.98949,0.99788,0.99919
+osm,13,Jacobabad,0.72904,0.99751,1.0
+osm,13,Jamshoro,0.86267,0.95978,0.98759
+osm,13,Karachi,0.99933,0.99993,1.0
+osm,13,Kashmore,0.24186,0.9594,0.99932
+osm,13,Khairpur,0.72149,0.94309,0.99202
+osm,13,Matiari,0.97354,0.99586,0.99734
+osm,13,Mirpurkhas,0.89548,1.0,1.0
+osm,13,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,13,Nawabshah,0.87023,0.99448,0.99916
+osm,13,Qambar Shahdadkot,0.88779,0.97788,0.99454
+osm,13,Sanghar,0.94565,0.99542,0.999
+osm,13,Shikarpur,0.95678,0.99835,0.99966
+osm,13,Sukkur,0.75759,0.94851,0.99992
+osm,13,Tando Allahyar,0.98093,1.0,1.0
+osm,13,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,13,Tharparkar,0.34286,0.64766,0.91953
+osm,13,Thatta,0.59155,0.84065,0.95823
+osm,13,Umerkot,0.95637,1.0,1.0
+osm,13,Sindh,0.83723,0.97282,0.99489
+osm,14,Badin,0.94894,0.99957,1.0
+osm,14,Dadu,0.31654,0.94911,0.99512
+osm,14,Ghotki,0.44535,0.97639,0.99898
+osm,14,Hyderabad,0.98949,0.99788,0.99919
+osm,14,Jacobabad,0.71667,0.99205,1.0
+osm,14,Jamshoro,0.80071,0.95866,0.98759
+osm,14,Karachi,0.99933,0.99993,1.0
+osm,14,Kashmore,0.24186,0.9594,0.99932
+osm,14,Khairpur,0.74359,0.95059,0.99202
+osm,14,Matiari,0.97354,0.99586,0.99734
+osm,14,Mirpurkhas,0.89572,0.99961,1.0
+osm,14,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,14,Nawabshah,0.87501,0.99448,0.99916
+osm,14,Qambar Shahdadkot,0.90278,0.9781,0.99454
+osm,14,Sanghar,0.95396,0.99542,0.999
+osm,14,Shikarpur,0.95079,0.99835,0.99966
+osm,14,Sukkur,0.75759,0.94851,0.99992
+osm,14,Tando Allahyar,0.98093,1.0,1.0
+osm,14,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,14,Tharparkar,0.34286,0.64883,0.91953
+osm,14,Thatta,0.59161,0.84065,0.95823
+osm,14,Umerkot,0.93458,1.0,1.0
+osm,14,Sindh,0.83731,0.97308,0.99489
+osm,15,Badin,0.94911,0.99957,1.0
+osm,15,Dadu,0.31654,0.94911,0.99512
+osm,15,Ghotki,0.44535,0.97639,0.99898
+osm,15,Hyderabad,0.98194,0.99788,0.99919
+osm,15,Jacobabad,0.72904,0.99751,1.0
+osm,15,Jamshoro,0.86263,0.95978,0.98759
+osm,15,Karachi,0.99933,0.99993,1.0
+osm,15,Kashmore,0.24186,0.9594,0.99932
+osm,15,Khairpur,0.74359,0.94833,0.99202
+osm,15,Matiari,0.97354,0.99586,0.99734
+osm,15,Mirpurkhas,0.89555,1.0,1.0
+osm,15,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,15,Nawabshah,0.87501,0.99448,0.99916
+osm,15,Qambar Shahdadkot,0.90824,0.9781,0.99454
+osm,15,Sanghar,0.95184,0.99542,0.999
+osm,15,Shikarpur,0.95644,0.99835,0.99966
+osm,15,Sukkur,0.75759,0.94828,0.99992
+osm,15,Tando Allahyar,0.98093,1.0,1.0
+osm,15,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,15,Tharparkar,0.34252,0.64817,0.91953
+osm,15,Thatta,0.57696,0.83447,0.95823
+osm,15,Umerkot,0.95445,1.0,1.0
+osm,15,Sindh,0.83898,0.97287,0.99489
+osm,16,Badin,0.94512,0.99957,1.0
+osm,16,Dadu,0.31654,0.94911,0.99512
+osm,16,Ghotki,0.44535,0.97639,0.99898
+osm,16,Hyderabad,0.98948,0.99788,0.99919
+osm,16,Jacobabad,0.72904,0.99751,1.0
+osm,16,Jamshoro,0.86267,0.95978,0.98759
+osm,16,Karachi,0.99933,0.99993,1.0
+osm,16,Kashmore,0.24186,0.9594,0.99932
+osm,16,Khairpur,0.73984,0.94293,0.99202
+osm,16,Matiari,0.97354,0.99586,0.99734
+osm,16,Mirpurkhas,0.89118,1.0,1.0
+osm,16,Naushehro Feroze,0.41663,0.95553,0.99992
+osm,16,Nawabshah,0.87501,0.99441,0.99916
+osm,16,Qambar Shahdadkot,0.90822,0.9781,0.99454
+osm,16,Sanghar,0.95522,0.99527,0.999
+osm,16,Shikarpur,0.95678,0.99835,0.99966
+osm,16,Sukkur,0.75759,0.94851,0.99992
+osm,16,Tando Allahyar,0.97646,1.0,1.0
+osm,16,Tando Muhammad Khan,0.61419,0.9991,1.0
+osm,16,Tharparkar,0.27273,0.63836,0.9145
+osm,16,Thatta,0.59336,0.84065,0.95823
+osm,16,Umerkot,0.92611,1.0,1.0
+osm,16,Sindh,0.83012,0.97177,0.99476
+osm,17,Badin,0.94874,0.99957,1.0
+osm,17,Dadu,0.2788,0.94192,0.99512
+osm,17,Ghotki,0.03862,0.76625,0.99707
+osm,17,Hyderabad,0.98949,0.99788,0.99919
+osm,17,Jacobabad,0.72904,0.99751,1.0
+osm,17,Jamshoro,0.86253,0.95978,0.98759
+osm,17,Karachi,0.99933,0.99993,1.0
+osm,17,Kashmore,0.21574,0.94779,0.99932
+osm,17,Khairpur,0.74359,0.95059,0.99202
+osm,17,Matiari,0.97295,0.99586,0.99734
+osm,17,Mirpurkhas,0.89014,1.0,1.0
+osm,17,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,17,Nawabshah,0.87501,0.99448,0.99916
+osm,17,Qambar Shahdadkot,0.90671,0.9781,0.99454
+osm,17,Sanghar,0.95505,0.99498,0.999
+osm,17,Shikarpur,0.95615,0.99835,0.99966
+osm,17,Sukkur,0.69112,0.93777,0.99992
+osm,17,Tando Allahyar,0.96897,1.0,1.0
+osm,17,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,17,Tharparkar,0.20385,0.53763,0.83898
+osm,17,Thatta,0.586,0.84015,0.95823
+osm,17,Umerkot,0.93827,0.99868,1.0
+osm,17,Sindh,0.81912,0.96301,0.99266
+osm,18,Badin,0.95188,0.99957,1.0
+osm,18,Dadu,0.31654,0.9405,0.99512
+osm,18,Ghotki,0.44535,0.97639,0.99898
+osm,18,Hyderabad,0.98949,0.99788,0.99919
+osm,18,Jacobabad,0.72542,0.99293,1.0
+osm,18,Jamshoro,0.86267,0.95978,0.98759
+osm,18,Karachi,0.99933,0.99993,1.0
+osm,18,Kashmore,0.24186,0.9594,0.99932
+osm,18,Khairpur,0.73984,0.94293,0.99202
+osm,18,Matiari,0.90141,0.99586,0.99734
+osm,18,Mirpurkhas,0.89572,1.0,1.0
+osm,18,Naushehro Feroze,0.41663,0.95553,0.99992
+osm,18,Nawabshah,0.87488,0.99441,0.99916
+osm,18,Qambar Shahdadkot,0.90355,0.97724,0.99247
+osm,18,Sanghar,0.95542,0.99542,0.999
+osm,18,Shikarpur,0.95678,0.99835,0.99966
+osm,18,Sukkur,0.75759,0.94851,0.99992
+osm,18,Tando Allahyar,0.98093,1.0,1.0
+osm,18,Tando Muhammad Khan,0.66501,0.9991,1.0
+osm,18,Tharparkar,0.33845,0.64245,0.91953
+osm,18,Thatta,0.5769,0.83356,0.95786
+osm,18,Umerkot,0.95135,1.0,1.0
+osm,18,Sindh,0.83166,0.97117,0.99474
+osm,19,Badin,0.95131,0.99957,1.0
+osm,19,Dadu,0.31654,0.94911,0.99512
+osm,19,Ghotki,0.44535,0.97639,0.99898
+osm,19,Hyderabad,0.98949,0.99788,0.99919
+osm,19,Jacobabad,0.72171,0.99293,1.0
+osm,19,Jamshoro,0.86267,0.95978,0.98759
+osm,19,Karachi,0.99933,0.99993,1.0
+osm,19,Kashmore,0.24186,0.9594,0.99932
+osm,19,Khairpur,0.74294,0.95059,0.99202
+osm,19,Matiari,0.97354,0.99586,0.99734
+osm,19,Mirpurkhas,0.87829,1.0,1.0
+osm,19,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,19,Nawabshah,0.85618,0.99443,0.99916
+osm,19,Qambar Shahdadkot,0.90887,0.97804,0.99454
+osm,19,Sanghar,0.9535,0.99542,0.999
+osm,19,Shikarpur,0.95678,0.99835,0.99966
+osm,19,Sukkur,0.75759,0.94851,0.99992
+osm,19,Tando Allahyar,0.98093,1.0,1.0
+osm,19,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,19,Tharparkar,0.13812,0.53403,0.83395
+osm,19,Thatta,0.59384,0.84065,0.95823
+osm,19,Umerkot,0.95555,0.99868,1.0
+osm,19,Sindh,0.83332,0.97,0.99258
+osm,20,Badin,0.94762,0.99949,1.0
+osm,20,Dadu,0.31654,0.94911,0.99512
+osm,20,Ghotki,0.44535,0.97639,0.99898
+osm,20,Hyderabad,0.98949,0.99788,0.99919
+osm,20,Jacobabad,0.72904,0.99751,1.0
+osm,20,Jamshoro,0.86267,0.95978,0.98759
+osm,20,Karachi,0.99933,0.99993,1.0
+osm,20,Kashmore,0.24186,0.9594,0.99932
+osm,20,Khairpur,0.74214,0.95059,0.99202
+osm,20,Matiari,0.97354,0.99586,0.99734
+osm,20,Mirpurkhas,0.89572,1.0,1.0
+osm,20,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,20,Nawabshah,0.87501,0.99448,0.99916
+osm,20,Qambar Shahdadkot,0.90267,0.97796,0.99413
+osm,20,Sanghar,0.95559,0.99542,0.999
+osm,20,Shikarpur,0.92781,0.99835,0.99966
+osm,20,Sukkur,0.75759,0.94851,0.99992
+osm,20,Tando Allahyar,0.98093,1.0,1.0
+osm,20,Tando Muhammad Khan,0.56491,0.9991,1.0
+osm,20,Tharparkar,0.34286,0.64883,0.91953
+osm,20,Thatta,0.47624,0.80365,0.95751
+osm,20,Umerkot,0.94432,1.0,1.0
+osm,20,Sindh,0.83387,0.97189,0.99484
+osm,21,Badin,0.95036,0.99957,1.0
+osm,21,Dadu,0.31654,0.9405,0.99512
+osm,21,Ghotki,0.44535,0.97639,0.99898
+osm,21,Hyderabad,0.98949,0.99788,0.99919
+osm,21,Jacobabad,0.7257,0.99751,1.0
+osm,21,Jamshoro,0.86267,0.95978,0.98759
+osm,21,Karachi,0.99911,0.99993,1.0
+osm,21,Kashmore,0.24186,0.9594,0.99932
+osm,21,Khairpur,0.70888,0.95055,0.99202
+osm,21,Matiari,0.97354,0.99586,0.99734
+osm,21,Mirpurkhas,0.89572,1.0,1.0
+osm,21,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,21,Nawabshah,0.87501,0.99448,0.99916
+osm,21,Qambar Shahdadkot,0.90397,0.97724,0.99247
+osm,21,Sanghar,0.94554,0.99542,0.999
+osm,21,Shikarpur,0.92781,0.99835,0.99966
+osm,21,Sukkur,0.75759,0.94851,0.99992
+osm,21,Tando Allahyar,0.97919,1.0,1.0
+osm,21,Tando Muhammad Khan,0.66501,0.9991,1.0
+osm,21,Tharparkar,0.34286,0.64883,0.91953
+osm,21,Thatta,0.59145,0.84065,0.95823
+osm,21,Umerkot,0.95407,1.0,1.0
+osm,21,Sindh,0.83674,0.97285,0.99476
+osm,22,Badin,0.95159,0.99957,1.0
+osm,22,Dadu,0.31654,0.94911,0.99512
+osm,22,Ghotki,0.44535,0.97639,0.99898
+osm,22,Hyderabad,0.9894,0.99788,0.99919
+osm,22,Jacobabad,0.72904,0.99751,1.0
+osm,22,Jamshoro,0.86267,0.95978,0.98759
+osm,22,Karachi,0.99933,0.99993,1.0
+osm,22,Kashmore,0.24186,0.9594,0.99932
+osm,22,Khairpur,0.74359,0.95059,0.99202
+osm,22,Matiari,0.97209,0.99586,0.99734
+osm,22,Mirpurkhas,0.89527,1.0,1.0
+osm,22,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,22,Nawabshah,0.85131,0.99087,0.99916
+osm,22,Qambar Shahdadkot,0.89382,0.9781,0.99454
+osm,22,Sanghar,0.95525,0.99493,0.999
+osm,22,Shikarpur,0.95678,0.99835,0.99966
+osm,22,Sukkur,0.75759,0.94851,0.99992
+osm,22,Tando Allahyar,0.98093,1.0,1.0
+osm,22,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,22,Tharparkar,0.34286,0.64744,0.91953
+osm,22,Thatta,0.58484,0.84012,0.95823
+osm,22,Umerkot,0.95614,1.0,1.0
+osm,22,Sindh,0.83818,0.97301,0.99489
+osm,23,Badin,0.94403,0.99563,1.0
+osm,23,Dadu,0.31654,0.94911,0.99512
+osm,23,Ghotki,0.44535,0.97639,0.99898
+osm,23,Hyderabad,0.98948,0.99788,0.99919
+osm,23,Jacobabad,0.71652,0.99014,1.0
+osm,23,Jamshoro,0.80063,0.95866,0.98759
+osm,23,Karachi,0.9991,0.99989,1.0
+osm,23,Kashmore,0.24186,0.9594,0.99932
+osm,23,Khairpur,0.74246,0.95059,0.99202
+osm,23,Matiari,0.97354,0.99586,0.99734
+osm,23,Mirpurkhas,0.8903,1.0,1.0
+osm,23,Naushehro Feroze,0.57887,0.97453,0.99992
+osm,23,Nawabshah,0.82981,0.9906,0.99916
+osm,23,Qambar Shahdadkot,0.89399,0.97799,0.99454
+osm,23,Sanghar,0.95505,0.99542,0.999
+osm,23,Shikarpur,0.95079,0.99835,0.99966
+osm,23,Sukkur,0.75159,0.94851,0.99992
+osm,23,Tando Allahyar,0.96897,1.0,1.0
+osm,23,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,23,Tharparkar,0.34286,0.64883,0.91953
+osm,23,Thatta,0.59384,0.84065,0.95823
+osm,23,Umerkot,0.95613,1.0,1.0
+osm,23,Sindh,0.83479,0.97275,0.99489
+osm,24,Badin,0.95211,0.99957,1.0
+osm,24,Dadu,0.31654,0.94911,0.99512
+osm,24,Ghotki,0.44535,0.97639,0.99898
+osm,24,Hyderabad,0.98945,0.99788,0.99919
+osm,24,Jacobabad,0.72904,0.99712,1.0
+osm,24,Jamshoro,0.86267,0.95978,0.98759
+osm,24,Karachi,0.99933,0.99993,1.0
+osm,24,Kashmore,0.24186,0.9594,0.99932
+osm,24,Khairpur,0.72213,0.94309,0.99202
+osm,24,Matiari,0.97354,0.99586,0.99734
+osm,24,Mirpurkhas,0.8903,1.0,1.0
+osm,24,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,24,Nawabshah,0.87023,0.99448,0.99916
+osm,24,Qambar Shahdadkot,0.90534,0.97795,0.99454
+osm,24,Sanghar,0.9504,0.99526,0.999
+osm,24,Shikarpur,0.95678,0.99835,0.99966
+osm,24,Sukkur,0.75759,0.94851,0.99992
+osm,24,Tando Allahyar,0.96897,1.0,1.0
+osm,24,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,24,Tharparkar,0.34286,0.64883,0.91953
+osm,24,Thatta,0.58881,0.84012,0.95823
+osm,24,Umerkot,0.95621,1.0,1.0
+osm,24,Sindh,0.83817,0.97282,0.99489
+osm,25,Badin,0.94578,0.99563,1.0
+osm,25,Dadu,0.31654,0.9405,0.99512
+osm,25,Ghotki,0.44535,0.97639,0.99898
+osm,25,Hyderabad,0.98665,0.99788,0.99919
+osm,25,Jacobabad,0.71626,0.9972,1.0
+osm,25,Jamshoro,0.86267,0.95978,0.98759
+osm,25,Karachi,0.99933,0.99993,1.0
+osm,25,Kashmore,0.23287,0.93911,0.99932
+osm,25,Khairpur,0.74214,0.95059,0.99202
+osm,25,Matiari,0.97354,0.99586,0.99734
+osm,25,Mirpurkhas,0.89572,1.0,1.0
+osm,25,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,25,Nawabshah,0.87501,0.99448,0.99916
+osm,25,Qambar Shahdadkot,0.89742,0.97698,0.99247
+osm,25,Sanghar,0.95559,0.99526,0.999
+osm,25,Shikarpur,0.67738,0.99724,0.99966
+osm,25,Sukkur,0.75759,0.94851,0.99992
+osm,25,Tando Allahyar,0.98093,1.0,1.0
+osm,25,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,25,Tharparkar,0.27273,0.63836,0.9145
+osm,25,Thatta,0.57797,0.83273,0.95823
+osm,25,Umerkot,0.95665,1.0,1.0
+osm,25,Sindh,0.82822,0.97165,0.99462
+osm,26,Badin,0.9468,0.99563,1.0
+osm,26,Dadu,0.31654,0.94911,0.99512
+osm,26,Ghotki,0.44535,0.97639,0.99898
+osm,26,Hyderabad,0.98948,0.99788,0.99919
+osm,26,Jacobabad,0.7257,0.99712,1.0
+osm,26,Jamshoro,0.86263,0.95978,0.98759
+osm,26,Karachi,0.99933,0.99993,1.0
+osm,26,Kashmore,0.24186,0.9594,0.99932
+osm,26,Khairpur,0.7294,0.95059,0.99202
+osm,26,Matiari,0.97354,0.99586,0.99734
+osm,26,Mirpurkhas,0.89503,1.0,1.0
+osm,26,Naushehro Feroze,0.52283,0.97312,0.99992
+osm,26,Nawabshah,0.86973,0.99398,0.99916
+osm,26,Qambar Shahdadkot,0.90853,0.9781,0.99454
+osm,26,Sanghar,0.94332,0.99491,0.999
+osm,26,Shikarpur,0.95678,0.99835,0.99966
+osm,26,Sukkur,0.75759,0.94851,0.99992
+osm,26,Tando Allahyar,0.98093,1.0,1.0
+osm,26,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,26,Tharparkar,0.34286,0.64883,0.91953
+osm,26,Thatta,0.58354,0.84015,0.95823
+osm,26,Umerkot,0.94695,1.0,1.0
+osm,26,Sindh,0.83576,0.97296,0.99489
+osm,27,Badin,0.94846,0.99957,1.0
+osm,27,Dadu,0.31654,0.94911,0.99512
+osm,27,Ghotki,0.44535,0.97639,0.99898
+osm,27,Hyderabad,0.98949,0.99788,0.99919
+osm,27,Jacobabad,0.71652,0.99014,1.0
+osm,27,Jamshoro,0.86267,0.95978,0.98759
+osm,27,Karachi,0.99933,0.99993,1.0
+osm,27,Kashmore,0.24186,0.9594,0.99932
+osm,27,Khairpur,0.74359,0.95059,0.99202
+osm,27,Matiari,0.97295,0.99586,0.99734
+osm,27,Mirpurkhas,0.89503,1.0,1.0
+osm,27,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,27,Nawabshah,0.87501,0.99448,0.99916
+osm,27,Qambar Shahdadkot,0.89882,0.97802,0.99454
+osm,27,Sanghar,0.95559,0.99542,0.999
+osm,27,Shikarpur,0.951,0.99835,0.99966
+osm,27,Sukkur,0.75759,0.94851,0.99992
+osm,27,Tando Allahyar,0.98093,1.0,1.0
+osm,27,Tando Muhammad Khan,0.66503,0.9991,1.0
+osm,27,Tharparkar,0.34252,0.64817,0.91953
+osm,27,Thatta,0.59391,0.84065,0.95823
+osm,27,Umerkot,0.95637,1.0,1.0
+osm,27,Sindh,0.8392,0.97306,0.99489
+osm,28,Badin,0.95086,0.99957,1.0
+osm,28,Dadu,0.31654,0.9405,0.99512
+osm,28,Ghotki,0.44535,0.97639,0.99898
+osm,28,Hyderabad,0.98625,0.99788,0.99919
+osm,28,Jacobabad,0.72904,0.99751,1.0
+osm,28,Jamshoro,0.86267,0.95978,0.98759
+osm,28,Karachi,0.99933,0.99993,1.0
+osm,28,Kashmore,0.24186,0.9594,0.99932
+osm,28,Khairpur,0.72828,0.95059,0.99202
+osm,28,Matiari,0.97354,0.99586,0.99734
+osm,28,Mirpurkhas,0.89572,1.0,1.0
+osm,28,Naushehro Feroze,0.52283,0.97312,0.99992
+osm,28,Nawabshah,0.85189,0.99087,0.99916
+osm,28,Qambar Shahdadkot,0.88316,0.97724,0.99247
+osm,28,Sanghar,0.95374,0.99542,0.999
+osm,28,Shikarpur,0.95678,0.99835,0.99966
+osm,28,Sukkur,0.75159,0.94851,0.99992
+osm,28,Tando Allahyar,0.98093,1.0,1.0
+osm,28,Tando Muhammad Khan,0.66501,0.9991,1.0
+osm,28,Tharparkar,0.33295,0.64331,0.91825
+osm,28,Thatta,0.58844,0.83949,0.95823
+osm,28,Umerkot,0.95665,1.0,1.0
+osm,28,Sindh,0.83384,0.97246,0.99472
+osm,29,Badin,0.95175,0.99957,1.0
+osm,29,Dadu,0.31654,0.94911,0.99512
+osm,29,Ghotki,0.44535,0.97639,0.99898
+osm,29,Hyderabad,0.98949,0.99788,0.99919
+osm,29,Jacobabad,0.72904,0.99751,1.0
+osm,29,Jamshoro,0.80071,0.95866,0.98759
+osm,29,Karachi,0.99932,0.99993,1.0
+osm,29,Kashmore,0.24186,0.9594,0.99932
+osm,29,Khairpur,0.74246,0.94833,0.99202
+osm,29,Matiari,0.97354,0.99586,0.99734
+osm,29,Mirpurkhas,0.87711,1.0,1.0
+osm,29,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,29,Nawabshah,0.85189,0.99087,0.99916
+osm,29,Qambar Shahdadkot,0.90851,0.9781,0.99454
+osm,29,Sanghar,0.95384,0.99542,0.999
+osm,29,Shikarpur,0.95678,0.99835,0.99966
+osm,29,Sukkur,0.75159,0.94828,0.99992
+osm,29,Tando Allahyar,0.97919,1.0,1.0
+osm,29,Tando Muhammad Khan,0.66257,0.9991,1.0
+osm,29,Tharparkar,0.34286,0.64883,0.91953
+osm,29,Thatta,0.55535,0.83914,0.95823
+osm,29,Umerkot,0.9528,1.0,1.0
+osm,29,Sindh,0.83554,0.97289,0.99489
+osm,30,Badin,0.95182,0.99957,1.0
+osm,30,Dadu,0.21641,0.68945,0.99098
+osm,30,Ghotki,0.44535,0.97639,0.99898
+osm,30,Hyderabad,0.98194,0.99788,0.99919
+osm,30,Jacobabad,0.72904,0.99751,1.0
+osm,30,Jamshoro,0.69241,0.89655,0.98759
+osm,30,Karachi,0.99933,0.99993,1.0
+osm,30,Kashmore,0.24186,0.9594,0.99932
+osm,30,Khairpur,0.74246,0.94833,0.99202
+osm,30,Matiari,0.97354,0.99586,0.99734
+osm,30,Mirpurkhas,0.89572,1.0,1.0
+osm,30,Naushehro Feroze,0.5797,0.97416,0.99903
+osm,30,Nawabshah,0.86973,0.99398,0.99916
+osm,30,Qambar Shahdadkot,0.90569,0.9781,0.99454
+osm,30,Sanghar,0.95559,0.99491,0.999
+osm,30,Shikarpur,0.95678,0.99835,0.99966
+osm,30,Sukkur,0.75159,0.94828,0.99992
+osm,30,Tando Allahyar,0.98093,1.0,1.0
+osm,30,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,30,Tharparkar,0.34252,0.64817,0.91953
+osm,30,Thatta,0.59153,0.84065,0.95823
+osm,30,Umerkot,0.95165,0.99971,1.0
+osm,30,Sindh,0.83113,0.96183,0.9947
+osm,31,Badin,0.95171,0.99957,1.0
+osm,31,Dadu,0.31654,0.9405,0.99512
+osm,31,Ghotki,0.44535,0.97639,0.99898
+osm,31,Hyderabad,0.98948,0.99788,0.99919
+osm,31,Jacobabad,0.72904,0.99751,1.0
+osm,31,Jamshoro,0.86263,0.95978,0.98759
+osm,31,Karachi,0.99933,0.99993,1.0
+osm,31,Kashmore,0.24186,0.9594,0.99932
+osm,31,Khairpur,0.71726,0.93543,0.99202
+osm,31,Matiari,0.97354,0.99586,0.99734
+osm,31,Mirpurkhas,0.89479,0.9994,1.0
+osm,31,Naushehro Feroze,0.41663,0.95553,0.99992
+osm,31,Nawabshah,0.87501,0.99441,0.99916
+osm,31,Qambar Shahdadkot,0.90238,0.97708,0.99247
+osm,31,Sanghar,0.95141,0.99542,0.999
+osm,31,Shikarpur,0.95635,0.99835,0.99966
+osm,31,Sukkur,0.75159,0.94851,0.99992
+osm,31,Tando Allahyar,0.98093,1.0,1.0
+osm,31,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,31,Tharparkar,0.34252,0.64817,0.91953
+osm,31,Thatta,0.5727,0.83419,0.95823
+osm,31,Umerkot,0.95649,1.0,1.0
+osm,31,Sindh,0.83083,0.97105,0.99476
+osm,32,Badin,0.94629,0.99957,1.0
+osm,32,Dadu,0.31654,0.94911,0.99512
+osm,32,Ghotki,0.44535,0.97639,0.99898
+osm,32,Hyderabad,0.98949,0.99788,0.99919
+osm,32,Jacobabad,0.72904,0.99751,1.0
+osm,32,Jamshoro,0.86267,0.95978,0.98759
+osm,32,Karachi,0.99933,0.99993,1.0
+osm,32,Kashmore,0.24186,0.9594,0.99932
+osm,32,Khairpur,0.7294,0.95059,0.99202
+osm,32,Matiari,0.97314,0.99586,0.99734
+osm,32,Mirpurkhas,0.89492,1.0,1.0
+osm,32,Naushehro Feroze,0.52283,0.97312,0.99992
+osm,32,Nawabshah,0.87478,0.99448,0.99916
+osm,32,Qambar Shahdadkot,0.907,0.9781,0.99454
+osm,32,Sanghar,0.95323,0.99526,0.999
+osm,32,Shikarpur,0.95678,0.99835,0.99966
+osm,32,Sukkur,0.75759,0.94851,0.99992
+osm,32,Tando Allahyar,0.98093,1.0,1.0
+osm,32,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,32,Tharparkar,0.33721,0.64792,0.91953
+osm,32,Thatta,0.59337,0.84065,0.95823
+osm,32,Umerkot,0.94747,0.99971,1.0
+osm,32,Sindh,0.83657,0.97312,0.99489
+osm,33,Badin,0.94795,0.99957,1.0
+osm,33,Dadu,0.31654,0.94911,0.99512
+osm,33,Ghotki,0.44535,0.97639,0.99898
+osm,33,Hyderabad,0.98665,0.99788,0.99919
+osm,33,Jacobabad,0.72904,0.99751,1.0
+osm,33,Jamshoro,0.86215,0.95978,0.98759
+osm,33,Karachi,0.99933,0.99993,1.0
+osm,33,Kashmore,0.24186,0.9594,0.99932
+osm,33,Khairpur,0.74214,0.95059,0.99202
+osm,33,Matiari,0.97354,0.99586,0.99734
+osm,33,Mirpurkhas,0.89533,1.0,1.0
+osm,33,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,33,Nawabshah,0.87501,0.99448,0.99916
+osm,33,Qambar Shahdadkot,0.90562,0.97796,0.99454
+osm,33,Sanghar,0.95338,0.99542,0.999
+osm,33,Shikarpur,0.92781,0.99835,0.99966
+osm,33,Sukkur,0.75759,0.94851,0.99992
+osm,33,Tando Allahyar,0.97919,1.0,1.0
+osm,33,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,33,Tharparkar,0.34286,0.64883,0.91953
+osm,33,Thatta,0.57171,0.83213,0.95823
+osm,33,Umerkot,0.95665,1.0,1.0
+osm,33,Sindh,0.83805,0.97291,0.99489
+osm,34,Badin,0.94205,0.99949,1.0
+osm,34,Dadu,0.31654,0.94911,0.99512
+osm,34,Ghotki,0.40673,0.95092,0.99898
+osm,34,Hyderabad,0.98948,0.99788,0.99919
+osm,34,Jacobabad,0.72904,0.99751,1.0
+osm,34,Jamshoro,0.86267,0.95978,0.98759
+osm,34,Karachi,0.99933,0.99993,1.0
+osm,34,Kashmore,0.03511,0.63571,0.99198
+osm,34,Khairpur,0.74359,0.95059,0.99202
+osm,34,Matiari,0.97314,0.99586,0.99734
+osm,34,Mirpurkhas,0.89509,1.0,1.0
+osm,34,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,34,Nawabshah,0.87478,0.99448,0.99916
+osm,34,Qambar Shahdadkot,0.90412,0.97807,0.99454
+osm,34,Sanghar,0.95307,0.99542,0.999
+osm,34,Shikarpur,0.95658,0.99835,0.99966
+osm,34,Sukkur,0.75759,0.94851,0.99992
+osm,34,Tando Allahyar,0.98093,1.0,1.0
+osm,34,Tando Muhammad Khan,0.55913,0.9991,1.0
+osm,34,Tharparkar,0.33721,0.64792,0.91953
+osm,34,Thatta,0.47629,0.80692,0.95628
+osm,34,Umerkot,0.94305,1.0,1.0
+osm,34,Sindh,0.82867,0.9642,0.99466
+osm,35,Badin,0.95116,0.99957,1.0
+osm,35,Dadu,0.31654,0.94911,0.99512
+osm,35,Ghotki,0.44535,0.97639,0.99898
+osm,35,Hyderabad,0.9894,0.99788,0.99919
+osm,35,Jacobabad,0.71652,0.99014,1.0
+osm,35,Jamshoro,0.86267,0.95978,0.98759
+osm,35,Karachi,0.99911,0.99993,1.0
+osm,35,Kashmore,0.24186,0.9594,0.99932
+osm,35,Khairpur,0.74359,0.95059,0.99202
+osm,35,Matiari,0.97354,0.99586,0.99734
+osm,35,Mirpurkhas,0.89479,1.0,1.0
+osm,35,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,35,Nawabshah,0.85189,0.99087,0.99916
+osm,35,Qambar Shahdadkot,0.89814,0.97802,0.99454
+osm,35,Sanghar,0.95405,0.99526,0.999
+osm,35,Shikarpur,0.951,0.99835,0.99966
+osm,35,Sukkur,0.75759,0.94851,0.99992
+osm,35,Tando Allahyar,0.98093,1.0,1.0
+osm,35,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,35,Tharparkar,0.33811,0.64179,0.91953
+osm,35,Thatta,0.58694,0.84065,0.95823
+osm,35,Umerkot,0.95442,1.0,1.0
+osm,35,Sindh,0.83784,0.97275,0.99489
+osm,36,Badin,0.94896,0.99941,1.0
+osm,36,Dadu,0.21641,0.68945,0.99098
+osm,36,Ghotki,0.44535,0.97639,0.99898
+osm,36,Hyderabad,0.98198,0.99788,0.99919
+osm,36,Jacobabad,0.72904,0.99751,1.0
+osm,36,Jamshoro,0.69241,0.89655,0.98759
+osm,36,Karachi,0.99933,0.99993,1.0
+osm,36,Kashmore,0.24186,0.9594,0.99932
+osm,36,Khairpur,0.74181,0.95059,0.99202
+osm,36,Matiari,0.97354,0.99586,0.99734
+osm,36,Mirpurkhas,0.89572,1.0,1.0
+osm,36,Naushehro Feroze,0.5797,0.97416,0.99903
+osm,36,Nawabshah,0.87023,0.99448,0.99916
+osm,36,Qambar Shahdadkot,0.90887,0.97804,0.99454
+osm,36,Sanghar,0.94938,0.99448,0.999
+osm,36,Shikarpur,0.92781,0.99835,0.99966
+osm,36,Sukkur,0.75159,0.94851,0.99992
+osm,36,Tando Allahyar,0.98093,1.0,1.0
+osm,36,Tando Muhammad Khan,0.56491,0.9991,1.0
+osm,36,Tharparkar,0.34212,0.6486,0.91953
+osm,36,Thatta,0.49292,0.80728,0.95628
+osm,36,Umerkot,0.95483,1.0,1.0
+osm,36,Sindh,0.82601,0.96077,0.99463
+osm,37,Badin,0.95042,0.99957,1.0
+osm,37,Dadu,0.2788,0.94192,0.99512
+osm,37,Ghotki,0.44535,0.97639,0.99898
+osm,37,Hyderabad,0.98949,0.99788,0.99919
+osm,37,Jacobabad,0.72904,0.99751,1.0
+osm,37,Jamshoro,0.86267,0.95978,0.98759
+osm,37,Karachi,0.99911,0.99993,1.0
+osm,37,Kashmore,0.24186,0.9594,0.99932
+osm,37,Khairpur,0.74359,0.95059,0.99202
+osm,37,Matiari,0.97354,0.99586,0.99734
+osm,37,Mirpurkhas,0.89555,1.0,1.0
+osm,37,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,37,Nawabshah,0.85189,0.99087,0.99916
+osm,37,Qambar Shahdadkot,0.90671,0.9781,0.99454
+osm,37,Sanghar,0.95559,0.99477,0.999
+osm,37,Shikarpur,0.95678,0.99835,0.99966
+osm,37,Sukkur,0.75759,0.94851,0.99992
+osm,37,Tando Allahyar,0.97919,1.0,1.0
+osm,37,Tando Muhammad Khan,0.66275,0.9991,1.0
+osm,37,Tharparkar,0.34252,0.64817,0.91953
+osm,37,Thatta,0.58701,0.84065,0.95823
+osm,37,Umerkot,0.9554,1.0,1.0
+osm,37,Sindh,0.83759,0.97278,0.99489
+osm,38,Badin,0.95145,0.99957,1.0
+osm,38,Dadu,0.31654,0.94911,0.99512
+osm,38,Ghotki,0.44535,0.97639,0.99898
+osm,38,Hyderabad,0.9893,0.99788,0.99919
+osm,38,Jacobabad,0.72904,0.9972,1.0
+osm,38,Jamshoro,0.86267,0.95978,0.98759
+osm,38,Karachi,0.99933,0.99993,1.0
+osm,38,Kashmore,0.24186,0.9594,0.99932
+osm,38,Khairpur,0.72566,0.93838,0.99202
+osm,38,Matiari,0.97354,0.99586,0.99734
+osm,38,Mirpurkhas,0.87711,1.0,1.0
+osm,38,Naushehro Feroze,0.31146,0.93718,0.99992
+osm,38,Nawabshah,0.87501,0.99441,0.99916
+osm,38,Qambar Shahdadkot,0.90204,0.97799,0.99454
+osm,38,Sanghar,0.95559,0.99493,0.999
+osm,38,Shikarpur,0.95678,0.99835,0.99966
+osm,38,Sukkur,0.75759,0.94851,0.99992
+osm,38,Tando Allahyar,0.98093,1.0,1.0
+osm,38,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,38,Tharparkar,0.33295,0.64254,0.91825
+osm,38,Thatta,0.58547,0.84015,0.95823
+osm,38,Umerkot,0.94275,1.0,1.0
+osm,38,Sindh,0.82657,0.97086,0.99486
+osm,39,Badin,0.9521,0.99957,1.0
+osm,39,Dadu,0.31654,0.94911,0.99512
+osm,39,Ghotki,0.44535,0.97639,0.99898
+osm,39,Hyderabad,0.98949,0.99788,0.99919
+osm,39,Jacobabad,0.72542,0.99293,1.0
+osm,39,Jamshoro,0.80063,0.95866,0.98759
+osm,39,Karachi,0.99933,0.99993,1.0
+osm,39,Kashmore,0.24186,0.9594,0.99932
+osm,39,Khairpur,0.74246,0.95059,0.99202
+osm,39,Matiari,0.97314,0.99586,0.99734
+osm,39,Mirpurkhas,0.89572,1.0,1.0
+osm,39,Naushehro Feroze,0.57887,0.97453,0.99992
+osm,39,Nawabshah,0.80152,0.98656,0.99916
+osm,39,Qambar Shahdadkot,0.90697,0.9781,0.99454
+osm,39,Sanghar,0.95102,0.99542,0.999
+osm,39,Shikarpur,0.95678,0.99835,0.99966
+osm,39,Sukkur,0.75159,0.94851,0.99992
+osm,39,Tando Allahyar,0.98093,1.0,1.0
+osm,39,Tando Muhammad Khan,0.66275,0.9991,1.0
+osm,39,Tharparkar,0.34193,0.64591,0.91953
+osm,39,Thatta,0.59391,0.84065,0.95823
+osm,39,Umerkot,0.95665,1.0,1.0
+osm,39,Sindh,0.83544,0.97273,0.99489
+osm,40,Badin,0.94456,0.99549,1.0
+osm,40,Dadu,0.31654,0.9405,0.99512
+osm,40,Ghotki,0.44535,0.97639,0.99898
+osm,40,Hyderabad,0.98949,0.99788,0.99919
+osm,40,Jacobabad,0.71775,0.99751,1.0
+osm,40,Jamshoro,0.86257,0.95978,0.98759
+osm,40,Karachi,0.99933,0.99993,1.0
+osm,40,Kashmore,0.23287,0.94279,0.99932
+osm,40,Khairpur,0.74359,0.95059,0.99202
+osm,40,Matiari,0.97354,0.99586,0.99734
+osm,40,Mirpurkhas,0.87854,1.0,1.0
+osm,40,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,40,Nawabshah,0.85618,0.99443,0.99916
+osm,40,Qambar Shahdadkot,0.90142,0.97724,0.99206
+osm,40,Sanghar,0.95007,0.99463,0.999
+osm,40,Shikarpur,0.9401,0.99762,0.99966
+osm,40,Sukkur,0.75759,0.94851,0.99992
+osm,40,Tando Allahyar,0.98093,1.0,1.0
+osm,40,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,40,Tharparkar,0.34286,0.64807,0.91953
+osm,40,Thatta,0.5647,0.83303,0.95823
+osm,40,Umerkot,0.94017,1.0,1.0
+osm,40,Sindh,0.83587,0.972,0.99473
+osm,41,Badin,0.92389,0.99957,1.0
+osm,41,Dadu,0.2788,0.94192,0.99512
+osm,41,Ghotki,0.03862,0.76625,0.99707
+osm,41,Hyderabad,0.98949,0.99788,0.99919
+osm,41,Jacobabad,0.67625,0.98907,1.0
+osm,41,Jamshoro,0.86267,0.95978,0.98759
+osm,41,Karachi,0.99933,0.99993,1.0
+osm,41,Kashmore,0.21574,0.94779,0.99932
+osm,41,Khairpur,0.74359,0.95059,0.99202
+osm,41,Matiari,0.97354,0.99586,0.99734
+osm,41,Mirpurkhas,0.85726,1.0,1.0
+osm,41,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,41,Nawabshah,0.87501,0.99448,0.99916
+osm,41,Qambar Shahdadkot,0.90051,0.9781,0.99413
+osm,41,Sanghar,0.95559,0.99526,0.999
+osm,41,Shikarpur,0.95658,0.99835,0.99966
+osm,41,Sukkur,0.69315,0.94684,0.99992
+osm,41,Tando Allahyar,0.98093,1.0,1.0
+osm,41,Tando Muhammad Khan,0.6632,0.9991,1.0
+osm,41,Tharparkar,0.34286,0.64883,0.91953
+osm,41,Thatta,0.591,0.84065,0.95823
+osm,41,Umerkot,0.92478,1.0,1.0
+osm,41,Sindh,0.81974,0.96618,0.99481
+osm,42,Badin,0.94702,0.99957,1.0
+osm,42,Dadu,0.2788,0.94192,0.99512
+osm,42,Ghotki,0.44535,0.97639,0.99898
+osm,42,Hyderabad,0.98937,0.99788,0.99919
+osm,42,Jacobabad,0.67263,0.97885,1.0
+osm,42,Jamshoro,0.86267,0.95978,0.98759
+osm,42,Karachi,0.99933,0.99993,1.0
+osm,42,Kashmore,0.24186,0.9594,0.99932
+osm,42,Khairpur,0.74359,0.95059,0.99202
+osm,42,Matiari,0.96134,0.99586,0.99734
+osm,42,Mirpurkhas,0.89503,1.0,1.0
+osm,42,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,42,Nawabshah,0.87023,0.99448,0.99916
+osm,42,Qambar Shahdadkot,0.90668,0.9781,0.99454
+osm,42,Sanghar,0.95529,0.99542,0.999
+osm,42,Shikarpur,0.95678,0.99835,0.99966
+osm,42,Sukkur,0.75556,0.93944,0.99992
+osm,42,Tando Allahyar,0.98067,1.0,1.0
+osm,42,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,42,Tharparkar,0.20825,0.5436,0.83898
+osm,42,Thatta,0.59336,0.83714,0.95823
+osm,42,Umerkot,0.95665,0.99868,1.0
+osm,42,Sindh,0.83363,0.96934,0.99272
+osm,43,Badin,0.95063,0.99957,1.0
+osm,43,Dadu,0.31654,0.94911,0.99512
+osm,43,Ghotki,0.44535,0.97639,0.99898
+osm,43,Hyderabad,0.98949,0.99788,0.99919
+osm,43,Jacobabad,0.72904,0.99751,1.0
+osm,43,Jamshoro,0.86267,0.95978,0.98759
+osm,43,Karachi,0.99933,0.99993,1.0
+osm,43,Kashmore,0.24186,0.9594,0.99932
+osm,43,Khairpur,0.72566,0.93838,0.99202
+osm,43,Matiari,0.97354,0.99586,0.99734
+osm,43,Mirpurkhas,0.89572,1.0,1.0
+osm,43,Naushehro Feroze,0.31146,0.93718,0.99992
+osm,43,Nawabshah,0.8701,0.99441,0.99916
+osm,43,Qambar Shahdadkot,0.90279,0.9781,0.99413
+osm,43,Sanghar,0.94888,0.99494,0.999
+osm,43,Shikarpur,0.95678,0.99835,0.99966
+osm,43,Sukkur,0.75759,0.94851,0.99992
+osm,43,Tando Allahyar,0.98093,1.0,1.0
+osm,43,Tando Muhammad Khan,0.66384,0.9991,1.0
+osm,43,Tharparkar,0.33811,0.64179,0.91953
+osm,43,Thatta,0.59337,0.84065,0.95823
+osm,43,Umerkot,0.95221,1.0,1.0
+osm,43,Sindh,0.82733,0.97087,0.99487
+osm,44,Badin,0.94357,0.99957,1.0
+osm,44,Dadu,0.31654,0.94911,0.99512
+osm,44,Ghotki,0.44535,0.97639,0.99898
+osm,44,Hyderabad,0.98949,0.99788,0.99919
+osm,44,Jacobabad,0.72904,0.99751,1.0
+osm,44,Jamshoro,0.86267,0.95978,0.98759
+osm,44,Karachi,0.99932,0.99993,1.0
+osm,44,Kashmore,0.24186,0.9594,0.99932
+osm,44,Khairpur,0.74359,0.95048,0.99119
+osm,44,Matiari,0.97295,0.99586,0.99734
+osm,44,Mirpurkhas,0.86993,1.0,1.0
+osm,44,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,44,Nawabshah,0.87501,0.99448,0.99916
+osm,44,Qambar Shahdadkot,0.90853,0.9781,0.99454
+osm,44,Sanghar,0.86246,0.99393,0.999
+osm,44,Shikarpur,0.95678,0.99835,0.99966
+osm,44,Sukkur,0.75759,0.94851,0.99992
+osm,44,Tando Allahyar,0.96897,1.0,1.0
+osm,44,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,44,Tharparkar,0.2026,0.54386,0.83898
+osm,44,Thatta,0.59384,0.84065,0.95823
+osm,44,Umerkot,0.95531,0.99868,1.0
+osm,44,Sindh,0.83072,0.97028,0.99268
+osm,45,Badin,0.94163,0.99957,1.0
+osm,45,Dadu,0.31654,0.94911,0.99512
+osm,45,Ghotki,0.44535,0.97639,0.99898
+osm,45,Hyderabad,0.98949,0.99788,0.99919
+osm,45,Jacobabad,0.72904,0.99751,1.0
+osm,45,Jamshoro,0.86267,0.95978,0.98759
+osm,45,Karachi,0.99933,0.99993,1.0
+osm,45,Kashmore,0.24186,0.9594,0.99932
+osm,45,Khairpur,0.74246,0.95059,0.99202
+osm,45,Matiari,0.86572,0.99586,0.99734
+osm,45,Mirpurkhas,0.89369,1.0,1.0
+osm,45,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,45,Nawabshah,0.87501,0.99448,0.99916
+osm,45,Qambar Shahdadkot,0.90851,0.9781,0.99454
+osm,45,Sanghar,0.95548,0.99542,0.999
+osm,45,Shikarpur,0.95678,0.99835,0.99966
+osm,45,Sukkur,0.75159,0.94851,0.99992
+osm,45,Tando Allahyar,0.97646,1.0,1.0
+osm,45,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,45,Tharparkar,0.20825,0.54208,0.83898
+osm,45,Thatta,0.57938,0.83395,0.95823
+osm,45,Umerkot,0.94175,0.99868,1.0
+osm,45,Sindh,0.83429,0.97007,0.99272
+osm,46,Badin,0.95207,0.99957,1.0
+osm,46,Dadu,0.31654,0.94911,0.99512
+osm,46,Ghotki,0.44535,0.97639,0.99898
+osm,46,Hyderabad,0.9893,0.99788,0.99919
+osm,46,Jacobabad,0.7257,0.99751,1.0
+osm,46,Jamshoro,0.86267,0.95978,0.98759
+osm,46,Karachi,0.99933,0.99993,1.0
+osm,46,Kashmore,0.24186,0.9594,0.99932
+osm,46,Khairpur,0.74359,0.95059,0.99202
+osm,46,Matiari,0.97354,0.99586,0.99734
+osm,46,Mirpurkhas,0.89555,1.0,1.0
+osm,46,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,46,Nawabshah,0.85189,0.99087,0.99916
+osm,46,Qambar Shahdadkot,0.89558,0.9781,0.99454
+osm,46,Sanghar,0.95559,0.99542,0.999
+osm,46,Shikarpur,0.95678,0.99835,0.99966
+osm,46,Sukkur,0.75759,0.94851,0.99992
+osm,46,Tando Allahyar,0.98093,1.0,1.0
+osm,46,Tando Muhammad Khan,0.66501,0.9991,1.0
+osm,46,Tharparkar,0.34193,0.64452,0.91953
+osm,46,Thatta,0.57546,0.83117,0.95823
+osm,46,Umerkot,0.95584,1.0,1.0
+osm,46,Sindh,0.83793,0.97264,0.99489
+osm,47,Badin,0.94392,0.99957,1.0
+osm,47,Dadu,0.31654,0.94911,0.99512
+osm,47,Ghotki,0.44535,0.97639,0.99898
+osm,47,Hyderabad,0.98946,0.99788,0.99919
+osm,47,Jacobabad,0.72542,0.99293,1.0
+osm,47,Jamshoro,0.86267,0.95978,0.98759
+osm,47,Karachi,0.99933,0.99993,1.0
+osm,47,Kashmore,0.24186,0.9594,0.99932
+osm,47,Khairpur,0.73984,0.94293,0.99202
+osm,47,Matiari,0.97295,0.99586,0.99734
+osm,47,Mirpurkhas,0.89416,1.0,1.0
+osm,47,Naushehro Feroze,0.41663,0.95553,0.99992
+osm,47,Nawabshah,0.8701,0.99441,0.99916
+osm,47,Qambar Shahdadkot,0.90456,0.9781,0.99454
+osm,47,Sanghar,0.95205,0.99542,0.999
+osm,47,Shikarpur,0.95678,0.99835,0.99966
+osm,47,Sukkur,0.75759,0.94851,0.99992
+osm,47,Tando Allahyar,0.98093,1.0,1.0
+osm,47,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,47,Tharparkar,0.2026,0.54386,0.83898
+osm,47,Thatta,0.57783,0.83563,0.95786
+osm,47,Umerkot,0.95665,0.99868,1.0
+osm,47,Sindh,0.82816,0.96893,0.9927
+osm,48,Badin,0.94443,0.99949,1.0
+osm,48,Dadu,0.31654,0.94911,0.99512
+osm,48,Ghotki,0.44535,0.97639,0.99898
+osm,48,Hyderabad,0.98835,0.99611,0.99919
+osm,48,Jacobabad,0.72904,0.99751,1.0
+osm,48,Jamshoro,0.86263,0.95978,0.98759
+osm,48,Karachi,0.99932,0.99993,1.0
+osm,48,Kashmore,0.24186,0.9594,0.99932
+osm,48,Khairpur,0.74246,0.95059,0.99202
+osm,48,Matiari,0.97354,0.99586,0.99734
+osm,48,Mirpurkhas,0.89386,1.0,1.0
+osm,48,Naushehro Feroze,0.5797,0.97481,0.99992
+osm,48,Nawabshah,0.87501,0.99448,0.99916
+osm,48,Qambar Shahdadkot,0.90892,0.9781,0.99454
+osm,48,Sanghar,0.95206,0.99542,0.999
+osm,48,Shikarpur,0.95678,0.99835,0.99966
+osm,48,Sukkur,0.75159,0.94851,0.99992
+osm,48,Tando Allahyar,0.97646,1.0,1.0
+osm,48,Tando Muhammad Khan,0.56491,0.9991,1.0
+osm,48,Tharparkar,0.34286,0.64883,0.91953
+osm,48,Thatta,0.43251,0.77289,0.95053
+osm,48,Umerkot,0.94092,1.0,1.0
+osm,48,Sindh,0.83284,0.9707,0.99462
+osm,49,Badin,0.93875,0.99957,1.0
+osm,49,Dadu,0.31654,0.94911,0.99512
+osm,49,Ghotki,0.44535,0.97639,0.99898
+osm,49,Hyderabad,0.98665,0.99788,0.99919
+osm,49,Jacobabad,0.72904,0.99751,1.0
+osm,49,Jamshoro,0.86259,0.95978,0.98759
+osm,49,Karachi,0.99933,0.99993,1.0
+osm,49,Kashmore,0.24186,0.9594,0.99932
+osm,49,Khairpur,0.74359,0.95059,0.99202
+osm,49,Matiari,0.97354,0.99586,0.99734
+osm,49,Mirpurkhas,0.89509,1.0,1.0
+osm,49,Naushehro Feroze,0.57887,0.97453,0.99992
+osm,49,Nawabshah,0.8722,0.99427,0.99916
+osm,49,Qambar Shahdadkot,0.90892,0.9781,0.99454
+osm,49,Sanghar,0.94626,0.99463,0.999
+osm,49,Shikarpur,0.95658,0.99835,0.99966
+osm,49,Sukkur,0.75759,0.94851,0.99992
+osm,49,Tando Allahyar,0.98093,1.0,1.0
+osm,49,Tando Muhammad Khan,0.6663,0.9991,1.0
+osm,49,Tharparkar,0.33721,0.64792,0.91953
+osm,49,Thatta,0.59091,0.84065,0.95823
+osm,49,Umerkot,0.95665,1.0,1.0
+osm,49,Sindh,0.83895,0.97314,0.99489
+osm_official,0,Badin,0.95912,0.99957,1.0
+osm_official,0,Dadu,0.86617,0.98977,0.99695
+osm_official,0,Ghotki,0.97082,0.99676,0.9998
+osm_official,0,Hyderabad,0.99073,0.99788,0.99919
+osm_official,0,Jacobabad,0.85555,0.99817,1.0
+osm_official,0,Jamshoro,0.92142,0.97121,0.99023
+osm_official,0,Karachi,0.99933,0.99993,1.0
+osm_official,0,Kashmore,0.89875,0.99089,0.99988
+osm_official,0,Khairpur,0.80982,0.95878,0.99229
+osm_official,0,Matiari,0.99508,0.99586,0.99734
+osm_official,0,Mirpurkhas,0.96704,1.0,1.0
+osm_official,0,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,0,Nawabshah,0.87487,0.99448,0.99916
+osm_official,0,Qambar Shahdadkot,0.95195,0.97967,0.99454
+osm_official,0,Sanghar,0.95685,0.99542,0.999
+osm_official,0,Shikarpur,0.96714,0.99852,0.99966
+osm_official,0,Sukkur,0.92043,0.99752,0.99992
+osm_official,0,Tando Allahyar,0.98093,1.0,1.0
+osm_official,0,Tando Muhammad Khan,0.84604,0.9991,1.0
+osm_official,0,Tharparkar,0.36174,0.58765,0.86382
+osm_official,0,Thatta,0.61925,0.8402,0.96071
+osm_official,0,Umerkot,0.97,1.0,1.0
+osm_official,0,Sindh,0.92431,0.97743,0.99366
+osm_official,1,Badin,0.96227,0.99957,1.0
+osm_official,1,Dadu,0.86685,0.98977,0.99695
+osm_official,1,Ghotki,0.59095,0.98447,0.99934
+osm_official,1,Hyderabad,0.99158,0.99788,0.99919
+osm_official,1,Jacobabad,0.85953,0.99817,1.0
+osm_official,1,Jamshoro,0.92142,0.97121,0.99023
+osm_official,1,Karachi,0.99933,0.99993,1.0
+osm_official,1,Kashmore,0.89507,0.99089,0.99988
+osm_official,1,Khairpur,0.81095,0.95878,0.99229
+osm_official,1,Matiari,0.99508,0.99586,0.99734
+osm_official,1,Mirpurkhas,0.91862,1.0,1.0
+osm_official,1,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,1,Nawabshah,0.87453,0.99398,0.99916
+osm_official,1,Qambar Shahdadkot,0.95218,0.97967,0.99454
+osm_official,1,Sanghar,0.95335,0.99261,0.999
+osm_official,1,Shikarpur,0.96714,0.99852,0.99966
+osm_official,1,Sukkur,0.92366,0.99752,0.99992
+osm_official,1,Tando Allahyar,0.98093,1.0,1.0
+osm_official,1,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,1,Tharparkar,0.43423,0.65816,0.91825
+osm_official,1,Thatta,0.70425,0.87442,0.97006
+osm_official,1,Umerkot,0.96897,1.0,1.0
+osm_official,1,Sindh,0.91652,0.98003,0.99545
+osm_official,2,Badin,0.9606,0.99957,1.0
+osm_official,2,Dadu,0.86685,0.98977,0.99695
+osm_official,2,Ghotki,0.97032,0.99676,0.9998
+osm_official,2,Hyderabad,0.99158,0.99788,0.99919
+osm_official,2,Jacobabad,0.85953,0.99817,1.0
+osm_official,2,Jamshoro,0.92142,0.97121,0.99023
+osm_official,2,Karachi,0.99911,0.99993,1.0
+osm_official,2,Kashmore,0.89875,0.99089,0.99988
+osm_official,2,Khairpur,0.80982,0.95878,0.99229
+osm_official,2,Matiari,0.99508,0.99586,0.99734
+osm_official,2,Mirpurkhas,0.96773,1.0,1.0
+osm_official,2,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,2,Nawabshah,0.87981,0.99448,0.99916
+osm_official,2,Qambar Shahdadkot,0.95202,0.97967,0.99454
+osm_official,2,Sanghar,0.94846,0.99463,0.999
+osm_official,2,Shikarpur,0.96395,0.99843,0.99966
+osm_official,2,Sukkur,0.92043,0.99752,0.99992
+osm_official,2,Tando Allahyar,0.9782,1.0,1.0
+osm_official,2,Tando Muhammad Khan,0.85889,0.9991,1.0
+osm_official,2,Tharparkar,0.43993,0.65731,0.91953
+osm_official,2,Thatta,0.70579,0.87469,0.97006
+osm_official,2,Umerkot,0.96817,0.99962,1.0
+osm_official,2,Sindh,0.92932,0.98049,0.9955
+osm_official,3,Badin,0.96169,0.99957,1.0
+osm_official,3,Dadu,0.86685,0.98977,0.99695
+osm_official,3,Ghotki,0.97082,0.99676,0.9998
+osm_official,3,Hyderabad,0.99123,0.99788,0.99919
+osm_official,3,Jacobabad,0.77682,0.99791,1.0
+osm_official,3,Jamshoro,0.9207,0.97108,0.99023
+osm_official,3,Karachi,0.99933,0.99993,1.0
+osm_official,3,Kashmore,0.89875,0.99089,0.99988
+osm_official,3,Khairpur,0.81095,0.95867,0.99145
+osm_official,3,Matiari,0.99508,0.99586,0.99734
+osm_official,3,Mirpurkhas,0.94971,1.0,1.0
+osm_official,3,Naushehro Feroze,0.76969,0.97908,0.99992
+osm_official,3,Nawabshah,0.85962,0.99448,0.99916
+osm_official,3,Qambar Shahdadkot,0.94934,0.97967,0.99454
+osm_official,3,Sanghar,0.86738,0.99361,0.999
+osm_official,3,Shikarpur,0.96714,0.99852,0.99966
+osm_official,3,Sukkur,0.92483,0.99752,0.99992
+osm_official,3,Tando Allahyar,0.98093,1.0,1.0
+osm_official,3,Tando Muhammad Khan,0.81963,0.9991,1.0
+osm_official,3,Tharparkar,0.37165,0.59318,0.8651
+osm_official,3,Thatta,0.69649,0.86877,0.97006
+osm_official,3,Umerkot,0.96956,1.0,1.0
+osm_official,3,Sindh,0.91545,0.97788,0.99399
+osm_official,4,Badin,0.96283,0.99957,1.0
+osm_official,4,Dadu,0.86685,0.98977,0.99695
+osm_official,4,Ghotki,0.97082,0.99676,0.9998
+osm_official,4,Hyderabad,0.99158,0.99788,0.99919
+osm_official,4,Jacobabad,0.85953,0.99817,1.0
+osm_official,4,Jamshoro,0.92142,0.97121,0.99023
+osm_official,4,Karachi,0.99933,0.99993,1.0
+osm_official,4,Kashmore,0.89875,0.99089,0.99988
+osm_official,4,Khairpur,0.81095,0.95878,0.99229
+osm_official,4,Matiari,0.99508,0.99586,0.99734
+osm_official,4,Mirpurkhas,0.96612,1.0,1.0
+osm_official,4,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,4,Nawabshah,0.85653,0.99087,0.99916
+osm_official,4,Qambar Shahdadkot,0.95296,0.97967,0.99454
+osm_official,4,Sanghar,0.9561,0.99345,0.999
+osm_official,4,Shikarpur,0.95013,0.99843,0.99966
+osm_official,4,Sukkur,0.92483,0.99752,0.99992
+osm_official,4,Tando Allahyar,0.98093,1.0,1.0
+osm_official,4,Tando Muhammad Khan,0.85777,0.9991,1.0
+osm_official,4,Tharparkar,0.44433,0.66251,0.91953
+osm_official,4,Thatta,0.68719,0.87419,0.97006
+osm_official,4,Umerkot,0.96466,1.0,1.0
+osm_official,4,Sindh,0.92821,0.98043,0.9955
+osm_official,5,Badin,0.94245,0.99957,1.0
+osm_official,5,Dadu,0.86685,0.98977,0.99695
+osm_official,5,Ghotki,0.96934,0.99676,0.9998
+osm_official,5,Hyderabad,0.98699,0.99611,0.99919
+osm_official,5,Jacobabad,0.78414,0.99791,1.0
+osm_official,5,Jamshoro,0.92134,0.97121,0.99023
+osm_official,5,Karachi,0.99933,0.99993,1.0
+osm_official,5,Kashmore,0.89875,0.99089,0.99988
+osm_official,5,Khairpur,0.80035,0.95868,0.99229
+osm_official,5,Matiari,0.99508,0.99586,0.99734
+osm_official,5,Mirpurkhas,0.96197,1.0,1.0
+osm_official,5,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,5,Nawabshah,0.87289,0.99437,0.99916
+osm_official,5,Qambar Shahdadkot,0.95158,0.97951,0.99454
+osm_official,5,Sanghar,0.95346,0.99542,0.999
+osm_official,5,Shikarpur,0.94912,0.99852,0.99966
+osm_official,5,Sukkur,0.7854,0.99752,0.99992
+osm_official,5,Tando Allahyar,0.98093,1.0,1.0
+osm_official,5,Tando Muhammad Khan,0.85421,0.9991,1.0
+osm_official,5,Tharparkar,0.37332,0.63532,0.91367
+osm_official,5,Thatta,0.70439,0.87495,0.97006
+osm_official,5,Umerkot,0.94354,1.0,1.0
+osm_official,5,Sindh,0.91948,0.97982,0.99534
+osm_official,6,Badin,0.96012,0.99957,1.0
+osm_official,6,Dadu,0.84683,0.98399,0.99512
+osm_official,6,Ghotki,0.90394,0.99513,0.99934
+osm_official,6,Hyderabad,0.98891,0.99788,0.99919
+osm_official,6,Jacobabad,0.83185,0.99817,1.0
+osm_official,6,Jamshoro,0.92134,0.97121,0.99023
+osm_official,6,Karachi,0.99933,0.99993,1.0
+osm_official,6,Kashmore,0.87307,0.99033,0.99988
+osm_official,6,Khairpur,0.74737,0.9544,0.99229
+osm_official,6,Matiari,0.99508,0.99586,0.99734
+osm_official,6,Mirpurkhas,0.96612,1.0,1.0
+osm_official,6,Naushehro Feroze,0.87135,0.9941,0.99992
+osm_official,6,Nawabshah,0.87767,0.99437,0.99916
+osm_official,6,Qambar Shahdadkot,0.95216,0.97907,0.99454
+osm_official,6,Sanghar,0.94983,0.99463,0.999
+osm_official,6,Shikarpur,0.96523,0.99852,0.99966
+osm_official,6,Sukkur,0.92344,0.99752,0.99992
+osm_official,6,Tando Allahyar,0.98093,1.0,1.0
+osm_official,6,Tando Muhammad Khan,0.85777,0.9991,1.0
+osm_official,6,Tharparkar,0.30973,0.57738,0.83898
+osm_official,6,Thatta,0.6876,0.87392,0.97006
+osm_official,6,Umerkot,0.96451,0.99868,1.0
+osm_official,6,Sindh,0.91756,0.97776,0.99324
+osm_official,7,Badin,0.94263,0.99957,1.0
+osm_official,7,Dadu,0.86685,0.98977,0.99695
+osm_official,7,Ghotki,0.96232,0.99676,0.9998
+osm_official,7,Hyderabad,0.99044,0.99611,0.99919
+osm_official,7,Jacobabad,0.85953,0.99817,1.0
+osm_official,7,Jamshoro,0.92142,0.97121,0.98974
+osm_official,7,Karachi,0.99933,0.99993,1.0
+osm_official,7,Kashmore,0.8957,0.99047,0.99988
+osm_official,7,Khairpur,0.81095,0.95878,0.99229
+osm_official,7,Matiari,0.99508,0.99586,0.99734
+osm_official,7,Mirpurkhas,0.96797,1.0,1.0
+osm_official,7,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,7,Nawabshah,0.87977,0.99448,0.99916
+osm_official,7,Qambar Shahdadkot,0.9385,0.97967,0.99418
+osm_official,7,Sanghar,0.95642,0.99542,0.999
+osm_official,7,Shikarpur,0.9668,0.99852,0.99966
+osm_official,7,Sukkur,0.92483,0.99752,0.99992
+osm_official,7,Tando Allahyar,0.98093,1.0,1.0
+osm_official,7,Tando Muhammad Khan,0.81963,0.9991,1.0
+osm_official,7,Tharparkar,0.28068,0.57739,0.8651
+osm_official,7,Thatta,0.69457,0.87495,0.97006
+osm_official,7,Umerkot,0.97005,1.0,1.0
+osm_official,7,Sindh,0.92334,0.97827,0.99399
+osm_official,8,Badin,0.95147,0.99957,1.0
+osm_official,8,Dadu,0.86685,0.98977,0.99695
+osm_official,8,Ghotki,0.90394,0.99513,0.99934
+osm_official,8,Hyderabad,0.99073,0.99788,0.99919
+osm_official,8,Jacobabad,0.83601,0.9936,1.0
+osm_official,8,Jamshoro,0.92142,0.97121,0.98974
+osm_official,8,Karachi,0.99933,0.99993,1.0
+osm_official,8,Kashmore,0.87307,0.99033,0.99988
+osm_official,8,Khairpur,0.80768,0.95878,0.99229
+osm_official,8,Matiari,0.99508,0.99586,0.99734
+osm_official,8,Mirpurkhas,0.96076,1.0,1.0
+osm_official,8,Naushehro Feroze,0.76367,0.97908,0.99992
+osm_official,8,Nawabshah,0.87783,0.99448,0.99916
+osm_official,8,Qambar Shahdadkot,0.95011,0.97967,0.99454
+osm_official,8,Sanghar,0.95303,0.99542,0.999
+osm_official,8,Shikarpur,0.96404,0.99852,0.99966
+osm_official,8,Sukkur,0.92366,0.99752,0.99992
+osm_official,8,Tando Allahyar,0.97646,1.0,1.0
+osm_official,8,Tando Muhammad Khan,0.80149,0.9991,1.0
+osm_official,8,Tharparkar,0.35337,0.64842,0.91953
+osm_official,8,Thatta,0.70634,0.87469,0.97006
+osm_official,8,Umerkot,0.95213,1.0,1.0
+osm_official,8,Sindh,0.91765,0.97954,0.99547
+osm_official,9,Badin,0.96132,0.99957,1.0
+osm_official,9,Dadu,0.86685,0.98977,0.99695
+osm_official,9,Ghotki,0.93134,0.99241,0.9998
+osm_official,9,Hyderabad,0.99158,0.99788,0.99919
+osm_official,9,Jacobabad,0.85953,0.99817,1.0
+osm_official,9,Jamshoro,0.92142,0.97121,0.99023
+osm_official,9,Karachi,0.99933,0.99993,1.0
+osm_official,9,Kashmore,0.89719,0.99089,0.99988
+osm_official,9,Khairpur,0.80768,0.95878,0.99229
+osm_official,9,Matiari,0.99508,0.99586,0.99734
+osm_official,9,Mirpurkhas,0.96797,1.0,1.0
+osm_official,9,Naushehro Feroze,0.88229,0.9941,0.99992
+osm_official,9,Nawabshah,0.87491,0.99448,0.99916
+osm_official,9,Qambar Shahdadkot,0.95189,0.97967,0.99454
+osm_official,9,Sanghar,0.95714,0.99542,0.999
+osm_official,9,Shikarpur,0.96395,0.99843,0.99966
+osm_official,9,Sukkur,0.92483,0.99752,0.99992
+osm_official,9,Tando Allahyar,0.98093,1.0,1.0
+osm_official,9,Tando Muhammad Khan,0.81304,0.9991,1.0
+osm_official,9,Tharparkar,0.43993,0.65731,0.91953
+osm_official,9,Thatta,0.70654,0.87495,0.97006
+osm_official,9,Umerkot,0.96829,1.0,1.0
+osm_official,9,Sindh,0.92802,0.98042,0.9955
+osm_official,10,Badin,0.95684,0.99957,1.0
+osm_official,10,Dadu,0.86434,0.98936,0.99695
+osm_official,10,Ghotki,0.96921,0.99676,0.9998
+osm_official,10,Hyderabad,0.99118,0.99788,0.99919
+osm_official,10,Jacobabad,0.85953,0.99817,1.0
+osm_official,10,Jamshoro,0.92142,0.97121,0.99023
+osm_official,10,Karachi,0.99933,0.99993,1.0
+osm_official,10,Kashmore,0.3714,0.97415,0.99988
+osm_official,10,Khairpur,0.80982,0.95878,0.99229
+osm_official,10,Matiari,0.99508,0.99586,0.99734
+osm_official,10,Mirpurkhas,0.95018,1.0,1.0
+osm_official,10,Naushehro Feroze,0.84951,0.9941,0.99992
+osm_official,10,Nawabshah,0.87981,0.99448,0.99916
+osm_official,10,Qambar Shahdadkot,0.94962,0.97967,0.99454
+osm_official,10,Sanghar,0.95361,0.99494,0.999
+osm_official,10,Shikarpur,0.96714,0.99852,0.99966
+osm_official,10,Sukkur,0.92043,0.99752,0.99992
+osm_official,10,Tando Allahyar,0.96897,1.0,1.0
+osm_official,10,Tando Muhammad Khan,0.68045,0.9991,1.0
+osm_official,10,Tharparkar,0.43402,0.66333,0.91953
+osm_official,10,Thatta,0.68726,0.86645,0.96997
+osm_official,10,Umerkot,0.97138,1.0,1.0
+osm_official,10,Sindh,0.91364,0.98001,0.99549
+osm_official,11,Badin,0.96129,0.99957,1.0
+osm_official,11,Dadu,0.84002,0.98977,0.99695
+osm_official,11,Ghotki,0.97082,0.99676,0.9998
+osm_official,11,Hyderabad,0.99137,0.99788,0.99919
+osm_official,11,Jacobabad,0.85953,0.99817,1.0
+osm_official,11,Jamshoro,0.92134,0.97121,0.99023
+osm_official,11,Karachi,0.99933,0.99993,1.0
+osm_official,11,Kashmore,0.89875,0.99089,0.99988
+osm_official,11,Khairpur,0.81095,0.95867,0.99145
+osm_official,11,Matiari,0.99508,0.99586,0.99734
+osm_official,11,Mirpurkhas,0.96797,1.0,1.0
+osm_official,11,Naushehro Feroze,0.72467,0.9787,0.99992
+osm_official,11,Nawabshah,0.87268,0.99427,0.99916
+osm_official,11,Qambar Shahdadkot,0.95049,0.97967,0.99454
+osm_official,11,Sanghar,0.86951,0.99409,0.999
+osm_official,11,Shikarpur,0.96714,0.99852,0.99966
+osm_official,11,Sukkur,0.92483,0.99752,0.99992
+osm_official,11,Tando Allahyar,0.98093,1.0,1.0
+osm_official,11,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,11,Tharparkar,0.44433,0.66369,0.91953
+osm_official,11,Thatta,0.68534,0.87017,0.97006
+osm_official,11,Umerkot,0.96986,1.0,1.0
+osm_official,11,Sindh,0.91727,0.97984,0.99546
+osm_official,12,Badin,0.95972,0.99957,1.0
+osm_official,12,Dadu,0.86617,0.98977,0.99695
+osm_official,12,Ghotki,0.96934,0.99676,0.9998
+osm_official,12,Hyderabad,0.9893,0.99788,0.99919
+osm_official,12,Jacobabad,0.85953,0.99817,1.0
+osm_official,12,Jamshoro,0.92142,0.97121,0.99023
+osm_official,12,Karachi,0.99933,0.99993,1.0
+osm_official,12,Kashmore,0.89875,0.99089,0.99988
+osm_official,12,Khairpur,0.79923,0.95868,0.99229
+osm_official,12,Matiari,0.99508,0.99586,0.99734
+osm_official,12,Mirpurkhas,0.96307,1.0,1.0
+osm_official,12,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,12,Nawabshah,0.87981,0.99448,0.99916
+osm_official,12,Qambar Shahdadkot,0.94639,0.97865,0.99396
+osm_official,12,Sanghar,0.95512,0.99493,0.999
+osm_official,12,Shikarpur,0.96395,0.99843,0.99966
+osm_official,12,Sukkur,0.78002,0.99752,0.99992
+osm_official,12,Tando Allahyar,0.98093,1.0,1.0
+osm_official,12,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,12,Tharparkar,0.44433,0.66369,0.91953
+osm_official,12,Thatta,0.70594,0.87495,0.97006
+osm_official,12,Umerkot,0.94536,1.0,1.0
+osm_official,12,Sindh,0.92388,0.98062,0.99546
+osm_official,13,Badin,0.96255,0.99957,1.0
+osm_official,13,Dadu,0.86685,0.98885,0.99695
+osm_official,13,Ghotki,0.97082,0.99676,0.9998
+osm_official,13,Hyderabad,0.99158,0.99788,0.99919
+osm_official,13,Jacobabad,0.83963,0.99817,1.0
+osm_official,13,Jamshoro,0.82015,0.96717,0.98958
+osm_official,13,Karachi,0.99933,0.99993,1.0
+osm_official,13,Kashmore,0.89875,0.99089,0.99988
+osm_official,13,Khairpur,0.81095,0.95878,0.99229
+osm_official,13,Matiari,0.99508,0.99586,0.99734
+osm_official,13,Mirpurkhas,0.96699,1.0,1.0
+osm_official,13,Naushehro Feroze,0.88831,0.99384,0.99992
+osm_official,13,Nawabshah,0.87937,0.99448,0.99916
+osm_official,13,Qambar Shahdadkot,0.94851,0.97967,0.99418
+osm_official,13,Sanghar,0.95181,0.99542,0.999
+osm_official,13,Shikarpur,0.96404,0.99852,0.99966
+osm_official,13,Sukkur,0.92483,0.99752,0.99992
+osm_official,13,Tando Allahyar,0.98093,1.0,1.0
+osm_official,13,Tando Muhammad Khan,0.85889,0.9991,1.0
+osm_official,13,Tharparkar,0.28324,0.58434,0.9145
+osm_official,13,Thatta,0.67769,0.86424,0.96969
+osm_official,13,Umerkot,0.96104,1.0,1.0
+osm_official,13,Sindh,0.92128,0.97805,0.99531
+osm_official,14,Badin,0.93816,0.99949,1.0
+osm_official,14,Dadu,0.86685,0.98977,0.99695
+osm_official,14,Ghotki,0.90471,0.99513,0.99934
+osm_official,14,Hyderabad,0.99158,0.99788,0.99919
+osm_official,14,Jacobabad,0.85953,0.99817,1.0
+osm_official,14,Jamshoro,0.90199,0.97097,0.98947
+osm_official,14,Karachi,0.99933,0.99993,1.0
+osm_official,14,Kashmore,0.89517,0.98714,0.99988
+osm_official,14,Khairpur,0.81095,0.95878,0.99229
+osm_official,14,Matiari,0.99508,0.99586,0.99734
+osm_official,14,Mirpurkhas,0.96797,1.0,1.0
+osm_official,14,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,14,Nawabshah,0.87981,0.99448,0.99916
+osm_official,14,Qambar Shahdadkot,0.94003,0.97967,0.99454
+osm_official,14,Sanghar,0.95591,0.99542,0.999
+osm_official,14,Shikarpur,0.96395,0.99843,0.99966
+osm_official,14,Sukkur,0.92366,0.99752,0.99992
+osm_official,14,Tando Allahyar,0.98093,1.0,1.0
+osm_official,14,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,14,Tharparkar,0.44365,0.6635,0.91953
+osm_official,14,Thatta,0.68493,0.86704,0.97006
+osm_official,14,Umerkot,0.96978,0.99971,1.0
+osm_official,14,Sindh,0.9253,0.98029,0.99546
+osm_official,15,Badin,0.9578,0.99957,1.0
+osm_official,15,Dadu,0.86617,0.98977,0.99695
+osm_official,15,Ghotki,0.97082,0.99676,0.9998
+osm_official,15,Hyderabad,0.99118,0.99788,0.99919
+osm_official,15,Jacobabad,0.85953,0.99817,1.0
+osm_official,15,Jamshoro,0.92142,0.97121,0.99023
+osm_official,15,Karachi,0.99932,0.99993,1.0
+osm_official,15,Kashmore,0.89875,0.99089,0.99988
+osm_official,15,Khairpur,0.81095,0.95878,0.99229
+osm_official,15,Matiari,0.99508,0.99586,0.99734
+osm_official,15,Mirpurkhas,0.95559,1.0,1.0
+osm_official,15,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,15,Nawabshah,0.86157,0.99448,0.99916
+osm_official,15,Qambar Shahdadkot,0.93814,0.97967,0.99454
+osm_official,15,Sanghar,0.95649,0.99542,0.999
+osm_official,15,Shikarpur,0.96555,0.99852,0.99966
+osm_official,15,Sukkur,0.92483,0.99752,0.99992
+osm_official,15,Tando Allahyar,0.97919,1.0,1.0
+osm_official,15,Tando Muhammad Khan,0.814,0.9991,1.0
+osm_official,15,Tharparkar,0.43402,0.66333,0.91953
+osm_official,15,Thatta,0.70654,0.87495,0.97006
+osm_official,15,Umerkot,0.95906,1.0,1.0
+osm_official,15,Sindh,0.9273,0.98071,0.9955
+osm_official,16,Badin,0.95809,0.99957,1.0
+osm_official,16,Dadu,0.86685,0.98977,0.99695
+osm_official,16,Ghotki,0.97082,0.99676,0.9998
+osm_official,16,Hyderabad,0.9893,0.99788,0.99919
+osm_official,16,Jacobabad,0.8332,0.99817,1.0
+osm_official,16,Jamshoro,0.92066,0.97108,0.98974
+osm_official,16,Karachi,0.99933,0.99993,1.0
+osm_official,16,Kashmore,0.89875,0.99089,0.99988
+osm_official,16,Khairpur,0.80035,0.95868,0.99229
+osm_official,16,Matiari,0.99508,0.99586,0.99734
+osm_official,16,Mirpurkhas,0.93764,1.0,1.0
+osm_official,16,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,16,Nawabshah,0.87968,0.99448,0.99916
+osm_official,16,Qambar Shahdadkot,0.9509,0.97951,0.99454
+osm_official,16,Sanghar,0.94268,0.99463,0.999
+osm_official,16,Shikarpur,0.96523,0.99852,0.99966
+osm_official,16,Sukkur,0.92483,0.99752,0.99992
+osm_official,16,Tando Allahyar,0.98093,1.0,1.0
+osm_official,16,Tando Muhammad Khan,0.85772,0.9991,1.0
+osm_official,16,Tharparkar,0.29941,0.56183,0.83898
+osm_official,16,Thatta,0.68978,0.86761,0.97006
+osm_official,16,Umerkot,0.96972,0.99471,1.0
+osm_official,16,Sindh,0.92274,0.97754,0.99331
+osm_official,17,Badin,0.96103,0.99957,1.0
+osm_official,17,Dadu,0.84683,0.98399,0.99512
+osm_official,17,Ghotki,0.97082,0.99676,0.9998
+osm_official,17,Hyderabad,0.99105,0.99788,0.99919
+osm_official,17,Jacobabad,0.85953,0.99817,1.0
+osm_official,17,Jamshoro,0.92132,0.97121,0.99023
+osm_official,17,Karachi,0.99933,0.99993,1.0
+osm_official,17,Kashmore,0.89875,0.99089,0.99988
+osm_official,17,Khairpur,0.7619,0.95276,0.99229
+osm_official,17,Matiari,0.99508,0.99586,0.99734
+osm_official,17,Mirpurkhas,0.96776,1.0,1.0
+osm_official,17,Naushehro Feroze,0.74579,0.99139,0.99992
+osm_official,17,Nawabshah,0.87981,0.99441,0.99916
+osm_official,17,Qambar Shahdadkot,0.95091,0.97951,0.99454
+osm_official,17,Sanghar,0.95808,0.99542,0.999
+osm_official,17,Shikarpur,0.96237,0.99843,0.99966
+osm_official,17,Sukkur,0.92483,0.99752,0.99992
+osm_official,17,Tando Allahyar,0.98093,1.0,1.0
+osm_official,17,Tando Muhammad Khan,0.81824,0.9991,1.0
+osm_official,17,Tharparkar,0.3713,0.59318,0.8651
+osm_official,17,Thatta,0.7053,0.87495,0.97006
+osm_official,17,Umerkot,0.96981,1.0,1.0
+osm_official,17,Sindh,0.91892,0.97819,0.99396
+osm_official,18,Badin,0.96297,0.99957,1.0
+osm_official,18,Dadu,0.86685,0.98885,0.99695
+osm_official,18,Ghotki,0.97082,0.99676,0.9998
+osm_official,18,Hyderabad,0.99149,0.99788,0.99919
+osm_official,18,Jacobabad,0.83963,0.99817,1.0
+osm_official,18,Jamshoro,0.90632,0.96841,0.98958
+osm_official,18,Karachi,0.99933,0.99993,1.0
+osm_official,18,Kashmore,0.35044,0.97007,0.99932
+osm_official,18,Khairpur,0.81095,0.95878,0.99229
+osm_official,18,Matiari,0.99508,0.99586,0.99734
+osm_official,18,Mirpurkhas,0.96797,1.0,1.0
+osm_official,18,Naushehro Feroze,0.88831,0.99384,0.99992
+osm_official,18,Nawabshah,0.8563,0.99087,0.99916
+osm_official,18,Qambar Shahdadkot,0.95218,0.97967,0.99454
+osm_official,18,Sanghar,0.95808,0.99542,0.999
+osm_official,18,Shikarpur,0.96404,0.99852,0.99966
+osm_official,18,Sukkur,0.92483,0.99752,0.99992
+osm_official,18,Tando Allahyar,0.98093,1.0,1.0
+osm_official,18,Tando Muhammad Khan,0.85892,0.9991,1.0
+osm_official,18,Tharparkar,0.44433,0.66369,0.91953
+osm_official,18,Thatta,0.69965,0.87495,0.97006
+osm_official,18,Umerkot,0.96984,1.0,1.0
+osm_official,18,Sindh,0.91662,0.98002,0.99547
+osm_official,19,Badin,0.96083,0.99957,1.0
+osm_official,19,Dadu,0.86685,0.98977,0.99695
+osm_official,19,Ghotki,0.97082,0.99676,0.9998
+osm_official,19,Hyderabad,0.99158,0.99788,0.99919
+osm_official,19,Jacobabad,0.78414,0.99791,1.0
+osm_official,19,Jamshoro,0.92127,0.97121,0.98964
+osm_official,19,Karachi,0.99933,0.99993,1.0
+osm_official,19,Kashmore,0.89875,0.99089,0.99988
+osm_official,19,Khairpur,0.8072,0.95291,0.99229
+osm_official,19,Matiari,0.97978,0.99586,0.99734
+osm_official,19,Mirpurkhas,0.96256,1.0,1.0
+osm_official,19,Naushehro Feroze,0.74579,0.99139,0.99992
+osm_official,19,Nawabshah,0.87977,0.99441,0.99916
+osm_official,19,Qambar Shahdadkot,0.95143,0.97967,0.99418
+osm_official,19,Sanghar,0.95785,0.99542,0.999
+osm_official,19,Shikarpur,0.96714,0.99852,0.99966
+osm_official,19,Sukkur,0.92483,0.99752,0.99992
+osm_official,19,Tando Allahyar,0.96625,1.0,1.0
+osm_official,19,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,19,Tharparkar,0.43993,0.65731,0.91953
+osm_official,19,Thatta,0.70108,0.87379,0.97006
+osm_official,19,Umerkot,0.96617,1.0,1.0
+osm_official,19,Sindh,0.92193,0.98011,0.99546
+osm_official,20,Badin,0.96268,0.99957,1.0
+osm_official,20,Dadu,0.86685,0.98977,0.99695
+osm_official,20,Ghotki,0.92986,0.99241,0.9998
+osm_official,20,Hyderabad,0.99158,0.99788,0.99919
+osm_official,20,Jacobabad,0.85591,0.99465,1.0
+osm_official,20,Jamshoro,0.92066,0.97108,0.99023
+osm_official,20,Karachi,0.99933,0.99993,1.0
+osm_official,20,Kashmore,0.89719,0.99089,0.99988
+osm_official,20,Khairpur,0.81095,0.95878,0.99229
+osm_official,20,Matiari,0.99508,0.99586,0.99734
+osm_official,20,Mirpurkhas,0.96776,1.0,1.0
+osm_official,20,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,20,Nawabshah,0.87981,0.99448,0.99916
+osm_official,20,Qambar Shahdadkot,0.95216,0.97967,0.99454
+osm_official,20,Sanghar,0.95377,0.99494,0.999
+osm_official,20,Shikarpur,0.96714,0.99852,0.99966
+osm_official,20,Sukkur,0.7593,0.96286,0.99992
+osm_official,20,Tando Allahyar,0.98093,1.0,1.0
+osm_official,20,Tando Muhammad Khan,0.67803,0.9991,1.0
+osm_official,20,Tharparkar,0.44433,0.66369,0.91953
+osm_official,20,Thatta,0.66799,0.86664,0.96997
+osm_official,20,Umerkot,0.97087,1.0,1.0
+osm_official,20,Sindh,0.9214,0.97915,0.99549
+osm_official,21,Badin,0.96194,0.99957,1.0
+osm_official,21,Dadu,0.86685,0.98977,0.99695
+osm_official,21,Ghotki,0.93134,0.99241,0.9998
+osm_official,21,Hyderabad,0.99158,0.99788,0.99919
+osm_official,21,Jacobabad,0.78414,0.99791,1.0
+osm_official,21,Jamshoro,0.92138,0.97121,0.99023
+osm_official,21,Karachi,0.99911,0.99993,1.0
+osm_official,21,Kashmore,0.89719,0.99089,0.99988
+osm_official,21,Khairpur,0.80982,0.95878,0.99229
+osm_official,21,Matiari,0.99508,0.99586,0.99734
+osm_official,21,Mirpurkhas,0.96704,1.0,1.0
+osm_official,21,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,21,Nawabshah,0.87981,0.99448,0.99916
+osm_official,21,Qambar Shahdadkot,0.95317,0.97967,0.99454
+osm_official,21,Sanghar,0.95609,0.99542,0.999
+osm_official,21,Shikarpur,0.96714,0.99852,0.99966
+osm_official,21,Sukkur,0.92043,0.99752,0.99992
+osm_official,21,Tando Allahyar,0.98093,1.0,1.0
+osm_official,21,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,21,Tharparkar,0.44433,0.66369,0.91953
+osm_official,21,Thatta,0.63291,0.84131,0.96108
+osm_official,21,Umerkot,0.97095,1.0,1.0
+osm_official,21,Sindh,0.92489,0.97939,0.99518
+osm_official,22,Badin,0.95912,0.99957,1.0
+osm_official,22,Dadu,0.77125,0.98782,0.99695
+osm_official,22,Ghotki,0.97082,0.99676,0.9998
+osm_official,22,Hyderabad,0.99158,0.99788,0.99919
+osm_official,22,Jacobabad,0.85953,0.99817,1.0
+osm_official,22,Jamshoro,0.92134,0.97121,0.99023
+osm_official,22,Karachi,0.99933,0.99993,1.0
+osm_official,22,Kashmore,0.89875,0.99089,0.99988
+osm_official,22,Khairpur,0.8103,0.95878,0.99229
+osm_official,22,Matiari,0.99508,0.99586,0.99734
+osm_official,22,Mirpurkhas,0.95538,1.0,1.0
+osm_official,22,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,22,Nawabshah,0.85899,0.99437,0.99916
+osm_official,22,Qambar Shahdadkot,0.95062,0.97961,0.99454
+osm_official,22,Sanghar,0.95772,0.99542,0.999
+osm_official,22,Shikarpur,0.96714,0.99852,0.99966
+osm_official,22,Sukkur,0.92483,0.99752,0.99992
+osm_official,22,Tando Allahyar,0.98093,1.0,1.0
+osm_official,22,Tando Muhammad Khan,0.85892,0.9991,1.0
+osm_official,22,Tharparkar,0.26301,0.63325,0.91322
+osm_official,22,Thatta,0.69387,0.87445,0.97006
+osm_official,22,Umerkot,0.96994,1.0,1.0
+osm_official,22,Sindh,0.92014,0.9798,0.99533
+osm_official,23,Badin,0.93184,0.99957,1.0
+osm_official,23,Dadu,0.86685,0.98977,0.99695
+osm_official,23,Ghotki,0.95807,0.99676,0.9998
+osm_official,23,Hyderabad,0.99062,0.99788,0.99919
+osm_official,23,Jacobabad,0.85953,0.99817,1.0
+osm_official,23,Jamshoro,0.9207,0.97108,0.99023
+osm_official,23,Karachi,0.99933,0.99993,1.0
+osm_official,23,Kashmore,0.89145,0.98656,0.99988
+osm_official,23,Khairpur,0.80917,0.95878,0.99229
+osm_official,23,Matiari,0.99508,0.99586,0.99734
+osm_official,23,Mirpurkhas,0.96239,1.0,1.0
+osm_official,23,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,23,Nawabshah,0.85679,0.99448,0.99916
+osm_official,23,Qambar Shahdadkot,0.95199,0.97961,0.99454
+osm_official,23,Sanghar,0.95815,0.99542,0.999
+osm_official,23,Shikarpur,0.96395,0.99843,0.99966
+osm_official,23,Sukkur,0.92043,0.99752,0.99992
+osm_official,23,Tando Allahyar,0.96897,1.0,1.0
+osm_official,23,Tando Muhammad Khan,0.8454,0.9991,1.0
+osm_official,23,Tharparkar,0.44433,0.66369,0.91953
+osm_official,23,Thatta,0.70654,0.87495,0.97006
+osm_official,23,Umerkot,0.97044,1.0,1.0
+osm_official,23,Sindh,0.92721,0.98062,0.9955
+osm_official,24,Badin,0.95666,0.99614,1.0
+osm_official,24,Dadu,0.86617,0.98977,0.99695
+osm_official,24,Ghotki,0.97032,0.99676,0.9998
+osm_official,24,Hyderabad,0.99155,0.99788,0.99919
+osm_official,24,Jacobabad,0.84901,0.99465,1.0
+osm_official,24,Jamshoro,0.92138,0.97121,0.99023
+osm_official,24,Karachi,0.99911,0.99993,1.0
+osm_official,24,Kashmore,0.89875,0.99089,0.99988
+osm_official,24,Khairpur,0.81095,0.95878,0.99229
+osm_official,24,Matiari,0.99508,0.99586,0.99734
+osm_official,24,Mirpurkhas,0.9629,1.0,1.0
+osm_official,24,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,24,Nawabshah,0.86157,0.99448,0.99916
+osm_official,24,Qambar Shahdadkot,0.94652,0.97967,0.99418
+osm_official,24,Sanghar,0.94938,0.99312,0.999
+osm_official,24,Shikarpur,0.96714,0.99852,0.99966
+osm_official,24,Sukkur,0.89873,0.96286,0.99992
+osm_official,24,Tando Allahyar,0.98093,1.0,1.0
+osm_official,24,Tando Muhammad Khan,0.68045,0.9991,1.0
+osm_official,24,Tharparkar,0.35337,0.64801,0.91953
+osm_official,24,Thatta,0.6875,0.86959,0.96997
+osm_official,24,Umerkot,0.96205,1.0,1.0
+osm_official,24,Sindh,0.9231,0.97877,0.99547
+osm_official,25,Badin,0.96218,0.99957,1.0
+osm_official,25,Dadu,0.86685,0.98977,0.99695
+osm_official,25,Ghotki,0.66151,0.98932,0.9998
+osm_official,25,Hyderabad,0.99158,0.99788,0.99919
+osm_official,25,Jacobabad,0.85591,0.99465,1.0
+osm_official,25,Jamshoro,0.92142,0.97121,0.99023
+osm_official,25,Karachi,0.99933,0.99993,1.0
+osm_official,25,Kashmore,0.89507,0.99089,0.99988
+osm_official,25,Khairpur,0.81095,0.95878,0.99229
+osm_official,25,Matiari,0.99508,0.99586,0.99734
+osm_official,25,Mirpurkhas,0.89808,1.0,1.0
+osm_official,25,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,25,Nawabshah,0.87981,0.99448,0.99916
+osm_official,25,Qambar Shahdadkot,0.9514,0.97967,0.99418
+osm_official,25,Sanghar,0.9531,0.99361,0.999
+osm_official,25,Shikarpur,0.96714,0.99852,0.99966
+osm_official,25,Sukkur,0.89873,0.96286,0.99992
+osm_official,25,Tando Allahyar,0.96723,1.0,1.0
+osm_official,25,Tando Muhammad Khan,0.85777,0.9991,1.0
+osm_official,25,Tharparkar,0.44414,0.66347,0.91953
+osm_official,25,Thatta,0.68773,0.87419,0.97006
+osm_official,25,Umerkot,0.95897,1.0,1.0
+osm_official,25,Sindh,0.91646,0.97926,0.99547
+osm_official,26,Badin,0.94233,0.99957,1.0
+osm_official,26,Dadu,0.86685,0.98885,0.99695
+osm_official,26,Ghotki,0.97082,0.99676,0.9998
+osm_official,26,Hyderabad,0.99082,0.99788,0.99919
+osm_official,26,Jacobabad,0.72773,0.98638,1.0
+osm_official,26,Jamshoro,0.90632,0.96841,0.98909
+osm_official,26,Karachi,0.99932,0.99993,1.0
+osm_official,26,Kashmore,0.89875,0.99089,0.99988
+osm_official,26,Khairpur,0.80982,0.95878,0.99229
+osm_official,26,Matiari,0.99508,0.99586,0.99734
+osm_official,26,Mirpurkhas,0.92984,1.0,1.0
+osm_official,26,Naushehro Feroze,0.88831,0.99384,0.99992
+osm_official,26,Nawabshah,0.87917,0.99448,0.99916
+osm_official,26,Qambar Shahdadkot,0.93449,0.97967,0.99418
+osm_official,26,Sanghar,0.95478,0.99542,0.999
+osm_official,26,Shikarpur,0.96714,0.99852,0.99966
+osm_official,26,Sukkur,0.92043,0.99752,0.99992
+osm_official,26,Tando Allahyar,0.9601,1.0,1.0
+osm_official,26,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,26,Tharparkar,0.37165,0.59318,0.8651
+osm_official,26,Thatta,0.70654,0.87468,0.97006
+osm_official,26,Umerkot,0.96858,1.0,1.0
+osm_official,26,Sindh,0.92174,0.97847,0.99397
+osm_official,27,Badin,0.95649,0.99957,1.0
+osm_official,27,Dadu,0.86685,0.98977,0.99695
+osm_official,27,Ghotki,0.95807,0.99676,0.9998
+osm_official,27,Hyderabad,0.99158,0.99788,0.99919
+osm_official,27,Jacobabad,0.85953,0.99817,1.0
+osm_official,27,Jamshoro,0.92142,0.97121,0.99023
+osm_official,27,Karachi,0.99911,0.99993,1.0
+osm_official,27,Kashmore,0.89145,0.98656,0.99988
+osm_official,27,Khairpur,0.81095,0.95878,0.99229
+osm_official,27,Matiari,0.99508,0.99586,0.99734
+osm_official,27,Mirpurkhas,0.94883,1.0,1.0
+osm_official,27,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,27,Nawabshah,0.87981,0.99448,0.99916
+osm_official,27,Qambar Shahdadkot,0.95317,0.97967,0.99454
+osm_official,27,Sanghar,0.95656,0.99542,0.999
+osm_official,27,Shikarpur,0.96714,0.99852,0.99966
+osm_official,27,Sukkur,0.92483,0.99752,0.99992
+osm_official,27,Tando Allahyar,0.97919,1.0,1.0
+osm_official,27,Tando Muhammad Khan,0.85879,0.9991,1.0
+osm_official,27,Tharparkar,0.43402,0.66333,0.91953
+osm_official,27,Thatta,0.68526,0.87017,0.97006
+osm_official,27,Umerkot,0.9548,1.0,1.0
+osm_official,27,Sindh,0.92761,0.98045,0.9955
+osm_official,28,Badin,0.96006,0.99957,1.0
+osm_official,28,Dadu,0.86685,0.98977,0.99695
+osm_official,28,Ghotki,0.97082,0.99676,0.9998
+osm_official,28,Hyderabad,0.99158,0.99788,0.99919
+osm_official,28,Jacobabad,0.85953,0.99817,1.0
+osm_official,28,Jamshoro,0.92142,0.97121,0.99023
+osm_official,28,Karachi,0.99933,0.99993,1.0
+osm_official,28,Kashmore,0.89875,0.99089,0.99988
+osm_official,28,Khairpur,0.80576,0.95291,0.99229
+osm_official,28,Matiari,0.99508,0.99586,0.99734
+osm_official,28,Mirpurkhas,0.89915,1.0,1.0
+osm_official,28,Naushehro Feroze,0.74579,0.99139,0.99992
+osm_official,28,Nawabshah,0.87981,0.99441,0.99916
+osm_official,28,Qambar Shahdadkot,0.95228,0.97953,0.99454
+osm_official,28,Sanghar,0.95776,0.99493,0.999
+osm_official,28,Shikarpur,0.96714,0.99852,0.99966
+osm_official,28,Sukkur,0.9246,0.99752,0.99992
+osm_official,28,Tando Allahyar,0.98093,1.0,1.0
+osm_official,28,Tando Muhammad Khan,0.81963,0.9991,1.0
+osm_official,28,Tharparkar,0.43973,0.65731,0.91953
+osm_official,28,Thatta,0.70437,0.87442,0.97006
+osm_official,28,Umerkot,0.96917,1.0,1.0
+osm_official,28,Sindh,0.92151,0.9801,0.9955
+osm_official,29,Badin,0.96182,0.99957,1.0
+osm_official,29,Dadu,0.86685,0.98977,0.99695
+osm_official,29,Ghotki,0.97032,0.99676,0.9998
+osm_official,29,Hyderabad,0.99158,0.99788,0.99919
+osm_official,29,Jacobabad,0.8332,0.99817,1.0
+osm_official,29,Jamshoro,0.92142,0.97121,0.99023
+osm_official,29,Karachi,0.99933,0.99993,1.0
+osm_official,29,Kashmore,0.29852,0.97096,0.99988
+osm_official,29,Khairpur,0.8103,0.95878,0.99229
+osm_official,29,Matiari,0.99508,0.99586,0.99734
+osm_official,29,Mirpurkhas,0.9652,1.0,1.0
+osm_official,29,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,29,Nawabshah,0.87981,0.99448,0.99916
+osm_official,29,Qambar Shahdadkot,0.95198,0.97961,0.99454
+osm_official,29,Sanghar,0.95752,0.99542,0.999
+osm_official,29,Shikarpur,0.96523,0.99852,0.99966
+osm_official,29,Sukkur,0.92483,0.99752,0.99992
+osm_official,29,Tando Allahyar,0.97961,1.0,1.0
+osm_official,29,Tando Muhammad Khan,0.85879,0.9991,1.0
+osm_official,29,Tharparkar,0.44433,0.66369,0.91953
+osm_official,29,Thatta,0.70654,0.87495,0.97006
+osm_official,29,Umerkot,0.96357,1.0,1.0
+osm_official,29,Sindh,0.91652,0.98028,0.9955
+osm_official,30,Badin,0.95916,0.99957,1.0
+osm_official,30,Dadu,0.86685,0.98977,0.99695
+osm_official,30,Ghotki,0.96934,0.99676,0.9998
+osm_official,30,Hyderabad,0.99158,0.99788,0.99919
+osm_official,30,Jacobabad,0.85953,0.99817,1.0
+osm_official,30,Jamshoro,0.92138,0.97121,0.99023
+osm_official,30,Karachi,0.99911,0.99993,1.0
+osm_official,30,Kashmore,0.89634,0.99047,0.99988
+osm_official,30,Khairpur,0.81095,0.95878,0.99229
+osm_official,30,Matiari,0.99508,0.99586,0.99734
+osm_official,30,Mirpurkhas,0.96797,1.0,1.0
+osm_official,30,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,30,Nawabshah,0.87981,0.99448,0.99916
+osm_official,30,Qambar Shahdadkot,0.94529,0.97881,0.99396
+osm_official,30,Sanghar,0.95597,0.99542,0.999
+osm_official,30,Shikarpur,0.96714,0.99852,0.99966
+osm_official,30,Sukkur,0.7854,0.99752,0.99992
+osm_official,30,Tando Allahyar,0.98093,1.0,1.0
+osm_official,30,Tando Muhammad Khan,0.85835,0.9991,1.0
+osm_official,30,Tharparkar,0.44344,0.66343,0.91953
+osm_official,30,Thatta,0.70424,0.87495,0.97006
+osm_official,30,Umerkot,0.97138,1.0,1.0
+osm_official,30,Sindh,0.92533,0.98065,0.99546
+osm_official,31,Badin,0.96283,0.99957,1.0
+osm_official,31,Dadu,0.84002,0.98977,0.99695
+osm_official,31,Ghotki,0.97082,0.99676,0.9998
+osm_official,31,Hyderabad,0.99118,0.99788,0.99919
+osm_official,31,Jacobabad,0.85953,0.99817,1.0
+osm_official,31,Jamshoro,0.90199,0.97097,0.98947
+osm_official,31,Karachi,0.99933,0.99993,1.0
+osm_official,31,Kashmore,0.89875,0.99089,0.99988
+osm_official,31,Khairpur,0.74737,0.9544,0.99229
+osm_official,31,Matiari,0.99508,0.99586,0.99734
+osm_official,31,Mirpurkhas,0.96781,1.0,1.0
+osm_official,31,Naushehro Feroze,0.87108,0.99402,0.99992
+osm_official,31,Nawabshah,0.87981,0.99448,0.99916
+osm_official,31,Qambar Shahdadkot,0.95218,0.97967,0.99454
+osm_official,31,Sanghar,0.95551,0.99526,0.999
+osm_official,31,Shikarpur,0.96555,0.99852,0.99966
+osm_official,31,Sukkur,0.92483,0.99752,0.99992
+osm_official,31,Tando Allahyar,0.97919,1.0,1.0
+osm_official,31,Tando Muhammad Khan,0.85892,0.9991,1.0
+osm_official,31,Tharparkar,0.44433,0.66369,0.91953
+osm_official,31,Thatta,0.68441,0.86811,0.97006
+osm_official,31,Umerkot,0.97138,1.0,1.0
+osm_official,31,Sindh,0.92424,0.98025,0.99548
+osm_official,32,Badin,0.95785,0.99957,1.0
+osm_official,32,Dadu,0.77193,0.98782,0.99695
+osm_official,32,Ghotki,0.97082,0.99676,0.9998
+osm_official,32,Hyderabad,0.99145,0.99788,0.99919
+osm_official,32,Jacobabad,0.85555,0.99817,1.0
+osm_official,32,Jamshoro,0.92142,0.97121,0.99023
+osm_official,32,Karachi,0.99933,0.99993,1.0
+osm_official,32,Kashmore,0.89634,0.99047,0.99988
+osm_official,32,Khairpur,0.81095,0.95878,0.99229
+osm_official,32,Matiari,0.99508,0.99586,0.99734
+osm_official,32,Mirpurkhas,0.96606,1.0,1.0
+osm_official,32,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,32,Nawabshah,0.86157,0.99448,0.99916
+osm_official,32,Qambar Shahdadkot,0.94979,0.97967,0.99454
+osm_official,32,Sanghar,0.952,0.99542,0.999
+osm_official,32,Shikarpur,0.96714,0.99852,0.99966
+osm_official,32,Sukkur,0.92483,0.99752,0.99992
+osm_official,32,Tando Allahyar,0.9762,1.0,1.0
+osm_official,32,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,32,Tharparkar,0.44433,0.66369,0.91953
+osm_official,32,Thatta,0.70634,0.87469,0.97006
+osm_official,32,Umerkot,0.97138,1.0,1.0
+osm_official,32,Sindh,0.92544,0.98063,0.9955
+osm_official,33,Badin,0.94359,0.99957,1.0
+osm_official,33,Dadu,0.84002,0.98977,0.99695
+osm_official,33,Ghotki,0.92986,0.99241,0.9998
+osm_official,33,Hyderabad,0.99137,0.99788,0.99919
+osm_official,33,Jacobabad,0.85953,0.99817,1.0
+osm_official,33,Jamshoro,0.92142,0.97121,0.99023
+osm_official,33,Karachi,0.99933,0.99993,1.0
+osm_official,33,Kashmore,0.89478,0.99047,0.99988
+osm_official,33,Khairpur,0.80982,0.95878,0.99229
+osm_official,33,Matiari,0.99508,0.99586,0.99734
+osm_official,33,Mirpurkhas,0.96797,1.0,1.0
+osm_official,33,Naushehro Feroze,0.88804,0.99402,0.99992
+osm_official,33,Nawabshah,0.86157,0.99448,0.99916
+osm_official,33,Qambar Shahdadkot,0.95087,0.97967,0.99454
+osm_official,33,Sanghar,0.95819,0.99542,0.999
+osm_official,33,Shikarpur,0.9668,0.99852,0.99966
+osm_official,33,Sukkur,0.75351,0.96286,0.99992
+osm_official,33,Tando Allahyar,0.98093,1.0,1.0
+osm_official,33,Tando Muhammad Khan,0.85321,0.9991,1.0
+osm_official,33,Tharparkar,0.44433,0.66369,0.91953
+osm_official,33,Thatta,0.66833,0.86309,0.96969
+osm_official,33,Umerkot,0.97087,1.0,1.0
+osm_official,33,Sindh,0.92013,0.97911,0.99548
+osm_official,34,Badin,0.96232,0.99957,1.0
+osm_official,34,Dadu,0.77193,0.98782,0.99695
+osm_official,34,Ghotki,0.90388,0.99513,0.99934
+osm_official,34,Hyderabad,0.99158,0.99788,0.99919
+osm_official,34,Jacobabad,0.85591,0.99465,1.0
+osm_official,34,Jamshoro,0.92142,0.97121,0.99023
+osm_official,34,Karachi,0.99933,0.99993,1.0
+osm_official,34,Kashmore,0.72576,0.97079,0.99988
+osm_official,34,Khairpur,0.81095,0.95878,0.99229
+osm_official,34,Matiari,0.99508,0.99586,0.99734
+osm_official,34,Mirpurkhas,0.91599,1.0,1.0
+osm_official,34,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,34,Nawabshah,0.87981,0.99448,0.99916
+osm_official,34,Qambar Shahdadkot,0.94903,0.97967,0.99418
+osm_official,34,Sanghar,0.95806,0.99542,0.999
+osm_official,34,Shikarpur,0.96395,0.99843,0.99966
+osm_official,34,Sukkur,0.92366,0.99752,0.99992
+osm_official,34,Tando Allahyar,0.98093,1.0,1.0
+osm_official,34,Tando Muhammad Khan,0.68045,0.9991,1.0
+osm_official,34,Tharparkar,0.43973,0.65592,0.91953
+osm_official,34,Thatta,0.69003,0.86959,0.96997
+osm_official,34,Umerkot,0.96085,0.99962,1.0
+osm_official,34,Sindh,0.91703,0.97969,0.99546
+osm_official,35,Badin,0.95618,0.99614,1.0
+osm_official,35,Dadu,0.86617,0.98977,0.99695
+osm_official,35,Ghotki,0.95807,0.99676,0.9998
+osm_official,35,Hyderabad,0.99158,0.99788,0.99919
+osm_official,35,Jacobabad,0.85953,0.99817,1.0
+osm_official,35,Jamshoro,0.92142,0.97121,0.99023
+osm_official,35,Karachi,0.99911,0.99993,1.0
+osm_official,35,Kashmore,0.89145,0.98656,0.99988
+osm_official,35,Khairpur,0.8103,0.95867,0.99145
+osm_official,35,Matiari,0.99508,0.99586,0.99734
+osm_official,35,Mirpurkhas,0.96797,1.0,1.0
+osm_official,35,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,35,Nawabshah,0.87504,0.99367,0.99916
+osm_official,35,Qambar Shahdadkot,0.95282,0.97961,0.99454
+osm_official,35,Sanghar,0.85096,0.99361,0.999
+osm_official,35,Shikarpur,0.96714,0.99852,0.99966
+osm_official,35,Sukkur,0.92483,0.99752,0.99992
+osm_official,35,Tando Allahyar,0.98093,1.0,1.0
+osm_official,35,Tando Muhammad Khan,0.81963,0.9991,1.0
+osm_official,35,Tharparkar,0.43389,0.65277,0.91825
+osm_official,35,Thatta,0.69047,0.86992,0.96969
+osm_official,35,Umerkot,0.96988,0.9995,1.0
+osm_official,35,Sindh,0.92315,0.9799,0.99541
+osm_official,36,Badin,0.96135,0.99957,1.0
+osm_official,36,Dadu,0.86685,0.98977,0.99695
+osm_official,36,Ghotki,0.93134,0.99241,0.9998
+osm_official,36,Hyderabad,0.99158,0.99788,0.99919
+osm_official,36,Jacobabad,0.85953,0.99817,1.0
+osm_official,36,Jamshoro,0.92142,0.97121,0.99023
+osm_official,36,Karachi,0.99933,0.99993,1.0
+osm_official,36,Kashmore,0.89719,0.99089,0.99988
+osm_official,36,Khairpur,0.80035,0.95868,0.99229
+osm_official,36,Matiari,0.99508,0.99586,0.99734
+osm_official,36,Mirpurkhas,0.96781,1.0,1.0
+osm_official,36,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,36,Nawabshah,0.87981,0.99448,0.99916
+osm_official,36,Qambar Shahdadkot,0.94304,0.97865,0.99396
+osm_official,36,Sanghar,0.95604,0.99527,0.999
+osm_official,36,Shikarpur,0.96714,0.99852,0.99966
+osm_official,36,Sukkur,0.92483,0.99752,0.99992
+osm_official,36,Tando Allahyar,0.98093,1.0,1.0
+osm_official,36,Tando Muhammad Khan,0.85879,0.9991,1.0
+osm_official,36,Tharparkar,0.34346,0.64366,0.91825
+osm_official,36,Thatta,0.66534,0.86309,0.96969
+osm_official,36,Umerkot,0.97138,1.0,1.0
+osm_official,36,Sindh,0.92384,0.97955,0.99541
+osm_official,37,Badin,0.95337,0.99563,1.0
+osm_official,37,Dadu,0.86685,0.98977,0.99695
+osm_official,37,Ghotki,0.97082,0.99676,0.9998
+osm_official,37,Hyderabad,0.9912,0.99788,0.99919
+osm_official,37,Jacobabad,0.85456,0.99465,1.0
+osm_official,37,Jamshoro,0.92134,0.97121,0.99023
+osm_official,37,Karachi,0.99933,0.99993,1.0
+osm_official,37,Kashmore,0.39708,0.97471,0.99988
+osm_official,37,Khairpur,0.77559,0.95878,0.99229
+osm_official,37,Matiari,0.99508,0.99586,0.99734
+osm_official,37,Mirpurkhas,0.96797,1.0,1.0
+osm_official,37,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,37,Nawabshah,0.87767,0.99437,0.99916
+osm_official,37,Qambar Shahdadkot,0.94822,0.97898,0.99454
+osm_official,37,Sanghar,0.95369,0.99542,0.999
+osm_official,37,Shikarpur,0.96714,0.99852,0.99966
+osm_official,37,Sukkur,0.92483,0.99752,0.99992
+osm_official,37,Tando Allahyar,0.98093,1.0,1.0
+osm_official,37,Tando Muhammad Khan,0.85777,0.9991,1.0
+osm_official,37,Tharparkar,0.30849,0.57712,0.83898
+osm_official,37,Thatta,0.68227,0.87276,0.97006
+osm_official,37,Umerkot,0.96688,0.99868,1.0
+osm_official,37,Sindh,0.9123,0.97768,0.99332
+osm_official,38,Badin,0.9516,0.99614,1.0
+osm_official,38,Dadu,0.86685,0.98977,0.99695
+osm_official,38,Ghotki,0.96232,0.99676,0.9998
+osm_official,38,Hyderabad,0.98924,0.99788,0.99919
+osm_official,38,Jacobabad,0.85953,0.99817,1.0
+osm_official,38,Jamshoro,0.92134,0.97121,0.99023
+osm_official,38,Karachi,0.99933,0.99993,1.0
+osm_official,38,Kashmore,0.89811,0.99089,0.99988
+osm_official,38,Khairpur,0.81095,0.95878,0.99229
+osm_official,38,Matiari,0.99508,0.99586,0.99734
+osm_official,38,Mirpurkhas,0.95554,1.0,1.0
+osm_official,38,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,38,Nawabshah,0.87767,0.99437,0.99916
+osm_official,38,Qambar Shahdadkot,0.95245,0.97967,0.99454
+osm_official,38,Sanghar,0.95066,0.99463,0.999
+osm_official,38,Shikarpur,0.96714,0.99852,0.99966
+osm_official,38,Sukkur,0.92483,0.99752,0.99992
+osm_official,38,Tando Allahyar,0.98067,1.0,1.0
+osm_official,38,Tando Muhammad Khan,0.81148,0.9991,1.0
+osm_official,38,Tharparkar,0.36133,0.59282,0.8651
+osm_official,38,Thatta,0.68773,0.87419,0.97006
+osm_official,38,Umerkot,0.97105,1.0,1.0
+osm_official,38,Sindh,0.92567,0.97862,0.99403
+osm_official,39,Badin,0.94169,0.99957,1.0
+osm_official,39,Dadu,0.77193,0.98782,0.99695
+osm_official,39,Ghotki,0.97082,0.99676,0.9998
+osm_official,39,Hyderabad,0.99158,0.99788,0.99919
+osm_official,39,Jacobabad,0.85555,0.99817,1.0
+osm_official,39,Jamshoro,0.92142,0.97121,0.99023
+osm_official,39,Karachi,0.99933,0.99993,1.0
+osm_official,39,Kashmore,0.89875,0.99089,0.99988
+osm_official,39,Khairpur,0.74672,0.9544,0.99229
+osm_official,39,Matiari,0.99508,0.99586,0.99734
+osm_official,39,Mirpurkhas,0.95559,1.0,1.0
+osm_official,39,Naushehro Feroze,0.87135,0.9941,0.99992
+osm_official,39,Nawabshah,0.87965,0.99448,0.99916
+osm_official,39,Qambar Shahdadkot,0.94388,0.97961,0.99454
+osm_official,39,Sanghar,0.95633,0.99542,0.999
+osm_official,39,Shikarpur,0.96714,0.99852,0.99966
+osm_official,39,Sukkur,0.92483,0.99752,0.99992
+osm_official,39,Tando Allahyar,0.98093,1.0,1.0
+osm_official,39,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,39,Tharparkar,0.43402,0.66333,0.91953
+osm_official,39,Thatta,0.64249,0.84749,0.96108
+osm_official,39,Umerkot,0.96843,0.99971,1.0
+osm_official,39,Sindh,0.91878,0.97944,0.99518
+osm_official,40,Badin,0.95687,0.99957,1.0
+osm_official,40,Dadu,0.86685,0.98977,0.99695
+osm_official,40,Ghotki,0.97082,0.99676,0.9998
+osm_official,40,Hyderabad,0.99073,0.99788,0.99919
+osm_official,40,Jacobabad,0.83963,0.99817,1.0
+osm_official,40,Jamshoro,0.92142,0.97121,0.99023
+osm_official,40,Karachi,0.99933,0.99993,1.0
+osm_official,40,Kashmore,0.89875,0.99089,0.99988
+osm_official,40,Khairpur,0.8072,0.95291,0.99229
+osm_official,40,Matiari,0.99508,0.99586,0.99734
+osm_official,40,Mirpurkhas,0.96302,1.0,1.0
+osm_official,40,Naushehro Feroze,0.74579,0.99139,0.99992
+osm_official,40,Nawabshah,0.87981,0.99441,0.99916
+osm_official,40,Qambar Shahdadkot,0.95317,0.97967,0.99454
+osm_official,40,Sanghar,0.95583,0.99527,0.999
+osm_official,40,Shikarpur,0.96404,0.99852,0.99966
+osm_official,40,Sukkur,0.92483,0.99752,0.99992
+osm_official,40,Tando Allahyar,0.98093,1.0,1.0
+osm_official,40,Tando Muhammad Khan,0.84604,0.9991,1.0
+osm_official,40,Tharparkar,0.43993,0.65731,0.91953
+osm_official,40,Thatta,0.68249,0.86424,0.96969
+osm_official,40,Umerkot,0.95888,0.99954,1.0
+osm_official,40,Sindh,0.92222,0.97975,0.99548
+osm_official,41,Badin,0.96297,0.99957,1.0
+osm_official,41,Dadu,0.86685,0.98977,0.99695
+osm_official,41,Ghotki,0.96934,0.99676,0.9998
+osm_official,41,Hyderabad,0.99123,0.99788,0.99919
+osm_official,41,Jacobabad,0.8332,0.99817,1.0
+osm_official,41,Jamshoro,0.9207,0.97108,0.99023
+osm_official,41,Karachi,0.99933,0.99993,1.0
+osm_official,41,Kashmore,0.89875,0.99089,0.99988
+osm_official,41,Khairpur,0.77411,0.95874,0.99229
+osm_official,41,Matiari,0.99508,0.99586,0.99734
+osm_official,41,Mirpurkhas,0.96776,1.0,1.0
+osm_official,41,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,41,Nawabshah,0.87981,0.99448,0.99916
+osm_official,41,Qambar Shahdadkot,0.95296,0.97967,0.99454
+osm_official,41,Sanghar,0.95586,0.99542,0.999
+osm_official,41,Shikarpur,0.96204,0.99833,0.99966
+osm_official,41,Sukkur,0.78002,0.99752,0.99992
+osm_official,41,Tando Allahyar,0.98093,1.0,1.0
+osm_official,41,Tando Muhammad Khan,0.85645,0.9991,1.0
+osm_official,41,Tharparkar,0.4431,0.66277,0.91953
+osm_official,41,Thatta,0.70654,0.87495,0.97006
+osm_official,41,Umerkot,0.97138,1.0,1.0
+osm_official,41,Sindh,0.92351,0.98069,0.9955
+osm_official,42,Badin,0.95722,0.99614,1.0
+osm_official,42,Dadu,0.8641,0.98809,0.99695
+osm_official,42,Ghotki,0.97082,0.99676,0.9998
+osm_official,42,Hyderabad,0.99158,0.99788,0.99919
+osm_official,42,Jacobabad,0.85264,0.99817,1.0
+osm_official,42,Jamshoro,0.78618,0.96553,0.98958
+osm_official,42,Karachi,0.99911,0.99993,1.0
+osm_official,42,Kashmore,0.89875,0.99089,0.99988
+osm_official,42,Khairpur,0.77624,0.95878,0.99229
+osm_official,42,Matiari,0.99508,0.99586,0.99734
+osm_official,42,Mirpurkhas,0.96256,1.0,1.0
+osm_official,42,Naushehro Feroze,0.88831,0.99384,0.99925
+osm_official,42,Nawabshah,0.87937,0.99448,0.99916
+osm_official,42,Qambar Shahdadkot,0.95024,0.97967,0.99454
+osm_official,42,Sanghar,0.95815,0.99542,0.999
+osm_official,42,Shikarpur,0.96714,0.99852,0.99966
+osm_official,42,Sukkur,0.92483,0.99752,0.99992
+osm_official,42,Tando Allahyar,0.96897,1.0,1.0
+osm_official,42,Tando Muhammad Khan,0.68045,0.9991,1.0
+osm_official,42,Tharparkar,0.36341,0.62979,0.91239
+osm_official,42,Thatta,0.68904,0.86752,0.96997
+osm_official,42,Umerkot,0.97087,1.0,1.0
+osm_official,42,Sindh,0.92046,0.97921,0.99526
+osm_official,43,Badin,0.95922,0.99957,1.0
+osm_official,43,Dadu,0.86685,0.98977,0.99695
+osm_official,43,Ghotki,0.97032,0.99676,0.9998
+osm_official,43,Hyderabad,0.9893,0.99788,0.99919
+osm_official,43,Jacobabad,0.85818,0.99817,1.0
+osm_official,43,Jamshoro,0.92065,0.97108,0.99023
+osm_official,43,Karachi,0.99933,0.99993,1.0
+osm_official,43,Kashmore,0.39708,0.97471,0.99988
+osm_official,43,Khairpur,0.73206,0.9544,0.99229
+osm_official,43,Matiari,0.99508,0.99586,0.99734
+osm_official,43,Mirpurkhas,0.96797,1.0,1.0
+osm_official,43,Naushehro Feroze,0.85523,0.9941,0.99992
+osm_official,43,Nawabshah,0.87504,0.99448,0.99916
+osm_official,43,Qambar Shahdadkot,0.93395,0.97907,0.99413
+osm_official,43,Sanghar,0.95471,0.99542,0.999
+osm_official,43,Shikarpur,0.9668,0.99852,0.99966
+osm_official,43,Sukkur,0.92043,0.99752,0.99992
+osm_official,43,Tando Allahyar,0.98067,1.0,1.0
+osm_official,43,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,43,Tharparkar,0.44344,0.66225,0.91953
+osm_official,43,Thatta,0.64284,0.84697,0.96108
+osm_official,43,Umerkot,0.97138,1.0,1.0
+osm_official,43,Sindh,0.91018,0.97908,0.99515
+osm_official,44,Badin,0.9503,0.99957,1.0
+osm_official,44,Dadu,0.86146,0.98908,0.99695
+osm_official,44,Ghotki,0.97082,0.99676,0.9998
+osm_official,44,Hyderabad,0.99068,0.99788,0.99919
+osm_official,44,Jacobabad,0.85953,0.99817,1.0
+osm_official,44,Jamshoro,0.92132,0.97121,0.99023
+osm_official,44,Karachi,0.99933,0.99993,1.0
+osm_official,44,Kashmore,0.89875,0.99089,0.99988
+osm_official,44,Khairpur,0.81095,0.95878,0.99229
+osm_official,44,Matiari,0.99508,0.99586,0.99734
+osm_official,44,Mirpurkhas,0.95421,1.0,1.0
+osm_official,44,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,44,Nawabshah,0.87981,0.99448,0.99916
+osm_official,44,Qambar Shahdadkot,0.94656,0.97967,0.99454
+osm_official,44,Sanghar,0.95228,0.99542,0.999
+osm_official,44,Shikarpur,0.95743,0.99852,0.99966
+osm_official,44,Sukkur,0.92483,0.99752,0.99992
+osm_official,44,Tando Allahyar,0.98093,1.0,1.0
+osm_official,44,Tando Muhammad Khan,0.85889,0.9991,1.0
+osm_official,44,Tharparkar,0.43367,0.66333,0.91953
+osm_official,44,Thatta,0.70654,0.87468,0.97006
+osm_official,44,Umerkot,0.96994,1.0,1.0
+osm_official,44,Sindh,0.92813,0.98068,0.9955
+osm_official,45,Badin,0.96283,0.99957,1.0
+osm_official,45,Dadu,0.8641,0.98809,0.99695
+osm_official,45,Ghotki,0.97082,0.99676,0.9998
+osm_official,45,Hyderabad,0.99145,0.99788,0.99919
+osm_official,45,Jacobabad,0.85953,0.99817,1.0
+osm_official,45,Jamshoro,0.76199,0.96448,0.98899
+osm_official,45,Karachi,0.99911,0.99993,1.0
+osm_official,45,Kashmore,0.89875,0.99089,0.99988
+osm_official,45,Khairpur,0.80982,0.95878,0.99229
+osm_official,45,Matiari,0.97978,0.99586,0.99734
+osm_official,45,Mirpurkhas,0.96797,1.0,1.0
+osm_official,45,Naushehro Feroze,0.88831,0.99384,0.99925
+osm_official,45,Nawabshah,0.85626,0.99087,0.99916
+osm_official,45,Qambar Shahdadkot,0.95117,0.97967,0.99454
+osm_official,45,Sanghar,0.95731,0.99542,0.999
+osm_official,45,Shikarpur,0.96714,0.99852,0.99966
+osm_official,45,Sukkur,0.92043,0.99752,0.99992
+osm_official,45,Tando Allahyar,0.97919,1.0,1.0
+osm_official,45,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,45,Tharparkar,0.44433,0.66347,0.91953
+osm_official,45,Thatta,0.66968,0.86486,0.97006
+osm_official,45,Umerkot,0.96101,1.0,1.0
+osm_official,45,Sindh,0.92346,0.97998,0.99544
+osm_official,46,Badin,0.96262,0.99957,1.0
+osm_official,46,Dadu,0.86685,0.98977,0.99695
+osm_official,46,Ghotki,0.97082,0.99676,0.9998
+osm_official,46,Hyderabad,0.9912,0.99788,0.99919
+osm_official,46,Jacobabad,0.75295,0.99791,1.0
+osm_official,46,Jamshoro,0.92138,0.97121,0.99023
+osm_official,46,Karachi,0.99933,0.99993,1.0
+osm_official,46,Kashmore,0.89875,0.99089,0.99988
+osm_official,46,Khairpur,0.8095,0.95878,0.99229
+osm_official,46,Matiari,0.99508,0.99586,0.99734
+osm_official,46,Mirpurkhas,0.96256,1.0,1.0
+osm_official,46,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,46,Nawabshah,0.87981,0.99448,0.99916
+osm_official,46,Qambar Shahdadkot,0.94781,0.97893,0.99454
+osm_official,46,Sanghar,0.95253,0.99414,0.999
+osm_official,46,Shikarpur,0.96523,0.99852,0.99966
+osm_official,46,Sukkur,0.92483,0.99752,0.99992
+osm_official,46,Tando Allahyar,0.96897,1.0,1.0
+osm_official,46,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,46,Tharparkar,0.30091,0.54058,0.82434
+osm_official,46,Thatta,0.64304,0.84749,0.96108
+osm_official,46,Umerkot,0.9611,1.0,1.0
+osm_official,46,Sindh,0.92105,0.9763,0.99261
+osm_official,47,Badin,0.95727,0.99957,1.0
+osm_official,47,Dadu,0.84683,0.98399,0.99512
+osm_official,47,Ghotki,0.97082,0.99676,0.9998
+osm_official,47,Hyderabad,0.98845,0.99788,0.99919
+osm_official,47,Jacobabad,0.85953,0.99817,1.0
+osm_official,47,Jamshoro,0.92127,0.97121,0.99023
+osm_official,47,Karachi,0.99933,0.99993,1.0
+osm_official,47,Kashmore,0.89875,0.99089,0.99988
+osm_official,47,Khairpur,0.81095,0.95867,0.99145
+osm_official,47,Matiari,0.99508,0.99586,0.99734
+osm_official,47,Mirpurkhas,0.96797,1.0,1.0
+osm_official,47,Naushehro Feroze,0.88831,0.9941,0.99992
+osm_official,47,Nawabshah,0.87981,0.99448,0.99916
+osm_official,47,Qambar Shahdadkot,0.94755,0.97967,0.99418
+osm_official,47,Sanghar,0.87501,0.99409,0.999
+osm_official,47,Shikarpur,0.96714,0.99852,0.99966
+osm_official,47,Sukkur,0.89873,0.96286,0.99992
+osm_official,47,Tando Allahyar,0.98093,1.0,1.0
+osm_official,47,Tando Muhammad Khan,0.79733,0.9991,1.0
+osm_official,47,Tharparkar,0.44433,0.66369,0.91953
+osm_official,47,Thatta,0.70654,0.87495,0.97006
+osm_official,47,Umerkot,0.97087,1.0,1.0
+osm_official,47,Sindh,0.92386,0.97939,0.99536
+osm_official,48,Badin,0.96184,0.99957,1.0
+osm_official,48,Dadu,0.84002,0.98977,0.99695
+osm_official,48,Ghotki,0.97082,0.99676,0.9998
+osm_official,48,Hyderabad,0.99083,0.99788,0.99919
+osm_official,48,Jacobabad,0.85953,0.99817,1.0
+osm_official,48,Jamshoro,0.92142,0.97121,0.98974
+osm_official,48,Karachi,0.99933,0.99993,1.0
+osm_official,48,Kashmore,0.89875,0.99089,0.99988
+osm_official,48,Khairpur,0.74737,0.9544,0.99229
+osm_official,48,Matiari,0.99508,0.99586,0.99734
+osm_official,48,Mirpurkhas,0.94926,1.0,1.0
+osm_official,48,Naushehro Feroze,0.70854,0.97878,0.99992
+osm_official,48,Nawabshah,0.87783,0.99448,0.99916
+osm_official,48,Qambar Shahdadkot,0.95117,0.97967,0.99454
+osm_official,48,Sanghar,0.95768,0.99493,0.999
+osm_official,48,Shikarpur,0.96714,0.99852,0.99966
+osm_official,48,Sukkur,0.92483,0.99752,0.99992
+osm_official,48,Tando Allahyar,0.98067,1.0,1.0
+osm_official,48,Tando Muhammad Khan,0.86019,0.9991,1.0
+osm_official,48,Tharparkar,0.44433,0.66369,0.91953
+osm_official,48,Thatta,0.70654,0.87495,0.97006
+osm_official,48,Umerkot,0.97123,1.0,1.0
+osm_official,48,Sindh,0.91821,0.97986,0.99548
+osm_official,49,Badin,0.96226,0.99957,1.0
+osm_official,49,Dadu,0.86503,0.98844,0.99695
+osm_official,49,Ghotki,0.97082,0.99676,0.9998
+osm_official,49,Hyderabad,0.99158,0.99788,0.99919
+osm_official,49,Jacobabad,0.85953,0.99817,1.0
+osm_official,49,Jamshoro,0.90632,0.96841,0.98958
+osm_official,49,Karachi,0.99933,0.99993,1.0
+osm_official,49,Kashmore,0.89875,0.99089,0.99988
+osm_official,49,Khairpur,0.81095,0.95878,0.99229
+osm_official,49,Matiari,0.99508,0.99586,0.99734
+osm_official,49,Mirpurkhas,0.96282,1.0,1.0
+osm_official,49,Naushehro Feroze,0.84951,0.99384,0.99992
+osm_official,49,Nawabshah,0.87937,0.99448,0.99916
+osm_official,49,Qambar Shahdadkot,0.95124,0.97967,0.99454
+osm_official,49,Sanghar,0.95381,0.99527,0.999
+osm_official,49,Shikarpur,0.96395,0.99843,0.99966
+osm_official,49,Sukkur,0.92483,0.99752,0.99992
+osm_official,49,Tando Allahyar,0.98067,1.0,1.0
+osm_official,49,Tando Muhammad Khan,0.8551,0.9991,1.0
+osm_official,49,Tharparkar,0.44433,0.66369,0.91953
+osm_official,49,Thatta,0.61925,0.8463,0.96108
+osm_official,49,Umerkot,0.96197,1.0,1.0
+osm_official,49,Sindh,0.92456,0.97956,0.99516

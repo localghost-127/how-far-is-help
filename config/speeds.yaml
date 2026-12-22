@@ -1,0 +1,17 @@
+# Travel speeds in km/h, slowest first. Where classes share a cell, the later (faster) one wins.
+#
+# Sources
+#   osrm_car    OSRM v5.27.1 profiles/car.lua, default speed per OSM highway class
+#   osrm_foot   OSRM v5.27.1 profiles/foot.lua, walking_speed = 5
+#   graphhopper GraphHopper 9.1 CarAverageSpeedParser.java, default for "track"
+# These are routing-engine defaults, not measurements from Sindh. The Monte Carlo varies each one by +/-30%.
+walk:          {speed: 5,  source: osrm_foot, highway: [footway, path, pedestrian, steps, cycleway, bridleway]}  # also every off-road cell
+living_street: {speed: 10, source: osrm_car, highway: [living_street]}
+track:         {speed: 15, source: graphhopper, highway: [track]}
+service:       {speed: 15, source: osrm_car, highway: [service]}
+local:         {speed: 25, source: osrm_car, highway: [residential, unclassified, road]}  # "road" (unknown type) treated as unclassified
+tertiary:      {speed: 40, source: osrm_car, highway: [tertiary, tertiary_link]}  # links take the speed of the road they join: at 100 m they share its cells
+secondary:     {speed: 55, source: osrm_car, highway: [secondary, secondary_link]}
+primary:       {speed: 65, source: osrm_car, highway: [primary, primary_link]}
+trunk:         {speed: 85, source: osrm_car, highway: [trunk, trunk_link]}
+motorway:      {speed: 90, source: osrm_car, highway: [motorway, motorway_link]}
